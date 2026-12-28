@@ -68,7 +68,7 @@ body.menu-locked #container{overflow:hidden}
 .hero-quote img{flex-shrink:0;width:58px;height:48px;margin-top:-8px;object-fit:contain;user-select:none}
 .hero-quote p{font-weight:400;font-size:16.5px;line-height:1.6;color:var(--ink);text-align:justify;text-justify:inter-word;width:470px;margin:0}
 .hero-actions{display:flex;justify-content:space-between;align-items:center;margin-top:52px;margin-left:58px;width:470px;position:relative;z-index:10}
-.btn-image{position:relative;display:inline-flex;align-items:center;height:44px;cursor:pointer;text-decoration:none;z-index:5}
+.btn-image{position:relative;display:inline-flex;align-items:center;height:44px;cursor:default;text-decoration:none;z-index:5;user-select:none}
 .btn-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;z-index:0}
 .btn-image span{position:relative;z-index:1;font-size:16px;font-weight:700;color:#1a1a1a;letter-spacing:.3px;pointer-events:none}
 .btn-telusuri{justify-content:flex-end;padding-right:40px;padding-left:60px}
@@ -222,8 +222,7 @@ body.menu-locked #container{overflow:hidden}
   transition:opacity .18s ease var(--dc, 0s), transform .2s ease var(--dc, 0s), border-color .2s ease, box-shadow .2s ease;
   cursor:default;
 }
-a.ov-status{color:#fff;text-decoration:none;cursor:pointer}
-a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.ov-status{color:#fff;cursor:default;user-select:none}
 .ov-card:hover{
   transform:translateY(-3px) scale(1);
   box-shadow:0 10px 24px rgba(11,59,58,.13);
@@ -234,8 +233,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .ov-num{display:inline-block;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(11,110,106,.11);padding:3px 9px;border-radius:6px;letter-spacing:.6px}
 .ov-title{font-size:15.5px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.38;margin-bottom:12px;display:flex;align-items:center;word-spacing:.14em;letter-spacing:.01em}
 .ov-title [translate="no"]{margin:0 2px}
-.ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;transition:background .2s ease}
-.ov-card:hover .ov-status{background:var(--teal-deep)}
+.ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;opacity:.75}
 
 .ov-x{
   position:absolute;
@@ -469,8 +467,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
 .showcase-content-box{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;overflow:hidden;background:transparent}
 .showcase-item-title{font-size:20px;font-weight:800;color:var(--teal-deep);margin:0;text-transform:uppercase;letter-spacing:.3px}
-.showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;background:var(--teal);color:#fff;border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;width:fit-content;transition:background .2s,transform .2s;box-shadow:0 4px 14px rgba(11,59,58,.15)}
-.showcase-btn:hover{background:var(--teal-deep);transform:translateX(4px)}
+.showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;background:rgba(11,110,106,.75);color:rgba(255,255,255,.88);border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;width:fit-content;cursor:default;user-select:none;box-shadow:0 4px 14px rgba(11,59,58,.15)}
 
 .showcase-nav-dots{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:45px}
 .showcase-dot{width:40px;height:40px;border-radius:50%;background:#F0FAF8;border:2px solid var(--teal);color:var(--teal);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s ease;box-shadow:0 4px 10px rgba(11,59,58,.08)}
@@ -544,8 +541,8 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .footer-main h2{font-size:22px;font-weight:800;color:#fff;margin:0 0 16px;letter-spacing:.2px;line-height:1.35;text-transform:uppercase}
 .footer-main p{font-size:16px;line-height:1.7;color:rgba(255,255,255,.85);margin:0;text-align:justify;text-justify:inter-word}
 .footer-ctas{display:flex;flex-direction:column;gap:14px;min-width:220px}
-.cta-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:#FDEEC5;color:var(--teal-deep);border:2px solid var(--teal-deep);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);letter-spacing:.3px;white-space:nowrap}
-.cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap}
+.cta-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:#FDEEC5;color:var(--teal-deep);border:2px solid var(--teal-deep);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);letter-spacing:.3px;white-space:nowrap;cursor:default;user-select:none;opacity:.85}
+.cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap;cursor:default;user-select:none;opacity:.85}
 .footer-cols{position:relative;padding:32px 80px 24px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding:8px 16px 8px 10px;background:rgba(255,255,255,.92);border-radius:999px;width:fit-content;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .footer-brand img.icon{width:34px;height:34px;object-fit:contain;flex-shrink:0}
@@ -561,6 +558,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .footer-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
 .footer-cols ul a{font-size:13px;color:rgba(255,255,255,.82);text-decoration:none;transition:color .2s ease}
 .footer-cols ul a:hover{color:var(--cyan)}
+.footer-cols ul span.footer-static{font-size:13px;color:rgba(255,255,255,.72);cursor:default;user-select:none}
 .footer-bottom{position:relative;padding:18px 80px;background:rgba(0,0,0,.25);display:flex;align-items:center;gap:28px}
 .footer-copy{font-size:11.5px;color:rgba(255,255,255,.65);line-height:1.55;flex:1;min-width:0}
 .footer-rule{width:1px;align-self:stretch;background:rgba(129,246,239,.2);flex-shrink:0}
@@ -939,9 +937,9 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     text-decoration: none;
     color: var(--teal-deep);
     box-shadow: 0 3px 10px rgba(11,59,58,.05);
-    transition: transform .18s ease, border-color .18s ease;
+    cursor: default;
+    user-select: none;
   }
-  .mob-sub-item:active { transform: scale(.98); border-color: var(--teal); }
   .mob-sub-item-left {
     display: flex;
     align-items: center;
@@ -975,8 +973,8 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     width: 30px;
     height: 30px;
     border-radius: 50%;
-    background: var(--teal);
-    color: #fff;
+    background: rgba(11,110,106,.45);
+    color: rgba(255,255,255,.85);
     font-size: 13px;
     font-weight: 700;
     display: inline-flex;
@@ -1151,8 +1149,8 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
               <p><span translate="no">INFOTRINK</span> menghimpun informasi dan dokumentasi di beragam bidang, dirangkum mulai dari awal mula, perencanaan, sampai perwujudan dan pengembangannya — semuanya tertata rapi dan terus diperbarui, sehingga perjalanan di balik setiap gagasan dan karya dapat dikenali dengan jelas.</p>
             </div>
             <div class="hero-actions">
-              <a class="btn-image btn-telusuri" href="telusuri-info.html"><img src="button2 (1).png" alt="" loading="eager" decoding="sync"><span>Telusuri</span></a>
-              <a class="btn-image btn-kenali" href="profil-infotrink.html"><img src="button1 (1).png" alt="" loading="eager" decoding="sync"><span>Kenali</span></a>
+              <span class="btn-image btn-telusuri" aria-disabled="true"><img src="button2 (1).png" alt="" loading="eager" decoding="sync"><span>Telusuri</span></span>
+              <span class="btn-image btn-kenali" aria-disabled="true"><img src="button1 (1).png" alt="" loading="eager" decoding="sync"><span>Kenali</span></span>
             </div>
             <div class="hero-marquee" aria-label="Instagram @jri_munawar, Twitter @Jri_munawar, Bagian dari jaringan JRI MUNAWAR GROUP">
               <div class="hero-marquee-inner">
@@ -1431,7 +1429,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Arsip Riset &amp; Kajian Strategis</h3>
-                  <a class="showcase-btn" href="kajian-riset.html">Masuk ke Halaman →</a>
+                  <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
@@ -1446,7 +1444,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Catatan Pembangunan &amp; Perencanaan</h3>
-                  <a class="showcase-btn" href="jejak-pembangunan.html">Masuk ke Halaman →</a>
+                  <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
@@ -1461,7 +1459,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Dinamika Ruang Digital &amp; Kanal</h3>
-                  <a class="showcase-btn" href="kanal-digital.html">Masuk ke Halaman →</a>
+                  <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
@@ -1476,7 +1474,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Koleksi Karya Visual &amp; Infografis</h3>
-                  <a class="showcase-btn" href="galeri-visual.html">Masuk ke Halaman →</a>
+                  <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
@@ -1491,7 +1489,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Langkah Perluasan &amp; Visi Masa Depan</h3>
-                  <a class="showcase-btn" href="profil-infotrink.html">Masuk ke Halaman →</a>
+                  <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
@@ -1559,8 +1557,8 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
                 <p>Berbagai gagasan, karya, dan inisiatif telah terdokumentasi dalam satu wadah yang terstruktur. Setiap catatan memuat konteks dan tahapan perkembangannya sehingga siap dijelajahi dan dimanfaatkan kembali kapan saja.</p>
               </div>
               <div class="footer-ctas">
-                <a class="cta-primary" href="telusuri-info.html">Telusuri →</a>
-                <a class="cta-secondary" href="profil-infotrink.html">Kenali <span translate="no">INFOTRINK</span></a>
+                <span class="cta-primary" aria-disabled="true">Telusuri</span>
+                <span class="cta-secondary" aria-disabled="true">Kenali <span translate="no">INFOTRINK</span></span>
               </div>
             </div>
           </div>
@@ -1592,20 +1590,20 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
             <div>
               <h4>PILAR DOKUMENTASI</h4>
               <ul>
-                <li><a href="kanal-digital.html">Ruang Digital</a></li>
-                <li><a href="jejak-pembangunan.html">Lini Pengelolaan</a></li>
-                <li><a href="galeri-visual.html">Ruang Karya</a></li>
-                <li><a href="profil-infotrink.html">Lini Perluasan</a></li>
+                <li><span class="footer-static">Ruang Digital</span></li>
+                <li><span class="footer-static">Lini Pengelolaan</span></li>
+                <li><span class="footer-static">Ruang Karya</span></li>
+                <li><span class="footer-static">Lini Perluasan</span></li>
               </ul>
             </div>
             <div>
               <h4>ARAH &amp; PRINSIP</h4>
               <ul>
-                <li><a href="profil-infotrink.html">Dokumentasi Berkelanjutan</a></li>
-                <li><a href="telusuri-info.html">Transparansi Tahapan</a></li>
-                <li><a href="kajian-riset.html">Batas Peran yang Jelas</a></li>
-                <li><a href="telusuri-info.html">Pembaruan Terukur</a></li>
-                <li><a href="telusuri-info.html">Arsip Lintas Waktu</a></li>
+                <li><span class="footer-static">Dokumentasi Berkelanjutan</span></li>
+                <li><span class="footer-static">Transparansi Tahapan</span></li>
+                <li><span class="footer-static">Batas Peran yang Jelas</span></li>
+                <li><span class="footer-static">Pembaruan Terukur</span></li>
+                <li><span class="footer-static">Arsip Lintas Waktu</span></li>
               </ul>
             </div>
           </div>
@@ -1637,7 +1635,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
     <div class="mob-dr-body">
       <div class="mob-main-view" id="mobMainView">
-        <p class="mob-menu-intro">Pilih salah satu menu di bawah ini untuk menelusuri halaman dan dokumentasi <span translate="no">INFOTRINK</span> secara terstruktur.</p>
+        <p class="mob-menu-intro">Pilih salah satu menu di bawah ini untuk melihat daftar topik <span translate="no">INFOTRINK</span> secara terstruktur.</p>
         <div class="mob-menu-grid" id="mobMenuGrid"></div>
       </div>
 
@@ -1675,49 +1673,6 @@ function brand(s){
     .trim();
   return esc(normalized).replace(/\bINFOTRINK\b/g, '<span translate="no">INFOTRINK</span>');
 }
-
-var FILE_MAP = {
-  "Tentang INFOTRINK": {
-    "Mengenal INFOTRINK": "profil-mengenal.html",
-    "Latar Belakang": "latar-belakang-info.html",
-    "Tujuan dan Maksud": "tujuan-maksud-info.html",
-    "Filosofi INFOTRINK": "nilai-filosofi.html",
-    "Visi dan Arah": "arah-visi.html"
-  },
-  "Ruang Gagasan": {
-    "Informasi dan Penjelasan": "info-penjelasan.html",
-    "Wawasan dan Pemahaman": "wawasan-pemahaman.html",
-    "Ide dan Pemikiran": "ide-pemikiran.html",
-    "Karya dan Kreasi": "karya-kreasi.html",
-    "Pengetahuan dan Pembelajaran": "pengetahuan-pembelajaran.html"
-  },
-  "Arah & Inovasi": {
-    "Pengembangan Identitas": "arah-identitas.html",
-    "Pengembangan Digital": "arah-digital.html",
-    "Pengembangan Kreativitas": "arah-kreativitas.html",
-    "Pengembangan Bidang": "arah-bidang.html",
-    "Rencana Pengembangan": "agenda-pengembangan.html"
-  },
-  "Rekam Jejak": {
-    "Awal Pembentukan": "awal-mula.html",
-    "Perjalanan INFOTRINK": "kronologi-perjalanan.html",
-    "Pencapaian Perkembangan": "capaian-tahapan.html",
-    "Tonggak Perjalanan": "tonggak-utama.html"
-  },
-  "Media Digital": {
-    "Media Sosial": "kanal-sosial.html",
-    "Media Pembangunan": "kanal-pembangunan.html",
-    "Media Karya": "kanal-karya.html"
-  }
-};
-
-var FOLDER_MAP = {
-  "Tentang INFOTRINK": "tentang-infotrink",
-  "Ruang Gagasan": "ruang-infotrink",
-  "Arah & Inovasi": "pengembangan-infotrink",
-  "Rekam Jejak": "jejak-infotrink",
-  "Media Digital": "media-digital"
-};
 
 var ICONS = {
   Lightbulb:'<svg class="stage-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>',
@@ -1784,15 +1739,6 @@ var OV_ACCENTS = {
 
 var state = { activeMenu:null, lastActiveMenu:null, scale:0, navPositions:{}, autoRO:null, measureRaf:0, layoutFrame:0 };
 
-function slug(s){
-  return String(s).toLowerCase().replace(/&/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
-}
-function subPageHref(menu, itemTitle){
-  var folder = FOLDER_MAP[menu] || slug(menu);
-  var fileName = (FILE_MAP[menu] && FILE_MAP[menu][itemTitle]) ? FILE_MAP[menu][itemTitle] : (slug(itemTitle) + "-page.html");
-  return "halaman/" + folder + "/" + fileName;
-}
-
 function renderOverlays(){
   var host = $("[data-overlays]"); if(!host) return;
   var html = "";
@@ -1811,7 +1757,7 @@ function renderOverlays(){
         + '<div class="ov-card-top"><span class="ov-num">'+String(i+1).padStart(2,"0")+'</span></div>'
         + '<div class="ov-title">'+brand(itemTitle)+'</div>'
         + '</div>'
-        + '<a class="ov-status" href="'+esc(subPageHref(menu, itemTitle))+'" title="Buka halaman '+esc(itemTitle)+'" aria-label="Buka halaman '+esc(itemTitle)+'">Buka Halaman →</a>'
+        + '<span class="ov-status" aria-disabled="true">Tersedia di Arsip</span>'
         + '</div>';
     }
     var xd = (1.88 + (total-1)*0.05 + 0.28).toFixed(2);
@@ -1879,20 +1825,20 @@ function showMobSubView(menuKey){
 
   if(eyebrow) eyebrow.textContent = "SUB-MENU";
   if(title) title.innerHTML = brand(menuKey);
-  if(subKicker) subKicker.textContent = data.items.length + " HALAMAN TERSEDIA";
+  if(subKicker) subKicker.textContent = data.items.length + " TOPIK TERSEDIA";
   if(subTitle) subTitle.innerHTML = brand(menuKey);
   if(subDesc) subDesc.innerHTML = brand(data.description);
 
   var html = "";
   for(var i=0;i<data.items.length;i++){
     var itemTitle = data.items[i];
-    html += '<a class="mob-sub-item" href="'+esc(subPageHref(menuKey, itemTitle))+'">'
+    html += '<div class="mob-sub-item" aria-disabled="true">'
       + '<span class="mob-sub-item-left">'
       + '<span class="mob-sub-num">'+String(i+1).padStart(2,"0")+'</span>'
       + '<span class="mob-sub-name">'+brand(itemTitle)+'</span>'
       + '</span>'
-      + '<span class="mob-sub-go">→</span>'
-      + '</a>';
+      + '<span class="mob-sub-go">•</span>'
+      + '</div>';
   }
   if(subList) subList.innerHTML = html;
 
