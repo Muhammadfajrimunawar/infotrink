@@ -57,7 +57,7 @@ body.menu-locked #container{overflow:hidden}
 .logo-pill{display:flex;align-items:center;gap:12px;padding:8px 22px 8px 10px;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.12);border:1px solid rgba(255,255,255,.6);text-decoration:none;cursor:pointer;flex-shrink:0}
 .logo-pill .icon{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(11,59,58,.15))}
 .logo-pill .text{width:125px;height:40px;object-fit:contain}
-.site-nav{display:flex;align-items:center;gap:26px;padding:10px 22px;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.10)}
+.site-nav{display:flex;align-items:center;gap:24px;padding:10px 24px;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.10)}
 .nav-link{font-size:13.5px;font-weight:600;color:var(--teal-deep);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent;letter-spacing:.15px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;line-height:1.2;transition:color .2s,border-color .2s;white-space:nowrap}
 .nav-link:hover{color:var(--teal)}
 .nav-link.on{font-weight:700;color:var(--teal);border-bottom-color:var(--teal)}
@@ -192,8 +192,8 @@ body.menu-locked #container{overflow:hidden}
   transform:translateY(10px);
   transition:opacity .18s ease .42s, transform .18s ease .42s;
 }
-.ov-h2{font-size:26px;font-weight:800;color:var(--teal-deep);margin:0;letter-spacing:-.3px;line-height:1.25;word-spacing:.08em}
-.ov-desc{font-size:14.5px;color:var(--teal-soft);margin:5px 0 0;font-weight:500;line-height:1.45;word-spacing:.05em}
+.ov-h2{font-size:26px;font-weight:800;color:var(--teal-deep);margin:0;letter-spacing:-.3px;line-height:1.25;word-spacing:.12em}
+.ov-desc{font-size:14.5px;color:var(--teal-soft);margin:6px 0 0;font-weight:500;line-height:1.5;word-spacing:.06em}
 .ov-divider{
   height:2px;
   background:linear-gradient(90deg,var(--teal),rgba(11,110,106,.12));
@@ -212,7 +212,7 @@ body.menu-locked #container{overflow:hidden}
   display:flex;
   flex-direction:column;
   justify-content:space-between;
-  padding:15px 18px;
+  padding:16px 19px;
   background:linear-gradient(145deg,#F3FBF9 0%,#E0F4EE 100%);
   border-radius:14px;
   border:1px solid rgba(11,110,106,.16);
@@ -232,7 +232,8 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 }
 .ov-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .ov-num{display:inline-block;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(11,110,106,.11);padding:3px 9px;border-radius:6px;letter-spacing:.6px}
-.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;word-spacing:.08em}
+.ov-title{font-size:15.5px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.38;margin-bottom:12px;display:flex;align-items:center;word-spacing:.14em;letter-spacing:.01em}
+.ov-title [translate="no"]{margin:0 2px}
 .ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;transition:background .2s ease}
 .ov-card:hover .ov-status{background:var(--teal-deep)}
 
@@ -466,7 +467,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .showcase-img-frame{position:relative;width:100%;height:310px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 12px 36px rgba(11,59,58,.16);border:5px solid #fff;z-index:1}
 .showcase-img-frame img{width:100%;height:100%;object-fit:cover;display:block}
 
-/* Kotak besar di atas judul masing-masing: background polos dihapus, diganti gambar */
 .showcase-content-box{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;overflow:hidden;background:transparent}
 .showcase-item-title{font-size:20px;font-weight:800;color:var(--teal-deep);margin:0;text-transform:uppercase;letter-spacing:.3px}
 .showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;background:var(--teal);color:#fff;border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;width:fit-content;transition:background .2s,transform .2s;box-shadow:0 4px 14px rgba(11,59,58,.15)}
@@ -588,7 +588,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
   .slide { width: 100% !important; height: auto !important; padding: 16px 16px 32px !important; overflow: visible !important; }
 
-  /* HEADER HP: Logo kiri & tombol garis tiga kanan sejajar */
   .site-header {
     position: relative !important;
     top: 0 !important;
@@ -611,7 +610,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
   .logo-pill .text { width: 96px; height: 28px; }
   .site-nav { display: none !important; }
 
-  /* Tombol Hamburger (Garis Tiga) sejajar dengan logo-pill */
   .mob-menu-toggle {
     display: inline-flex !important;
     flex-direction: column;
@@ -681,7 +679,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     transform: translateY(0) scale(1);
   }
 
-  /* Header Drawer */
   .mob-dr-head {
     background: linear-gradient(135deg, #0B3B3A 0%, #0E5E5A 100%);
     padding: 18px 18px 16px;
@@ -753,7 +750,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
   .mob-dr-body { padding: 18px 16px 20px; }
 
-  /* Tampilan Grid 2 Kolom (1-2, 3-4, 5-6) */
   .mob-menu-intro {
     font-size: 12.5px;
     line-height: 1.55;
@@ -842,12 +838,12 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     font-size: 13.5px;
     font-weight: 800;
     color: var(--teal-deep);
-    line-height: 1.3;
+    line-height: 1.32;
     margin-bottom: 8px;
     position: relative;
     z-index: 1;
     overflow-wrap: break-word;
-    word-spacing:.08em;
+    word-spacing:.12em;
   }
   .mob-card-meta {
     font-size: 10.5px;
@@ -914,7 +910,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     font-weight: 800;
     margin: 0 0 6px;
     line-height: 1.25;
-    word-spacing:.08em;
+    word-spacing:.12em;
   }
   .mob-sub-desc {
     font-size: 12.5px;
@@ -922,7 +918,7 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     color: rgba(255,255,255,.84);
     margin: 0;
     text-align: left;
-    word-spacing:.05em;
+    word-spacing:.06em;
   }
 
   .mob-sub-list {
@@ -971,9 +967,9 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     font-size: 13.5px;
     font-weight: 700;
     color: var(--teal-deep);
-    line-height: 1.35;
+    line-height: 1.38;
     overflow-wrap: break-word;
-    word-spacing:.08em;
+    word-spacing:.12em;
   }
   .mob-sub-go {
     width: 30px;
@@ -1001,7 +997,6 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     border-radius: 0 0 24px 24px;
   }
 
-  /* Overlay desktop disembunyikan di HP */
   .overlay-menu { display: none !important; }
 
   .hero-text { position: relative !important; left: 0 !important; top: 0 !important; width: 100% !important; margin-top: 6px; }
@@ -1137,12 +1132,11 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
             <nav class="site-nav" aria-label="Navigasi utama">
               <a class="nav-link" href="#" data-nav="Beranda">Beranda</a>
               <a class="nav-link" href="#" data-nav="Tentang INFOTRINK">Tentang <span translate="no">INFOTRINK</span></a>
-              <a class="nav-link" href="#" data-nav="Ruang INFOTRINK">Ruang <span translate="no">INFOTRINK</span></a>
-              <a class="nav-link" href="#" data-nav="Pengembangan INFOTRINK">Pengembangan <span translate="no">INFOTRINK</span></a>
-              <a class="nav-link" href="#" data-nav="Jejak INFOTRINK">Jejak <span translate="no">INFOTRINK</span></a>
+              <a class="nav-link" href="#" data-nav="Ruang Gagasan">Ruang Gagasan</a>
+              <a class="nav-link" href="#" data-nav="Arah &amp; Inovasi">Arah &amp; Inovasi</a>
+              <a class="nav-link" href="#" data-nav="Rekam Jejak">Rekam Jejak</a>
               <a class="nav-link" href="#" data-nav="Media Digital">Media Digital</a>
             </nav>
-            <!-- Tombol Garis Tiga Khusus HP -->
             <button type="button" class="mob-menu-toggle" id="mobMenuOpen" aria-label="Buka daftar isi menu" aria-controls="mobDrawer" aria-expanded="false">
               <span></span>
               <span></span>
@@ -1589,9 +1583,9 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
               <ul>
                 <li><a href="#" data-nav="Beranda">Beranda</a></li>
                 <li><a href="#" data-nav="Tentang INFOTRINK">Tentang <span translate="no">INFOTRINK</span></a></li>
-                <li><a href="#" data-nav="Ruang INFOTRINK">Ruang <span translate="no">INFOTRINK</span></a></li>
-                <li><a href="#" data-nav="Pengembangan INFOTRINK">Pengembangan <span translate="no">INFOTRINK</span></a></li>
-                <li><a href="#" data-nav="Jejak INFOTRINK">Jejak <span translate="no">INFOTRINK</span></a></li>
+                <li><a href="#" data-nav="Ruang Gagasan">Ruang Gagasan</a></li>
+                <li><a href="#" data-nav="Arah &amp; Inovasi">Arah &amp; Inovasi</a></li>
+                <li><a href="#" data-nav="Rekam Jejak">Rekam Jejak</a></li>
                 <li><a href="#" data-nav="Media Digital">Media Digital</a></li>
               </ul>
             </div>
@@ -1642,13 +1636,11 @@ a.ov-status:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
     </div>
 
     <div class="mob-dr-body">
-      <!-- TAMPILAN 1: DAFTAR ISI 2 KOLOM (1,2 / 3,4 / 5,6) -->
       <div class="mob-main-view" id="mobMainView">
         <p class="mob-menu-intro">Pilih salah satu menu di bawah ini untuk menelusuri halaman dan dokumentasi <span translate="no">INFOTRINK</span> secara terstruktur.</p>
         <div class="mob-menu-grid" id="mobMenuGrid"></div>
       </div>
 
-      <!-- TAMPILAN 2: SUB-MENU DENGAN TOMBOL KEMBALI -->
       <div class="mob-sub-view" id="mobSubView">
         <button type="button" class="mob-back-btn" id="mobBackBtn">← Kembali ke Daftar Isi</button>
         <div class="mob-sub-hero">
@@ -1678,13 +1670,10 @@ function esc(s){
 function brand(s){
   var normalized = String(s)
     .replace(/([A-Za-z])INFOTRINK/g, "$1 INFOTRINK")
-    .replace(/INFOTRINK([A-Za-z])/g, "INFOTRINK $1");
-  var parts = normalized.split("INFOTRINK"), out = "";
-  for(var i=0;i<parts.length;i++){
-    out += esc(parts[i]);
-    if(i < parts.length - 1) out += ' <span translate="no">INFOTRINK</span> ';
-  }
-  return out.replace(/\s{2,}/g, " ").trim();
+    .replace(/INFOTRINK([A-Za-z])/g, "INFOTRINK $1")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+  return esc(normalized).replace(/\bINFOTRINK\b/g, '<span translate="no">INFOTRINK</span>');
 }
 
 var FILE_MAP = {
@@ -1695,21 +1684,21 @@ var FILE_MAP = {
     "Filosofi INFOTRINK": "nilai-filosofi.html",
     "Visi dan Arah": "arah-visi.html"
   },
-  "Ruang INFOTRINK": {
+  "Ruang Gagasan": {
     "Informasi dan Penjelasan": "info-penjelasan.html",
     "Wawasan dan Pemahaman": "wawasan-pemahaman.html",
     "Ide dan Pemikiran": "ide-pemikiran.html",
     "Karya dan Kreasi": "karya-kreasi.html",
     "Pengetahuan dan Pembelajaran": "pengetahuan-pembelajaran.html"
   },
-  "Pengembangan INFOTRINK": {
+  "Arah & Inovasi": {
     "Pengembangan Identitas": "arah-identitas.html",
     "Pengembangan Digital": "arah-digital.html",
     "Pengembangan Kreativitas": "arah-kreativitas.html",
     "Pengembangan Bidang": "arah-bidang.html",
     "Rencana Pengembangan": "agenda-pengembangan.html"
   },
-  "Jejak INFOTRINK": {
+  "Rekam Jejak": {
     "Awal Pembentukan": "awal-mula.html",
     "Perjalanan INFOTRINK": "kronologi-perjalanan.html",
     "Pencapaian Perkembangan": "capaian-tahapan.html",
@@ -1720,6 +1709,14 @@ var FILE_MAP = {
     "Media Pembangunan": "kanal-pembangunan.html",
     "Media Karya": "kanal-karya.html"
   }
+};
+
+var FOLDER_MAP = {
+  "Tentang INFOTRINK": "tentang-infotrink",
+  "Ruang Gagasan": "ruang-infotrink",
+  "Arah & Inovasi": "pengembangan-infotrink",
+  "Rekam Jejak": "jejak-infotrink",
+  "Media Digital": "media-digital"
 };
 
 var ICONS = {
@@ -1747,15 +1744,15 @@ var SUB_MENUS = {
     description:"Mengenal identitas dasar, latar belakang, tujuan, filosofi, serta visi dan arah perjalanan INFOTRINK.",
     items:["Mengenal INFOTRINK","Latar Belakang","Tujuan dan Maksud","Filosofi INFOTRINK","Visi dan Arah"]
   },
-  "Ruang INFOTRINK":{
+  "Ruang Gagasan":{
     description:"Pusat informasi, wawasan, pemikiran, karya kreasi, serta materi pengetahuan dan pembelajaran.",
     items:["Informasi dan Penjelasan","Wawasan dan Pemahaman","Ide dan Pemikiran","Karya dan Kreasi","Pengetahuan dan Pembelajaran"]
   },
-  "Pengembangan INFOTRINK":{
+  "Arah & Inovasi":{
     description:"Inisiatif penguatan identitas, ekosistem digital, kreativitas, bidang garapan, dan rencana pengembangan.",
     items:["Pengembangan Identitas","Pengembangan Digital","Pengembangan Kreativitas","Pengembangan Bidang","Rencana Pengembangan"]
   },
-  "Jejak INFOTRINK":{
+  "Rekam Jejak":{
     description:"Rekam jejak dari awal pembentukan, perjalanan, pencapaian perkembangan, hingga tonggak penting.",
     items:["Awal Pembentukan","Perjalanan INFOTRINK","Pencapaian Perkembangan","Tonggak Perjalanan"]
   },
@@ -1765,24 +1762,23 @@ var SUB_MENUS = {
   }
 };
 
-/* Konfigurasi 6 Menu Utama untuk Drawer HP (2 kolom: 1-2, 3-4, 5-6) */
 var MOB_MENUS = [
   { key:"Beranda", label:"Beranda", meta:"Halaman Utama", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>' },
   { key:"Tentang INFOTRINK", label:"Tentang INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>' },
-  { key:"Ruang INFOTRINK", label:"Ruang INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>' },
-  { key:"Pengembangan INFOTRINK", label:"Pengembangan INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>' },
-  { key:"Jejak INFOTRINK", label:"Jejak INFOTRINK", meta:"4 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' },
+  { key:"Ruang Gagasan", label:"Ruang Gagasan", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>' },
+  { key:"Arah & Inovasi", label:"Arah & Inovasi", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>' },
+  { key:"Rekam Jejak", label:"Rekam Jejak", meta:"4 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' },
   { key:"Media Digital", label:"Media Digital", meta:"3 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>' }
 ];
 
-var NAV_X = { "Tentang INFOTRINK":640, "Ruang INFOTRINK":775, "Pengembangan INFOTRINK":935, "Jejak INFOTRINK":1075, "Media Digital":1175 };
+var NAV_X = { "Tentang INFOTRINK":640, "Ruang Gagasan":775, "Arah & Inovasi":935, "Rekam Jejak":1075, "Media Digital":1175 };
 var OV_LEFT = 60;
 var OV_TOP = 124;
 var OV_ACCENTS = {
   "Tentang INFOTRINK":["#0B6E6A","#0B3B3A"],
-  "Ruang INFOTRINK":["#0B6E6A","#0B3B3A"],
-  "Pengembangan INFOTRINK":["#0B6E6A","#0B3B3A"],
-  "Jejak INFOTRINK":["#0B6E6A","#0B3B3A"],
+  "Ruang Gagasan":["#0B6E6A","#0B3B3A"],
+  "Arah & Inovasi":["#0B6E6A","#0B3B3A"],
+  "Rekam Jejak":["#0B6E6A","#0B3B3A"],
   "Media Digital":["#0B6E6A","#0B3B3A"]
 };
 
@@ -1792,8 +1788,9 @@ function slug(s){
   return String(s).toLowerCase().replace(/&/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 }
 function subPageHref(menu, itemTitle){
+  var folder = FOLDER_MAP[menu] || slug(menu);
   var fileName = (FILE_MAP[menu] && FILE_MAP[menu][itemTitle]) ? FILE_MAP[menu][itemTitle] : (slug(itemTitle) + "-page.html");
-  return "halaman/" + slug(menu) + "/" + fileName;
+  return "halaman/" + folder + "/" + fileName;
 }
 
 function renderOverlays(){
@@ -1839,7 +1836,6 @@ function renderOverlays(){
   host.innerHTML = html;
 }
 
-/* ============ DRAWER MENU HP (2 KOLOM + SUB-MENU) ============ */
 function renderMobileMenuGrid(){
   var grid = $("#mobMenuGrid"); if(!grid) return;
   var html = "";
