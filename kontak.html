@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KONTAK & KONFIRMASI</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png">
+    <link rel="icon" type="image/png" sizes="192x192" href="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png">
+    <link rel="apple-touch-icon" href="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+        :root {
+            --navy-abyss: #061324;
+            --navy-core: #0F2942;
+            --navy-mid: #163B5E;
+            --blue-accent: #1E5AA8;
+            --gold: #C9A227;
+            --gold-soft: #E8C96A;
+            --bg-ivory: #FAF8F3;
+            --bg-soft: #F2ECE0;
+            --surface: #FFFFFF;
+            --ink: #0F2942;
+            --ink-body: #1A3652;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background-color: var(--bg-ivory);
+            color: var(--ink);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: var(--gold);
+            color: var(--navy-abyss);
+        }
+
+        /* BARIS ATAS BERWARNA BIRU */
+        .topbar {
+            width: 100%;
+            min-height: 62px;
+            padding: clamp(12px, 2vw, 16px) clamp(16px, 3.5vw, 36px);
+            background: linear-gradient(90deg, var(--navy-abyss) 0%, var(--navy-core) 50%, var(--navy-mid) 100%);
+            color: #FFFFFF;
+            border-bottom: 2px solid var(--gold);
+            box-shadow: 0 8px 24px rgba(6, 19, 36, 0.22);
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 12px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .brand {
+            font-size: clamp(11.5px, 1.1vw, 13px);
+            font-weight: 800;
+            letter-spacing: clamp(0.14em, 0.26em, 0.26em);
+            color: #F4E9C8;
+            text-decoration: none;
+            text-transform: uppercase;
+            justify-self: start;
+            min-width: 0;
+        }
+
+        .center-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(22px, 3.1vw, 38px);
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: #FFFFFF;
+            text-transform: uppercase;
+            text-align: center;
+            line-height: 1.15;
+            min-width: 0;
+        }
+
+        .back-btn {
+            font-size: clamp(11px, 1vw, 12px);
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            color: #F4E9C8;
+            text-decoration: none;
+            text-transform: uppercase;
+            border: 1.5px solid rgba(212, 175, 55, 0.85);
+            padding: 6px clamp(12px, 1.6vw, 18px);
+            border-radius: 999px;
+            justify-self: end;
+            white-space: nowrap;
+            transition: all 0.22s ease;
+        }
+
+        .back-btn:hover {
+            background: var(--gold);
+            color: var(--navy-abyss);
+        }
+
+        /* AWALAN: PANEL 3 KANAL DENGAN IKON UKURAN PAS */
+        .quick-channels-band {
+            width: 100%;
+            padding: clamp(20px, 3vw, 32px) clamp(16px, 3.5vw, 36px);
+            background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-soft) 100%);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: clamp(14px, 2vw, 22px);
+            align-items: stretch;
+        }
+
+        .quick-card {
+            min-width: 0;
+            border: 1.5px solid var(--navy-core);
+            border-radius: 12px;
+            background-color: var(--surface);
+            padding: clamp(16px, 2vw, 22px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+            box-shadow: 0 10px 24px rgba(15, 41, 66, 0.07);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quick-card > div {
+            min-width: 0;
+        }
+
+        .quick-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-soft), var(--gold));
+        }
+
+        .quick-top {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .quick-icon-box {
+            width: 40px;
+            height: 40px;
+            border: 1.5px solid var(--gold);
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--navy-abyss), var(--navy-core));
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .quick-icon-box svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .quick-label {
+            font-size: clamp(11.5px, 1vw, 12.5px);
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--navy-core);
+            min-width: 0;
+        }
+
+        .quick-content-block {
+            margin-top: 12px;
+            min-height: 76px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 0;
+        }
+
+        .quick-value {
+            font-size: clamp(13.5px, 1.25vw, 15px);
+            font-weight: 700;
+            color: var(--blue-accent);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+            line-height: 1.55;
+        }
+
+        .quick-value:hover {
+            text-decoration: underline;
+        }
+
+        .phone-split-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .phone-split-item {
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr);
+            align-items: center;
+            column-gap: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #C8D6E6;
+            min-width: 0;
+        }
+
+        .phone-split-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .phone-tag {
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--navy-core);
+            background-color: #EAF0F8;
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid #C8D6E6;
+            white-space: nowrap;
+        }
+
+        .phone-trigger-btn {
+            background: transparent;
+            border: none;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(13px, 1.15vw, 14px);
+            font-weight: 700;
+            color: var(--blue-accent);
+            text-align: right;
+            overflow-wrap: anywhere;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 6px;
+            transition: color 0.2s ease;
+        }
+
+        .phone-trigger-btn:hover {
+            color: var(--navy-core);
+            text-decoration: underline;
+        }
+
+        .phone-trigger-badge {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            color: var(--navy-core);
+            background: rgba(201, 162, 39, 0.2);
+            border: 1px solid rgba(201, 162, 39, 0.65);
+            border-radius: 999px;
+            padding: 2px 7px;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+
+        .quick-note {
+            font-size: clamp(12.5px, 1.1vw, 13.5px);
+            line-height: 1.65;
+            font-weight: 400;
+            color: var(--ink-body);
+            text-align: justify;
+            text-justify: inter-word;
+            padding-top: 10px;
+            border-top: 1px solid #E4ECF5;
+        }
+
+        /* MODAL PILIHAN APLIKASI CHAT */
+        .chat-picker-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(6, 19, 36, 0.66);
+            backdrop-filter: blur(4px);
+            z-index: 999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+        }
+
+        .chat-picker-backdrop.is-open {
+            display: flex;
+        }
+
+        .chat-picker-modal {
+            width: 100%;
+            max-width: 440px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F0 100%);
+            border: 2px solid var(--navy-core);
+            border-radius: 16px;
+            box-shadow: 0 24px 60px rgba(6, 19, 36, 0.35), 0 0 0 4px rgba(201, 162, 39, 0.28);
+            overflow: hidden;
+            animation: pickerPop 0.18s ease-out;
+        }
+
+        @keyframes pickerPop {
+            from { opacity: 0; transform: translateY(10px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .chat-picker-header {
+            padding: 16px 20px;
+            background: linear-gradient(90deg, var(--navy-abyss) 0%, var(--navy-core) 100%);
+            border-bottom: 2px solid var(--gold);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .chat-picker-title-wrap {
+            min-width: 0;
+        }
+
+        .chat-picker-kicker {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--gold-soft);
+        }
+
+        .chat-picker-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: #FFFFFF;
+        }
+
+        .chat-picker-close {
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            border: 1.5px solid rgba(232, 201, 106, 0.8);
+            background: rgba(255, 255, 255, 0.08);
+            color: #F7EED3;
+            font-size: 18px;
+            line-height: 1;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+
+        .chat-picker-close:hover {
+            background: var(--gold);
+            color: var(--navy-abyss);
+        }
+
+        .chat-picker-body {
+            padding: 18px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .chat-picker-main {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            min-width: 0;
+        }
+
+        .chat-picker-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 10px 14px;
+            background: #EAF0F8;
+            border: 1px solid #C8D6E6;
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--navy-core);
+        }
+
+        .chat-picker-number {
+            font-weight: 800;
+            color: var(--blue-accent);
+        }
+
+        .chat-app-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 11px;
+        }
+
+        .chat-app-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 13px;
+            border-radius: 10px;
+            border: 1.5px solid rgba(15, 41, 66, 0.22);
+            background: #FFFFFF;
+            color: var(--navy-core);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 13.5px;
+            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+            cursor: pointer;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .chat-app-btn:hover {
+            transform: translateY(-2px);
+            border-color: var(--gold);
+            box-shadow: 0 10px 20px rgba(15, 41, 66, 0.12);
+            background: #FDFBF5;
+        }
+
+        .chat-app-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 9px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: #FFFFFF;
+        }
+
+        .chat-app-icon svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+            fill: currentColor;
+        }
+
+        .chat-app-icon.wa { background: linear-gradient(135deg, #1EBE5D, #128C43); }
+        .chat-app-icon.msg { background: linear-gradient(135deg, #0099FF, #006AFF); }
+        .chat-app-icon.tg { background: linear-gradient(135deg, #37AEE2, #1D8CC2); }
+        .chat-app-icon.wc { background: linear-gradient(135deg, #2DC100, #1D9600); }
+
+        .chat-app-label-wrap {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            text-align: left;
+        }
+
+        .chat-app-name {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--navy-core);
+            line-height: 1.2;
+        }
+
+        .chat-app-sub {
+            font-size: 10.5px;
+            font-weight: 600;
+            color: var(--ink-body);
+            margin-top: 2px;
+        }
+
+        .wechat-qr-panel {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1.5px solid rgba(29, 150, 0, 0.45);
+            background: linear-gradient(180deg, #F6FDF5 0%, #FFFFFF 100%);
+            text-align: center;
+            min-width: 0;
+        }
+
+        .wechat-qr-panel.is-open {
+            display: flex;
+        }
+
+        .wechat-qr-frame {
+            width: 204px;
+            height: 204px;
+            padding: 10px;
+            background: #FFFFFF;
+            border: 2px solid #1D9600;
+            border-radius: 12px;
+            box-shadow: 0 10px 24px rgba(15, 41, 66, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .wechat-qr-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            border-radius: 6px;
+        }
+
+        .wechat-qr-number {
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            color: var(--navy-core);
+        }
+
+        .wechat-qr-caption {
+            font-size: 12px;
+            line-height: 1.55;
+            color: var(--ink-body);
+            max-width: 320px;
+        }
+
+        .chat-picker-note {
+            font-size: 11.5px;
+            line-height: 1.55;
+            color: var(--ink-body);
+            border-top: 1px dashed #C8D6E6;
+            padding-top: 10px;
+        }
+
+        /* PITA PERNYATAAN SINGKAT */
+        .contact-strip {
+            width: 100%;
+            padding: clamp(18px, 2.4vw, 24px) clamp(16px, 3.5vw, 36px);
+            background: linear-gradient(120deg, var(--navy-abyss) 0%, var(--navy-core) 55%, var(--navy-mid) 100%);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .contact-strip p {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: clamp(20px, 2.6vw, 32px);
+            line-height: 1.32;
+            font-weight: 600;
+            color: #F7EED3;
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        /* AREA UTAMA: KIRI FORM KONFIRMASI & LAMPIRAN, KANAN PANDUAN RINGKAS */
+        .workspace-grid {
+            width: 100%;
+            display: grid;
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+            background-color: var(--surface);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .confirm-panel {
+            min-width: 0;
+            padding: clamp(22px, 3.2vw, 36px);
+            border-right: 1.5px solid rgba(201, 162, 39, 0.55);
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #FCFBF7 100%);
+        }
+
+        .confirm-panel h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(26px, 3.3vw, 40px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            color: var(--navy-core);
+            padding-bottom: 10px;
+            border-bottom: 1.5px solid var(--gold);
+        }
+
+        .confirm-panel > p {
+            font-size: clamp(13.5px, 1.15vw, 14.5px);
+            line-height: 1.72;
+            font-weight: 400;
+            color: var(--ink-body);
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .confirm-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            min-width: 0;
+        }
+
+        .two-col-fields {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .field-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 0;
+        }
+
+        .field-group label {
+            font-size: clamp(11px, 1vw, 12px);
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--navy-core);
+        }
+
+        .field-group input,
+        .field-group textarea {
+            width: 100%;
+            min-width: 0;
+            padding: 11px 14px;
+            border: 1.5px solid var(--navy-core);
+            border-radius: 6px;
+            background-color: #FFFFFF;
+            color: var(--navy-core);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(13.5px, 1.15vw, 14.5px);
+            font-weight: 400;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .field-group input:focus,
+        .field-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.2);
+        }
+
+        .file-box {
+            border: 1.5px dashed var(--blue-accent);
+            border-radius: 8px;
+            background-color: #F7FAFE;
+            padding: clamp(12px, 1.6vw, 16px);
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            min-width: 0;
+        }
+
+        .file-box input[type="file"] {
+            width: 100%;
+            max-width: 100%;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: clamp(12.5px, 1.05vw, 13.5px);
+            color: var(--navy-core);
+        }
+
+        .file-hint {
+            font-size: 12.5px;
+            line-height: 1.58;
+            color: var(--ink-body);
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .file-preview-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .file-preview-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 8px 10px;
+            background-color: #FFFFFF;
+            border: 1px solid #C8D6E6;
+            border-radius: 5px;
+            font-size: 13px;
+            color: var(--navy-core);
+            min-width: 0;
+        }
+
+        .file-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 10px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .file-thumb {
+            width: 36px;
+            height: 36px;
+            object-fit: cover;
+            border: 1px solid #C8D6E6;
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .file-name {
+            font-weight: 600;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        .file-size {
+            font-size: 12px;
+            color: var(--blue-accent);
+            white-space: nowrap;
+        }
+
+        .remove-file-btn {
+            background: transparent;
+            border: 1px solid var(--navy-core);
+            border-radius: 4px;
+            color: var(--navy-core);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 5px 10px;
+            cursor: pointer;
+            text-transform: uppercase;
+            flex-shrink: 0;
+        }
+
+        .remove-file-btn:hover {
+            background-color: var(--navy-core);
+            color: #FFFFFF;
+        }
+
+        .field-group textarea {
+            min-height: 115px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            align-self: flex-start;
+            padding: 13px 26px;
+            background: linear-gradient(90deg, var(--navy-abyss), var(--navy-core));
+            color: #FFFFFF;
+            border: 1.5px solid var(--gold);
+            border-radius: 6px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12.5px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.22s ease;
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            background: var(--gold);
+            color: var(--navy-abyss);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+        }
+
+        .confirm-status {
+            display: none;
+            padding: 14px 16px;
+            border: 1.5px solid var(--blue-accent);
+            border-radius: 6px;
+            background-color: #EAF0F8;
+            color: var(--navy-core);
+            font-size: 14px;
+            line-height: 1.65;
+            font-weight: 500;
+            text-align: justify;
+            text-justify: inter-word;
+            overflow-wrap: anywhere;
+        }
+
+        /* PANEL SAMPING KANAN: KETENTUAN & ALUR KONFIRMASI */
+        .guide-panel {
+            min-width: 0;
+            padding: clamp(22px, 3vw, 34px) clamp(18px, 2.8vw, 32px);
+            background: linear-gradient(180deg, #F5F1E8 0%, #ECE4D4 100%);
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .guide-panel h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(22px, 2.4vw, 27px);
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--navy-core);
+            padding-bottom: 10px;
+            border-bottom: 1.5px solid var(--gold);
+        }
+
+        .guide-item {
+            background: rgba(255, 255, 255, 0.82);
+            border: 1px solid rgba(15, 41, 66, 0.2);
+            border-left: 4px solid var(--gold);
+            border-radius: 6px;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 0;
+        }
+
+        .guide-item h3 {
+            font-size: 12.5px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--blue-accent);
+        }
+
+        .guide-item p {
+            font-size: clamp(13px, 1.1vw, 14px);
+            line-height: 1.68;
+            font-weight: 400;
+            color: var(--ink-body);
+            text-align: justify;
+            text-justify: inter-word;
+            overflow-wrap: anywhere;
+        }
+
+        /* JALUR KOORDINASI & TINDAK LANJUT */
+        .direct-dispatch-band {
+            width: 100%;
+            padding: clamp(24px, 3.2vw, 36px) clamp(16px, 3.5vw, 36px);
+            background: linear-gradient(115deg, var(--navy-abyss) 0%, var(--navy-core) 60%, var(--navy-mid) 100%);
+            border-bottom: 2px solid var(--gold);
+            color: #FFFFFF;
+        }
+
+        .dispatch-inner {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            gap: 24px 28px;
+            align-items: center;
+        }
+
+        .dispatch-copy {
+            min-width: 0;
+        }
+
+        .dispatch-copy h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(24px, 2.9vw, 36px);
+            font-weight: 700;
+            color: #F7EED3;
+            margin-bottom: 10px;
+            line-height: 1.15;
+        }
+
+        .dispatch-copy p {
+            font-size: clamp(13.5px, 1.15vw, 14.8px);
+            line-height: 1.8;
+            color: #E5EDF7;
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .dispatch-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: flex-end;
+            min-width: 0;
+        }
+
+        .action-pill-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 18px;
+            border-radius: 999px;
+            font-size: clamp(11px, 1vw, 12px);
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: 1.5px solid var(--gold);
+            color: #F7EED3;
+            background: rgba(255, 255, 255, 0.06);
+            transition: all 0.22s ease;
+            text-align: center;
+            cursor: pointer;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .action-pill-link:hover {
+            background: var(--gold);
+            color: var(--navy-abyss);
+        }
+
+        /* KETENTUAN PENGIRIMAN & KELENGKAPAN DATA */
+        .protocol-matrix-band {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            background: var(--surface);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .protocol-cell {
+            min-width: 0;
+            padding: clamp(22px, 3vw, 34px) clamp(16px, 3.5vw, 36px);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .protocol-cell:first-child {
+            border-right: 1.5px solid rgba(201, 162, 39, 0.55);
+            background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F0 100%);
+        }
+
+        .protocol-cell:last-child {
+            background: linear-gradient(180deg, #FBF9F4 0%, #F2ECE0 100%);
+        }
+
+        .protocol-cell h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(22px, 2.3vw, 26px);
+            font-weight: 700;
+            color: var(--navy-core);
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(201, 162, 39, 0.5);
+            line-height: 1.2;
+        }
+
+        .protocol-cell p {
+            font-size: clamp(13.5px, 1.15vw, 14.5px);
+            line-height: 1.8;
+            color: var(--ink-body);
+            text-align: justify;
+            text-justify: inter-word;
+            overflow-wrap: anywhere;
+        }
+
+        /* FOOTER HAK CIPTA */
+        .copyright-bar {
+            width: 100%;
+            padding: 17px clamp(16px, 3.5vw, 36px);
+            background: linear-gradient(90deg, var(--navy-abyss) 0%, var(--navy-core) 50%, var(--navy-mid) 100%);
+            color: var(--gold-soft);
+            font-size: clamp(10.5px, 1vw, 11.5px);
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            text-align: center;
+            line-height: 1.55;
+        }
+
+        /* DESKTOP / LAPTOP & PC: MODAL LEBAR MENYAMPING KIRI-KANAN (HP & TABLET TIDAK DIUBAH) */
+        @media (min-width: 961px) {
+            .chat-picker-backdrop.is-open {
+                align-items: flex-start;
+                padding: 96px 28px 24px;
+                overflow-y: auto;
+            }
+
+            .chat-picker-modal {
+                max-width: 780px;
+                max-height: calc(100dvh - 120px);
+                display: flex;
+                flex-direction: column;
+                border-radius: 18px;
+                box-shadow: 0 28px 70px rgba(6, 19, 36, 0.45), 0 0 0 4px rgba(201, 162, 39, 0.34);
+            }
+
+            .chat-picker-header {
+                position: sticky;
+                top: 0;
+                z-index: 2;
+                flex-shrink: 0;
+                padding: 16px 24px;
+            }
+
+            .chat-picker-body {
+                display: block;
+                padding: 20px 24px 22px;
+                overflow-y: auto;
+            }
+
+            .chat-picker-modal.has-qr .chat-picker-body {
+                display: grid;
+                grid-template-columns: minmax(0, 1.05fr) minmax(245px, 0.95fr);
+                gap: 20px;
+                align-items: stretch;
+            }
+
+            .chat-picker-modal.has-qr .wechat-qr-panel.is-open {
+                margin: 0;
+                padding: 18px;
+                border-radius: 14px;
+                box-shadow: inset 0 0 0 1px rgba(29, 150, 0, 0.14);
+            }
+
+            .chat-picker-modal.has-qr .wechat-qr-frame {
+                width: 210px;
+                height: 210px;
+            }
+        }
+
+        /* TABLET & LAYAR MENENGAH */
+        @media (max-width: 1080px) {
+            .quick-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .quick-content-block {
+                min-height: auto;
+            }
+        }
+
+        @media (max-width: 960px) {
+            .workspace-grid,
+            .two-col-fields,
+            .dispatch-inner,
+            .protocol-matrix-band {
+                grid-template-columns: 1fr;
+            }
+
+            .confirm-panel {
+                border-right: none;
+                border-bottom: 1.5px solid rgba(201, 162, 39, 0.55);
+            }
+
+            .protocol-cell:first-child {
+                border-right: none;
+                border-bottom: 1.5px solid rgba(201, 162, 39, 0.55);
+            }
+
+            .dispatch-actions {
+                justify-content: flex-start;
+            }
+        }
+
+        /* HP & LAYAR SEMPIT */
+        @media (max-width: 640px) {
+            .topbar {
+                grid-template-columns: 1fr auto;
+                padding: 14px 18px;
+            }
+
+            .center-title {
+                grid-column: 1 / -1;
+                order: 3;
+                font-size: 25px;
+            }
+
+            .submit-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .action-pill-link {
+                width: 100%;
+            }
+
+            .chat-app-grid {
+                grid-template-columns: 1fr;
+            }
+
+            /* Scroll atas-bawah khusus modal di HP agar header & tombol tutup selalu bisa dijangkau */
+            .chat-picker-backdrop.is-open {
+                align-items: flex-start;
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+                padding: 12px;
+            }
+
+            .chat-picker-modal {
+                max-height: calc(100dvh - 24px);
+                display: flex;
+                flex-direction: column;
+                margin: auto 0;
+            }
+
+            .chat-picker-header {
+                position: sticky;
+                top: 0;
+                z-index: 2;
+                flex-shrink: 0;
+            }
+
+            .chat-picker-body {
+                overflow-y: auto;
+                -webkit-overflow-scrolling: touch;
+                overscroll-behavior: contain;
+            }
+
+            .wechat-qr-frame {
+                width: 168px;
+                height: 168px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .phone-split-item {
+                grid-template-columns: 1fr;
+                row-gap: 5px;
+            }
+
+            .phone-tag {
+                justify-self: start;
+            }
+
+            .phone-trigger-btn {
+                text-align: left;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="brand">INFOTRINK</a>
+        <div class="center-title">KONTAK & KONFIRMASI</div>
+        <a href="pembuka.html" class="back-btn">KEMBALI</a>
+    </header>
+
+    <main>
+        <!-- AWALAN: 3 KANAL DENGAN IKON UKURAN PAS -->
+        <section class="quick-channels-band">
+            <div class="quick-grid">
+                <div class="quick-card">
+                    <div>
+                        <div class="quick-top">
+                            <div class="quick-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <polyline points="3,7 12,13 21,7" />
+                                </svg>
+                            </div>
+                            <div class="quick-label">KONTAK EMAIL</div>
+                        </div>
+                        <div class="quick-content-block">
+                            <a href="mailto:muhfajrimunawar@gmail.com" class="quick-value">muhfajrimunawar@gmail.com</a>
+                        </div>
+                    </div>
+                    <p class="quick-note">
+                        Alamat email utama untuk konfirmasi rujukan informasi, pengiriman berkas, dan koordinasi tertulis.
+                    </p>
+                </div>
+
+                <div class="quick-card">
+                    <div>
+                        <div class="quick-top">
+                            <div class="quick-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="quick-label">KONTAK TELEPON / PESAN</div>
+                        </div>
+                        <div class="quick-content-block">
+                            <div class="phone-split-list">
+                                <div class="phone-split-item">
+                                    <span class="phone-tag">PERSONAL</span>
+                                    <button type="button" class="phone-trigger-btn" onclick="bukaPilihanChat('PERSONAL', '6282254512722', '+62 822-5451-2722')">
+                                        <span>+62 822-5451-2722</span>
+                                        <span class="phone-trigger-badge">Pilih Chat</span>
+                                    </button>
+                                </div>
+                                <div class="phone-split-item">
+                                    <span class="phone-tag">BISNIS</span>
+                                    <button type="button" class="phone-trigger-btn" onclick="bukaPilihanChat('BISNIS', '6288994683783', '+62 889-9468-3783')">
+                                        <span>+62 889-9468-3783</span>
+                                        <span class="phone-trigger-badge">Pilih Chat</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="quick-note">
+                        Klik nomor untuk memilih aplikasi pesan (WhatsApp, Messenger, Telegram, atau WeChat) sesuai keperluan.
+                    </p>
+                </div>
+
+                <div class="quick-card">
+                    <div>
+                        <div class="quick-top">
+                            <div class="quick-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+                                    <circle cx="12" cy="9.5" r="2.5" />
+                                </svg>
+                            </div>
+                            <div class="quick-label">ALAMAT TEMPAT</div>
+                        </div>
+                        <div class="quick-content-block">
+                            <div class="quick-value">
+                                Jl. Karet Pasar No.22, Karet Kuningan Setiabudi , Jakarta Selatan 19240
+                            </div>
+                        </div>
+                    </div>
+                    <p class="quick-note">
+                        Lokasi alamat rujukan untuk keperluan administrasi, surat-menyurat, dan koordinasi lanjutan.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PITA PERNYATAAN SINGKAT -->
+        <section class="contact-strip">
+            <p>
+                Komunikasi yang terbuka dan konfirmasi yang jelas menjaga setiap langkah tetap terarah serta dapat dipertanggungjawabkan.
+            </p>
+        </section>
+
+        <!-- AREA FORM KONFIRMASI & PANDUAN -->
+        <section class="workspace-grid">
+            <div class="confirm-panel">
+                <h1>FORM KONFIRMASI SINGKAT</h1>
+                <p>
+                    Lengkapi rincian konfirmasi di bawah ini dan lampirkan dokumen, gambar, atau berkas pendukung apabila diperlukan agar langsung terkirim ke muhfajrimunawar@gmail.com.
+                </p>
+
+                <form class="confirm-form" onsubmit="kirimKonfirmasi(event)">
+                    <div class="two-col-fields">
+                        <div class="field-group">
+                            <label for="nama">NAMA LENGKAP</label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="kontak">EMAIL ATAU NOMOR TELEPON PENGIRIM</label>
+                            <input type="text" id="kontak" name="kontak" placeholder="Contoh: nama@gmail.com atau +62 8xx" required>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="keperluan">JENIS KONFIRMASI</label>
+                        <input type="text" id="keperluan" name="keperluan" placeholder="Ketik jenis konfirmasi di sini" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="lampiranFile">LAMPIRAN FILE (DOKUMEN, GAMBAR, PDF, DLL.)</label>
+                        <div class="file-box">
+                            <input
+                                type="file"
+                                id="lampiranFile"
+                                name="lampiranFile"
+                                multiple
+                                accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.zip,.rar"
+                                onchange="renderDaftarFile()"
+                            >
+                            <div class="file-hint">
+                                Mendukung beberapa file sekaligus (gambar, dokumen Word/Excel/PDF, presentasi, teks, atau arsip). Batas ukuran maksimal 10 MB per file.
+                            </div>
+                            <ul id="daftarFile" class="file-preview-list"></ul>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="pesan">CATATAN KONFIRMASI</label>
+                        <textarea id="pesan" name="pesan" placeholder="Tuliskan pokok hal yang ingin dikonfirmasi atau keterangan file yang dilampirkan..." required></textarea>
+                    </div>
+
+                    <button type="submit" id="btnKirim" class="submit-btn">Kirim konfirmasi</button>
+                    <div id="statusKonfirmasi" class="confirm-status"></div>
+                </form>
+            </div>
+
+            <aside class="guide-panel">
+                <h2>PANDUAN KONFIRMASI</h2>
+
+                <div class="guide-item">
+                    <h3>PENGIRIMAN OTOMATIS</h3>
+                    <p>
+                        Pesan dan file lampiran langsung dikirim ke muhfajrimunawar@gmail.com melalui layanan Google Apps Script tanpa perlu membuka aplikasi email secara manual.
+                    </p>
+                </div>
+
+                <div class="guide-item">
+                    <h3>LAMPIRAN BERKAS</h3>
+                    <p>
+                        Pilih satu atau beberapa file sebelum menekan tombol kirim. Untuk file gambar akan tampil pratinjau kecilnya dan setiap file dapat dihapus satu per satu sebelum dikirim.
+                    </p>
+                </div>
+
+                <div class="guide-item">
+                    <h3>ALAMAT TEMPAT &amp; TELEPON</h3>
+                    <p>
+                        Alamat tempat berada di Jl. Karet Pasar No.22, Karet Kuningan Setiabudi , Jakarta Selatan 19240, dengan kontak telepon personal +62 822-5451-2722 serta bisnis +62 889-9468-3783.
+                    </p>
+                </div>
+            </aside>
+        </section>
+
+        <!-- JALUR KOORDINASI & TINDAK LANJUT -->
+        <section class="direct-dispatch-band">
+            <div class="dispatch-inner">
+                <div class="dispatch-copy">
+                    <h2>Jalur Koordinasi &amp; Tindak Lanjut</h2>
+                    <p>
+                        Apabila keperluan konfirmasi membutuhkan tindak lanjut cepat di luar pengisian formulir, tersedia akses langsung ke alamat email utama maupun jalur telepon personal dan bisnis agar komunikasi tetap terjaga.
+                    </p>
+                </div>
+                <div class="dispatch-actions">
+                    <a href="mailto:muhfajrimunawar@gmail.com" class="action-pill-link">Kirim Email Langsung</a>
+                    <button type="button" class="action-pill-link" onclick="bukaPilihanChat('PERSONAL', '6282254512722', '+62 822-5451-2722')">Telepon Personal</button>
+                    <button type="button" class="action-pill-link" onclick="bukaPilihanChat('BISNIS', '6288994683783', '+62 889-9468-3783')">Telepon Bisnis</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- KETENTUAN PENGIRIMAN & KELENGKAPAN DATA -->
+        <section class="protocol-matrix-band">
+            <div class="protocol-cell">
+                <h3>Kelengkapan Identitas &amp; Tujuan Konfirmasi</h3>
+                <p>
+                    Pastikan nama lengkap, kontak pengirim yang aktif, serta jenis konfirmasi diisi dengan jelas agar setiap kiriman yang masuk ke muhfajrimunawar@gmail.com dapat dikenali pokok keperluannya tanpa perlu penelusuran ulang.
+                </p>
+            </div>
+            <div class="protocol-cell">
+                <h3>Ketertiban Berkas &amp; Arsip Lampiran</h3>
+                <p>
+                    Setiap berkas yang dilampirkan maksimal 10 MB per file dan sebaiknya diberi keterangan ringkas pada catatan konfirmasi sehingga dokumen, gambar, atau arsip pendukung dapat diperiksa secara runtut.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="copyright-bar">
+        © 2026 INFOTRINK. SELURUH HAK CIPTA DILINDUNGI UNDANG-UNDANG.
+    </footer>
+
+    <!-- MODAL PILIHAN APLIKASI CHAT -->
+    <div id="chatPickerModal" class="chat-picker-backdrop" role="dialog" aria-modal="true" aria-labelledby="chatPickerTitle" onclick="tutupPilihanChatBackdrop(event)">
+        <div class="chat-picker-modal">
+            <div class="chat-picker-header">
+                <div class="chat-picker-title-wrap">
+                    <div id="chatPickerKicker" class="chat-picker-kicker">JALUR PERSONAL</div>
+                    <div id="chatPickerTitle" class="chat-picker-title">Pilih Aplikasi Chat</div>
+                </div>
+                <button type="button" class="chat-picker-close" aria-label="Tutup" onclick="tutupPilihanChat()">&times;</button>
+            </div>
+            <div class="chat-picker-body">
+                <div class="chat-picker-main">
+                    <div class="chat-picker-meta">
+                        <span>Nomor Tujuan</span>
+                        <span id="chatPickerNumber" class="chat-picker-number">+62 822-5451-2722</span>
+                    </div>
+                    <div class="chat-app-grid">
+                        <a id="linkWhatsApp" href="#" target="_blank" rel="noopener noreferrer" class="chat-app-btn">
+                            <span class="chat-app-icon wa" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.24-8.43zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.19 6.46 6.62 2.03 12.08 2.03c2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.46-4.43 9.89-9.87 9.89zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                                </svg>
+                            </span>
+                            <span class="chat-app-label-wrap">
+                                <span class="chat-app-name">WhatsApp</span>
+                                <span class="chat-app-sub">Buka chat WA</span>
+                            </span>
+                        </a>
+
+                        <a id="linkMessenger" href="#" target="_blank" rel="noopener noreferrer" class="chat-app-btn">
+                            <span class="chat-app-icon msg" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 0C5.28 0 0 4.97 0 11.68c0 3.51 1.44 6.54 3.79 8.64.2.18.32.43.33.7l.07 2.18c.02.7.74 1.15 1.38.86l2.43-1.07c.24-.11.51-.13.77-.06 1.18.32 2.44.5 3.77.5 6.72 0 12-4.97 12-11.68S18.72 0 12 0zm1.2 15.72l-3.05-3.25-5.96 3.25 6.55-6.95 3.12 3.25 5.89-3.25-6.55 6.95z"/>
+                                </svg>
+                            </span>
+                            <span class="chat-app-label-wrap">
+                                <span class="chat-app-name">Messenger</span>
+                                <span class="chat-app-sub">Buka chat Meta</span>
+                            </span>
+                        </a>
+
+                        <a id="linkTelegram" href="#" target="_blank" rel="noopener noreferrer" class="chat-app-btn">
+                            <span class="chat-app-icon tg" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M23.91 3.79L20.3 20.84c-.27 1.21-.98 1.51-1.99.94l-5.5-4.05-2.65 2.55c-.29.3-.54.54-1.11.54l.4-5.64 10.26-9.27c.45-.4-.1-.62-.69-.22L7.34 13.38l-5.46-1.71c-1.19-.37-1.21-1.19.25-1.76L22.48 1.66c.99-.37 1.86.23 1.43 2.13z"/>
+                                </svg>
+                            </span>
+                            <span class="chat-app-label-wrap">
+                                <span class="chat-app-name">Telegram</span>
+                                <span class="chat-app-sub">Buka chat TG</span>
+                            </span>
+                        </a>
+
+                        <button id="btnWeChat" type="button" class="chat-app-btn" onclick="tampilkanQrWeChat()">
+                            <span class="chat-app-icon wc" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M8.69 4C4.44 4 1 6.84 1 10.35c0 1.98 1.1 3.75 2.82 4.91l-.71 2.13 2.26-1.13c1.04.29 2.15.46 3.32.46.32 0 .64-.02.95-.05-.21-.68-.33-1.4-.33-2.15 0-3.79 3.49-6.86 7.8-6.86.24 0 .48.01.71.03C15.96 5.56 12.63 4 8.69 4zm-2.5 4.2a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zm5.2 0a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zm5.26 1.56c-3.54 0-6.41 2.47-6.41 5.51s2.87 5.51 6.41 5.51c.86 0 1.69-.15 2.44-.42l1.86.93-.58-1.75c1.38-.94 2.28-2.38 2.28-4.02 0-3.04-2.87-5.51-6.41-5.51zm-2.12 3.42a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zm4.24 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6z"/>
+                                </svg>
+                            </span>
+                            <span class="chat-app-label-wrap">
+                                <span class="chat-app-name">WeChat</span>
+                                <span class="chat-app-sub">Tampilkan QR</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="chat-picker-note">
+                        WhatsApp &amp; Telegram langsung mengarah ke nomor tujuan. Untuk WeChat, klik tombol WeChat untuk menampilkan QR sesuai nomor (822 atau 8899).
+                    </div>
+                </div>
+
+                <div id="wechatQrPanel" class="wechat-qr-panel" aria-live="polite">
+                    <div class="wechat-qr-frame">
+                        <img id="wechatQrImg" src="IMG-20261219-WA0005.jpg" alt="QR Code WeChat">
+                    </div>
+                    <div id="wechatQrNumber" class="wechat-qr-number">+62 822-5451-2722</div>
+                    <div class="wechat-qr-caption">
+                        Pindai kode QR WeChat di atas untuk jalur nomor yang dipilih.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwGnzrBoCLI1rGUoeFwjRA9Xrzm1XsNBW0IZtOlQys3jNil37n9Ut-GiJSaieNVUdFY/exec";
+        const MAX_UKURAN_FILE = 10 * 1024 * 1024; // 10 MB
+        let daftarLampiran = [];
+        let activeChatNumberFormatted = "+62 822-5451-2722";
+        let activeChatQrSrc = "IMG-20261219-WA0005.jpg";
+
+        /* Konfigurasi tautan aplikasi chat & QR WeChat per jalur */
+        const CHAT_PROFILES = {
+            "6282254512722": {
+                whatsapp: "https://wa.me/6282254512722",
+                messenger: "https://m.me/Jri.munawar",
+                telegram: "https://t.me/+6282254512722",
+                wechatQr: "IMG-20261219-WA0005.jpg"
+            },
+            "6288994683783": {
+                whatsapp: "https://wa.me/6288994683783",
+                messenger: "https://m.me/Jri.munawar",
+                telegram: "https://t.me/+6288994683783",
+                wechatQr: "IMG-20261219-WA0004.jpg"
+            }
+        };
+
+        function bukaPilihanChat(label, rawNumber, formattedNumber) {
+            const modal = document.getElementById('chatPickerModal');
+            const dialog = modal.querySelector('.chat-picker-modal');
+            const kicker = document.getElementById('chatPickerKicker');
+            const numberEl = document.getElementById('chatPickerNumber');
+            const qrPanel = document.getElementById('wechatQrPanel');
+            const profile = CHAT_PROFILES[rawNumber] || {
+                whatsapp: "https://wa.me/" + rawNumber,
+                messenger: "https://m.me/",
+                telegram: "https://t.me/+" + rawNumber,
+                wechatQr: "IMG-20261219-WA0005.jpg"
+            };
+
+            activeChatNumberFormatted = formattedNumber;
+            activeChatQrSrc = profile.wechatQr;
+
+            kicker.textContent = "JALUR " + label;
+            numberEl.textContent = formattedNumber;
+
+            document.getElementById('linkWhatsApp').href = profile.whatsapp;
+            document.getElementById('linkMessenger').href = profile.messenger;
+            document.getElementById('linkTelegram').href = profile.telegram;
+
+            qrPanel.classList.remove('is-open');
+            dialog.classList.remove('has-qr');
+            modal.classList.add('is-open');
+        }
+
+        function tampilkanQrWeChat() {
+            const modal = document.getElementById('chatPickerModal');
+            const dialog = modal.querySelector('.chat-picker-modal');
+            const qrPanel = document.getElementById('wechatQrPanel');
+            const qrImg = document.getElementById('wechatQrImg');
+            const qrNumber = document.getElementById('wechatQrNumber');
+
+            qrImg.src = activeChatQrSrc;
+            qrImg.alt = "QR Code WeChat " + activeChatNumberFormatted;
+            qrNumber.textContent = activeChatNumberFormatted;
+            qrPanel.classList.add('is-open');
+            dialog.classList.add('has-qr');
+        }
+
+        function tutupPilihanChat() {
+            const modal = document.getElementById('chatPickerModal');
+            const dialog = modal.querySelector('.chat-picker-modal');
+            document.getElementById('wechatQrPanel').classList.remove('is-open');
+            dialog.classList.remove('has-qr');
+            modal.classList.remove('is-open');
+        }
+
+        function tutupPilihanChatBackdrop(event) {
+            if (event.target && event.target.id === 'chatPickerModal') {
+                tutupPilihanChat();
+            }
+        }
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                tutupPilihanChat();
+            }
+        });
+
+        function formatUkuran(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+        }
+
+        function renderDaftarFile() {
+            const input = document.getElementById('lampiranFile');
+            const list = document.getElementById('daftarFile');
+            const fileDipilih = Array.from(input.files || []);
+
+            const fileValid = [];
+            const fileDitolak = [];
+
+            for (const f of fileDipilih) {
+                if (f.size > MAX_UKURAN_FILE) {
+                    fileDitolak.push(f.name);
+                } else {
+                    fileValid.push(f);
+                }
+            }
+
+            if (fileDitolak.length > 0) {
+                alert('File melebihi batas 10 MB dan tidak ditambahkan: ' + fileDitolak.join(', '));
+            }
+
+            daftarLampiran = fileValid;
+            list.innerHTML = '';
+
+            daftarLampiran.forEach((file, index) => {
+                const li = document.createElement('li');
+                li.className = 'file-preview-item';
+
+                const meta = document.createElement('div');
+                meta.className = 'file-meta';
+
+                if (file.type && file.type.startsWith('image/')) {
+                    const img = document.createElement('img');
+                    img.className = 'file-thumb';
+                    img.alt = file.name;
+                    img.src = URL.createObjectURL(file);
+                    img.onload = () => URL.revokeObjectURL(img.src);
+                    meta.appendChild(img);
+                }
+
+                const namaSpan = document.createElement('span');
+                namaSpan.className = 'file-name';
+                namaSpan.textContent = file.name;
+
+                const ukuranSpan = document.createElement('span');
+                ukuranSpan.className = 'file-size';
+                ukuranSpan.textContent = '(' + formatUkuran(file.size) + ')';
+
+                meta.appendChild(namaSpan);
+                meta.appendChild(ukuranSpan);
+
+                const hapusBtn = document.createElement('button');
+                hapusBtn.type = 'button';
+                hapusBtn.className = 'remove-file-btn';
+                hapusBtn.textContent = 'Hapus';
+                hapusBtn.onclick = () => hapusLampiran(index);
+
+                li.appendChild(meta);
+                li.appendChild(hapusBtn);
+                list.appendChild(li);
+            });
+        }
+
+        function hapusLampiran(index) {
+            daftarLampiran.splice(index, 1);
+            const input = document.getElementById('lampiranFile');
+            const dt = new DataTransfer();
+            daftarLampiran.forEach(f => dt.items.add(f));
+            input.files = dt.files;
+            renderDaftarFile();
+        }
+
+        function bacaFileKeBase64(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => {
+                    const hasil = reader.result.split(',')[1] || '';
+                    resolve({
+                        name: file.name,
+                        mimeType: file.type || 'application/octet-stream',
+                        base64: hasil
+                    });
+                };
+                reader.onerror = () => reject(new Error('Gagal membaca file ' + file.name));
+                reader.readAsDataURL(file);
+            });
+        }
+
+        async function kirimKonfirmasi(event) {
+            event.preventDefault();
+
+            const btnKirim = document.getElementById('btnKirim');
+            const kotakStatus = document.getElementById('statusKonfirmasi');
+            const nama = document.getElementById('nama').value.trim();
+            const kontak = document.getElementById('kontak').value.trim();
+            const keperluan = document.getElementById('keperluan').value.trim();
+            const pesan = document.getElementById('pesan').value.trim();
+
+            btnKirim.disabled = true;
+            btnKirim.textContent = 'Mengirim...';
+            kotakStatus.style.display = 'block';
+            kotakStatus.textContent = 'Sedang mengirim konfirmasi dan lampiran ke muhfajrimunawar@gmail.com...';
+
+            try {
+                const filesPayload = await Promise.all(daftarLampiran.map(bacaFileKeBase64));
+
+                const response = await fetch(APPS_SCRIPT_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify({
+                        nama: nama,
+                        kontak: kontak,
+                        keperluan: keperluan,
+                        pesan: pesan,
+                        files: filesPayload
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.status === 'sukses') {
+                    kotakStatus.innerHTML =
+                        'Berhasil terkirim ke <strong>muhfajrimunawar@gmail.com</strong> atas nama <strong>' + nama + '</strong> (' + keperluan + '). Terima kasih sudah melakukan konfirmasi.';
+                    event.target.reset();
+                    daftarLampiran = [];
+                    document.getElementById('daftarFile').innerHTML = '';
+                } else {
+                    kotakStatus.innerHTML =
+                        'Terjadi kendala saat mengirim: ' + (result.message || 'Silakan coba lagi.');
+                }
+            } catch (err) {
+                kotakStatus.innerHTML =
+                    'Gagal terhubung ke layanan pengiriman. Pastikan Web App URL sudah di-deploy dengan akses <strong>Anyone</strong> lalu coba kirim ulang.';
+            } finally {
+                btnKirim.disabled = false;
+                btnKirim.textContent = 'Kirim konfirmasi';
+            }
+        }
+    </script>
+</body>
+</html>
