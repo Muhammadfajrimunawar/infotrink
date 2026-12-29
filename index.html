@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Infotrink</title>
-<meta name="description" content="INFOTRINK — ruang informasi, kisah perjalanan, dan sudut pandang lintas bidang yang menyatukan ketajaman makna dengan bahasa yang hidup.">
+<meta name="description" content="INFOTRINK — satu wadah untuk perjalanan gagasan dan berbagai karya. Menghimpun informasi dan dokumentasi di beragam bidang, dirangkum dari awal mula hingga pengembangannya.">
 <meta name="theme-color" content="#81F6EF">
 <link rel="icon" href="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png" sizes="any">
 <link rel="icon" href="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png" type="image/png" sizes="32x32">
@@ -57,7 +57,7 @@ body.menu-locked #container{overflow:hidden}
 .logo-pill{display:flex;align-items:center;gap:12px;padding:8px 22px 8px 10px;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.12);border:1px solid rgba(255,255,255,.6);text-decoration:none;cursor:pointer;flex-shrink:0}
 .logo-pill .icon{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(11,59,58,.15))}
 .logo-pill .text{width:125px;height:40px;object-fit:contain}
-.site-nav{display:flex;align-items:center;gap:24px;padding:10px 24px;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.10)}
+.site-nav{display:flex;align-items:center;gap:26px;padding:10px 22px;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 4px 16px rgba(11,59,58,.10)}
 .nav-link{font-size:13.5px;font-weight:600;color:var(--teal-deep);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent;letter-spacing:.15px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;line-height:1.2;transition:color .2s,border-color .2s;white-space:nowrap}
 .nav-link:hover{color:var(--teal)}
 .nav-link.on{font-weight:700;color:var(--teal);border-bottom-color:var(--teal)}
@@ -68,7 +68,7 @@ body.menu-locked #container{overflow:hidden}
 .hero-quote img{flex-shrink:0;width:58px;height:48px;margin-top:-8px;object-fit:contain;user-select:none}
 .hero-quote p{font-weight:400;font-size:16.5px;line-height:1.6;color:var(--ink);text-align:justify;text-justify:inter-word;width:470px;margin:0}
 .hero-actions{display:flex;justify-content:space-between;align-items:center;margin-top:52px;margin-left:58px;width:470px;position:relative;z-index:10}
-.btn-image{position:relative;display:inline-flex;align-items:center;height:44px;cursor:default;text-decoration:none;z-index:5;user-select:none}
+.btn-image{position:relative;display:inline-flex;align-items:center;height:44px;cursor:pointer;text-decoration:none;z-index:5}
 .btn-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;z-index:0}
 .btn-image span{position:relative;z-index:1;font-size:16px;font-weight:700;color:#1a1a1a;letter-spacing:.3px;pointer-events:none}
 .btn-telusuri{justify-content:flex-end;padding-right:40px;padding-left:60px}
@@ -192,8 +192,8 @@ body.menu-locked #container{overflow:hidden}
   transform:translateY(10px);
   transition:opacity .18s ease .42s, transform .18s ease .42s;
 }
-.ov-h2{font-size:26px;font-weight:800;color:var(--teal-deep);margin:0;letter-spacing:-.3px;line-height:1.25;word-spacing:.12em}
-.ov-desc{font-size:14.5px;color:var(--teal-soft);margin:6px 0 0;font-weight:500;line-height:1.5;word-spacing:.06em}
+.ov-h2{font-size:26px;font-weight:800;color:var(--teal-deep);margin:0;letter-spacing:-.3px;line-height:1.25}
+.ov-desc{font-size:14.5px;color:var(--teal-soft);margin:5px 0 0;font-weight:500;line-height:1.45}
 .ov-divider{
   height:2px;
   background:linear-gradient(90deg,var(--teal),rgba(11,110,106,.12));
@@ -212,7 +212,7 @@ body.menu-locked #container{overflow:hidden}
   display:flex;
   flex-direction:column;
   justify-content:space-between;
-  padding:16px 19px;
+  padding:15px 18px;
   background:linear-gradient(145deg,#F3FBF9 0%,#E0F4EE 100%);
   border-radius:14px;
   border:1px solid rgba(11,110,106,.16);
@@ -222,7 +222,6 @@ body.menu-locked #container{overflow:hidden}
   transition:opacity .18s ease var(--dc, 0s), transform .2s ease var(--dc, 0s), border-color .2s ease, box-shadow .2s ease;
   cursor:default;
 }
-.ov-status{color:#fff;cursor:default;user-select:none}
 .ov-card:hover{
   transform:translateY(-3px) scale(1);
   box-shadow:0 10px 24px rgba(11,59,58,.13);
@@ -231,9 +230,8 @@ body.menu-locked #container{overflow:hidden}
 }
 .ov-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .ov-num{display:inline-block;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(11,110,106,.11);padding:3px 9px;border-radius:6px;letter-spacing:.6px}
-.ov-title{font-size:15.5px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.38;margin-bottom:12px;display:flex;align-items:center;word-spacing:.14em;letter-spacing:.01em}
-.ov-title [translate="no"]{margin:0 2px}
-.ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;opacity:.75}
+.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;word-spacing:2px}
+.ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;user-select:none}
 
 .ov-x{
   position:absolute;
@@ -259,71 +257,25 @@ body.menu-locked #container{overflow:hidden}
   transition:opacity .16s ease 0s, transform .18s ease 0s, background .2s ease;
 }
 
-.overlay-menu.open .ov-dot-start{
-  opacity:1;
-  transform:scale(1);
-  transition:opacity .18s ease .05s, transform .18s cubic-bezier(.34,1.56,.64,1) .05s;
-}
-.overlay-menu.open .ov-line{
-  stroke-dashoffset:0;
-  transition:stroke-dashoffset .34s cubic-bezier(.4,0,.2,1) .27s;
-}
-.overlay-menu.open .ov-bead{
-  opacity:1;
-  transform:scale(1);
-  transition:opacity .18s ease .63s, transform .22s cubic-bezier(.34,1.56,.64,1) .63s;
-}
-.overlay-menu.open .ov-halo{
-  opacity:.16;
-  transform:scale(1);
-  transition:opacity .24s ease .69s, transform .24s cubic-bezier(.34,1.56,.64,1) .69s;
-}
-.overlay-menu.open .ov-ring{
-  opacity:1;
-  transform:scale(1);
-  transition:opacity .22s ease .71s, transform .22s cubic-bezier(.34,1.56,.64,1) .71s;
-}
-.overlay-menu.open .ov-accent{
-  stroke-dashoffset:0;
-  transition:stroke-dashoffset .22s cubic-bezier(.4,0,.2,1) .78s;
-}
-.overlay-menu.open .ov-box{
-  opacity:1;
-  transform:scaleY(1) translateY(0);
-  transition:opacity .28s ease 1.00s, transform .36s cubic-bezier(.22,1,.36,1) 1.00s;
-}
-.overlay-menu.open .ov-head{
-  opacity:1;
-  transform:translateY(0);
-  transition:opacity .24s ease 1.36s, transform .24s ease 1.36s;
-}
-.overlay-menu.open .ov-divider{
-  opacity:1;
-  transform:scaleX(1);
-  transition:opacity .22s ease 1.58s, transform .26s cubic-bezier(.22,1,.36,1) 1.58s;
-}
-.overlay-menu.open .ov-card{
-  opacity:1;
-  transform:translateY(0) scale(1);
-  transition:opacity .24s ease var(--do, 1.88s), transform .26s cubic-bezier(.22,1,.36,1) var(--do, 1.88s), border-color .2s ease, box-shadow .2s ease;
-}
-.overlay-menu.open .ov-x{
-  opacity:1;
-  transform:scale(1) rotate(0deg);
-  transition:opacity .22s ease var(--xd, 2.3s), transform .26s cubic-bezier(.34,1.56,.64,1) var(--xd, 2.3s), background .2s ease;
-}
-.overlay-menu.open .ov-x:hover{
-  background:#d32f2f;
-  transform:scale(1.1) rotate(0deg);
-  transition-delay:0s !important;
-}
+.overlay-menu.open .ov-dot-start{opacity:1;transform:scale(1);transition:opacity .18s ease .05s, transform .18s cubic-bezier(.34,1.56,.64,1) .05s}
+.overlay-menu.open .ov-line{stroke-dashoffset:0;transition:stroke-dashoffset .34s cubic-bezier(.4,0,.2,1) .27s}
+.overlay-menu.open .ov-bead{opacity:1;transform:scale(1);transition:opacity .18s ease .63s, transform .22s cubic-bezier(.34,1.56,.64,1) .63s}
+.overlay-menu.open .ov-halo{opacity:.16;transform:scale(1);transition:opacity .24s ease .69s, transform .24s cubic-bezier(.34,1.56,.64,1) .69s}
+.overlay-menu.open .ov-ring{opacity:1;transform:scale(1);transition:opacity .22s ease .71s, transform .22s cubic-bezier(.34,1.56,.64,1) .71s}
+.overlay-menu.open .ov-accent{stroke-dashoffset:0;transition:stroke-dashoffset .22s cubic-bezier(.4,0,.2,1) .78s}
+.overlay-menu.open .ov-box{opacity:1;transform:scaleY(1) translateY(0);transition:opacity .28s ease 1.00s, transform .36s cubic-bezier(.22,1,.36,1) 1.00s}
+.overlay-menu.open .ov-head{opacity:1;transform:translateY(0);transition:opacity .24s ease 1.36s, transform .24s ease 1.36s}
+.overlay-menu.open .ov-divider{opacity:1;transform:scaleX(1);transition:opacity .22s ease 1.58s, transform .26s cubic-bezier(.22,1,.36,1) 1.58s}
+.overlay-menu.open .ov-card{opacity:1;transform:translateY(0) scale(1);transition:opacity .24s ease var(--do, 1.88s), transform .26s cubic-bezier(.22,1,.36,1) var(--do, 1.88s), border-color .2s ease, box-shadow .2s ease}
+.overlay-menu.open .ov-x{opacity:1;transform:scale(1) rotate(0deg);transition:opacity .22s ease var(--xd, 2.3s), transform .26s cubic-bezier(.34,1.56,.64,1) var(--xd, 2.3s), background .2s ease}
+.overlay-menu.open .ov-x:hover{background:#d32f2f;transform:scale(1.1) rotate(0deg);transition-delay:0s !important}
 
 /* ============ SECTION BERSAMA ============ */
 .sections{position:relative;width:1280px}
 .pill-badge{display:inline-block;font-size:13px;font-weight:700;color:var(--teal);background:rgba(11,110,106,.1);padding:6px 14px;border-radius:999px;letter-spacing:1px;margin-bottom:18px}
 
 /* ============ SECTION 1: INTRO ============ */
-.sec-intro{position:relative;min-height:700px;padding:50px 80px 52px;background:#fff}
+.sec-intro{position:relative;min-height:700px;padding:50px 80px 44px;background:#fff}
 .sec-intro::after{content:"";display:table;clear:both}
 .sec-intro .float-img{float:right;margin-top:54px;margin-left:40px;margin-bottom:24px;position:relative}
 .sec-intro .float-img::before{content:"";position:absolute;top:18px;left:-18px;width:100%;height:100%;background:linear-gradient(135deg,#0B6E6A,#5B7A78);border-radius:22px;opacity:.3}
@@ -332,9 +284,8 @@ body.menu-locked #container{overflow:hidden}
 .sec-intro .img-badge{position:absolute;bottom:16px;left:16px;padding:10px 16px;background:rgba(255,255,255,.95);border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
 .sec-intro .img-badge .label{font-size:11px;color:var(--teal-soft);font-weight:600;letter-spacing:.5px}
 .sec-intro .img-badge .title{font-size:14px;color:var(--teal-deep);font-weight:700}
-.sec-intro h2{font-size:25.5px;font-weight:800;color:var(--teal-deep);margin:0 0 22px;letter-spacing:.3px;line-height:1.3;text-transform:uppercase}
-.sec-intro p{font-size:16px;line-height:1.86;color:var(--ink);margin:0 0 16px;text-align:justify;text-justify:inter-word}
-.sec-intro p:last-child{margin-bottom:0}
+.sec-intro h2{font-size:25.5px;font-weight:800;color:var(--teal-deep);margin:0 0 22px;letter-spacing:.3px;line-height:1.3;text-transform:uppercase;white-space:nowrap}
+.sec-intro p{font-size:16.5px;line-height:1.75;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
 
 /* ============ SECTION 2: ALUR PERJALANAN ============ */
 .sec-flow{position:relative;padding:56px 80px 58px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);background-image:linear-gradient(rgba(11,110,106,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.035) 1px,transparent 1px);background-size:40px 40px;overflow:hidden}
@@ -394,188 +345,61 @@ body.menu-locked #container{overflow:hidden}
 
 .mobile-tree-list { display: none !important; }
 
-/* ============ SECTION 2C: PENJELASAN EMPAT CABANG BIDANG ============ */
-.sec-domains{position:relative;padding:64px 80px 72px;background:linear-gradient(180deg,#F7FCFB 0%,#FFFFFF 35%,#F4FBF9 100%);overflow:hidden}
-.sec-domains::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,transparent,var(--teal) 20%,var(--teal-deep) 50%,var(--teal) 80%,transparent)}
-
-.dom-header{width:100%;margin-bottom:46px;padding-bottom:28px;border-bottom:1.5px solid rgba(11,110,106,.14)}
-.dom-header-top{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:14px}
-.dom-header .pill-badge{margin-bottom:0;font-size:12.5px;letter-spacing:1.5px}
-.dom-header h2{font-size:28px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.4px;line-height:1.3;text-transform:uppercase;width:100%}
-.dom-header .lede{font-size:15.5px;line-height:1.78;color:#325855;margin:0;width:100%;text-align:justify;text-justify:inter-word}
-
-.dom-list{display:flex;flex-direction:column;gap:30px;position:relative}
-.dom-row{display:grid;grid-template-columns:410px 1fr;align-items:stretch;background:#fff;border-radius:20px;border:1px solid rgba(11,110,106,.15);box-shadow:0 12px 30px rgba(11,59,58,.07);overflow:hidden;position:relative;transition:transform .25s ease,box-shadow .25s ease}
-.dom-row:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(11,59,58,.12)}
-.dom-row--reverse{grid-template-columns:1fr 410px}
-.dom-row--reverse .dom-title-panel{order:2}
-.dom-row--reverse .dom-desc-panel{order:1}
-
-.dom-title-panel{position:relative;padding:34px 36px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;overflow:hidden}
-.dom-title-panel::after{content:"";position:absolute;right:-40px;bottom:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(129,246,239,.18),transparent 70%);pointer-events:none}
-.dom-row--reverse .dom-title-panel::after{right:auto;left:-40px}
-
-.dom-row--1 .dom-title-panel{background:linear-gradient(145deg,#0B3B3A 0%,#0E5956 100%)}
-.dom-row--2 .dom-title-panel{background:linear-gradient(145deg,#0E4F4C 0%,#0B3B3A 100%)}
-.dom-row--3 .dom-title-panel{background:linear-gradient(145deg,#093332 0%,#12635F 100%)}
-.dom-row--4 .dom-title-panel{background:linear-gradient(145deg,#105653 0%,#093130 100%)}
-
-.dom-row--1 .dom-title-panel{border-left:5px solid var(--cyan)}
-.dom-row--2 .dom-title-panel{border-right:5px solid var(--teal)}
-.dom-row--3 .dom-title-panel{border-left:5px solid var(--teal)}
-.dom-row--4 .dom-title-panel{border-right:5px solid var(--cyan)}
-
-.dom-panel-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;position:relative;z-index:1}
-.dom-num-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;background:rgba(129,246,239,.14);border:1px solid rgba(129,246,239,.35);font-size:11px;font-weight:800;letter-spacing:1.6px;color:var(--cyan);text-transform:uppercase}
-
-.dom-panel-main{position:relative;z-index:1}
-.dom-kicker{font-size:11.5px;font-weight:700;letter-spacing:1.8px;color:var(--cyan);text-transform:uppercase;margin-bottom:8px;display:block}
-.dom-title{font-size:24px;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase}
-.dom-subtitle{font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.82);margin:0;text-align:justify;text-justify:inter-word}
-
-.dom-panel-foot{margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);display:flex;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
-.dom-subtag{font-size:11px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:4px 11px;border-radius:6px;letter-spacing:.4px}
-
-.dom-desc-panel{padding:34px 40px;display:flex;flex-direction:column;justify-content:center;background:#fff;position:relative}
-.dom-desc-label{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:1.6px;color:var(--teal);text-transform:uppercase;margin-bottom:12px}
-.dom-desc-label::before{content:"";width:22px;height:2px;background:var(--teal);border-radius:2px}
-.dom-desc-text{font-size:15.5px;line-height:1.85;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
-.dom-desc-points{margin-top:18px;padding-top:16px;border-top:1px dashed rgba(11,110,106,.2);display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.dom-point{background:#F5FBFA;border:1px solid rgba(11,110,106,.12);border-radius:10px;padding:12px 15px}
-.dom-point strong{display:block;font-size:12.5px;font-weight:800;color:var(--teal-deep);margin-bottom:5px;letter-spacing:.2px}
-.dom-point span{display:block;font-size:12.5px;line-height:1.65;color:#466663;text-align:justify;text-justify:inter-word}
-
-/* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART — SEJAJAR & GAMBAR PENUH) ============ */
+/* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ */
 .sec-showcase{position:relative;padding:64px 80px 72px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
 .showcase-header{width:100%;margin-bottom:44px;padding-bottom:24px;border-bottom:1.5px solid rgba(11,110,106,.14)}
 .showcase-header h2{font-size:28px;font-weight:800;color:var(--teal-deep);margin:0 0 12px;letter-spacing:.4px;line-height:1.3;text-transform:uppercase}
 .showcase-header .lede{font-size:15.5px;line-height:1.78;color:#325855;margin:0;text-align:justify;text-justify:inter-word}
 
-.showcase-slides-wrap{position:relative;overflow:hidden;touch-action:pan-y}
-.showcase-slide{display:none;grid-template-columns:1fr 480px;gap:48px;align-items:stretch;animation:fadeInShowcase .4s ease forwards}
+.showcase-slides-wrap{position:relative;min-height:480px;overflow:hidden;touch-action:pan-y}
+.showcase-slide{display:none;grid-template-columns:1fr 480px;gap:60px;align-items:center;animation:fadeInShowcase .4s ease forwards}
 .showcase-slide.active{display:grid}
 
 @keyframes fadeInShowcase{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 
-.showcase-text-col{
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  gap:20px;
-  background:linear-gradient(160deg,#F7FCFB 0%,#FFFFFF 55%,#EEF8F5 100%);
-  border:1.5px solid rgba(11,110,106,.18);
-  border-left:5px solid var(--teal);
-  border-radius:22px;
-  padding:32px 34px;
-  box-shadow:0 12px 32px rgba(11,59,58,.08);
-  min-height:100%;
-}
-.showcase-text-col p{
-  font-size:16px;
-  line-height:1.92;
-  color:var(--ink);
-  margin:0;
-  text-align:justify;
-  text-justify:inter-word;
-}
-.showcase-text-col p + p{margin-top:14px}
+.showcase-text-col{display:flex;flex-direction:column;justify-content:center;height:100%}
+.showcase-text-col p{font-size:16px;line-height:1.85;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
 
-.showcase-visual-col{
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  justify-content:stretch;
-  background:#0B3B3A;
-  border-radius:22px;
-  overflow:hidden;
-  box-shadow:0 14px 38px rgba(11,59,58,.20);
-  border:4px solid #fff;
-  outline:1.5px solid rgba(11,110,106,.22);
-  min-height:100%;
-}
-.showcase-visual-col::before{content:none}
+.showcase-visual-col{position:relative;display:flex;flex-direction:column;gap:18px}
+.showcase-visual-col::before{content:"";position:absolute;top:20px;left:-20px;width:100%;height:calc(100% - 40px);background:linear-gradient(135deg,#0B6E6A,#5B7A78);border-radius:24px;opacity:.25;z-index:0}
 
-.showcase-img-frame{
-  position:relative;
-  width:100%;
-  flex:1 1 auto;
-  min-height:360px;
-  overflow:hidden;
-  background-color:#0B3B3A;
-  background-image:linear-gradient(155deg,#0B3B3A 0%,#0E635F 55%,#134846 100%);
-  border:none;
-  border-radius:0;
-  box-shadow:none;
-  z-index:1;
-}
-.showcase-slide[data-showcase-slide="1"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_4_narasumber.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
-.showcase-slide[data-showcase-slide="2"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_pembangunan.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
-.showcase-slide[data-showcase-slide="3"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("1000007538.png"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
-.showcase-slide[data-showcase-slide="4"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_berbagi_sesama.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
-.showcase-slide[data-showcase-slide="5"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("1000007373.png"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
-.showcase-img-frame img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-  display:block;
-  color:transparent;
-}
+.showcase-img-frame{position:relative;width:100%;height:310px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 12px 36px rgba(11,59,58,.16);border:5px solid #fff;z-index:1}
+.showcase-img-frame img{width:100%;height:100%;object-fit:cover;display:block}
 
-.showcase-content-box{
-  position:relative;
-  z-index:2;
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  padding:22px 24px 24px;
-  background:linear-gradient(180deg,#0C4341 0%,#082E2D 100%);
-  border-top:3px solid var(--cyan);
-  margin-top:0;
-  border-radius:0;
-  box-shadow:none;
-}
-.showcase-item-title{
-  font-size:19.5px;
-  font-weight:800;
-  color:#fff;
-  margin:0;
-  text-transform:uppercase;
-  letter-spacing:.35px;
-  line-height:1.32;
-}
-.showcase-box-sub{
-  font-size:13.5px;
-  line-height:1.62;
-  color:rgba(255,255,255,.85);
-  margin:0;
-  text-align:justify;
-  text-justify:inter-word;
-}
-.showcase-btn{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  padding:10px 22px;
-  background:rgba(129,246,239,.14);
-  border:1px solid rgba(129,246,239,.45);
-  color:var(--cyan);
-  border-radius:999px;
-  font-size:13px;
-  font-weight:700;
-  text-decoration:none;
-  width:fit-content;
-  cursor:default;
-  user-select:none;
-  margin-top:4px;
-}
+.showcase-content-box{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;overflow:hidden;background:transparent}
+.showcase-item-title{font-size:20px;font-weight:800;color:var(--teal-deep);margin:0;text-transform:uppercase;letter-spacing:.3px}
+.showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;background:var(--teal);color:#fff;border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;width:fit-content;transition:background .2s,transform .2s;box-shadow:0 4px 14px rgba(11,59,58,.15)}
+.showcase-btn:hover{background:var(--teal-deep);transform:translateX(4px)}
 
 .showcase-nav-dots{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:45px}
 .showcase-dot{width:40px;height:40px;border-radius:50%;background:#F0FAF8;border:2px solid var(--teal);color:var(--teal);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s ease;box-shadow:0 4px 10px rgba(11,59,58,.08)}
 .showcase-dot:hover{background:rgba(11,110,106,.15);transform:scale(1.08)}
 .showcase-dot.active{background:var(--teal-deep);color:#fff;border-color:var(--teal-deep);box-shadow:0 6px 16px rgba(11,59,58,.2)}
+
+@media (min-width: 769px){
+  .showcase-img-frame{background:linear-gradient(150deg,#F2FCFA 0%,#E2F6F0 52%,#D3EFE7 100%)}
+  .showcase-img-frame img{color:transparent}
+  .showcase-content-box{
+    background-color:#0B3B3A;
+    background-image:linear-gradient(180deg,rgba(11,59,58,.58) 0%,rgba(11,59,58,.86) 100%),var(--box-img);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border:2px solid rgba(129,246,239,.45);
+    border-left:5px solid var(--cyan);
+    border-radius:16px;
+    padding:18px 22px 20px;
+    box-shadow:0 12px 28px rgba(11,59,58,.18);
+    margin-top:-56px;
+  }
+  .showcase-slide[data-showcase-slide="1"] .showcase-content-box{--box-img:url("slide/hero_4_narasumber.jpg")}
+  .showcase-slide[data-showcase-slide="2"] .showcase-content-box{--box-img:url("slide/hero_pembangunan.jpg")}
+  .showcase-slide[data-showcase-slide="3"] .showcase-content-box{--box-img:url("1000007538.png")}
+  .showcase-slide[data-showcase-slide="4"] .showcase-content-box{--box-img:url("slide/hero_berbagi_sesama.jpg")}
+  .showcase-slide[data-showcase-slide="5"] .showcase-content-box{--box-img:url("1000007373.png")}
+  .showcase-item-title{font-size:19px;line-height:1.3;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.45);overflow-wrap:break-word}
+  .showcase-visual-col::before{top:20px;height:calc(100% - 20px)}
+}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -619,8 +443,8 @@ body.menu-locked #container{overflow:hidden}
 .footer-main h2{font-size:22px;font-weight:800;color:#fff;margin:0 0 16px;letter-spacing:.2px;line-height:1.35;text-transform:uppercase}
 .footer-main p{font-size:16px;line-height:1.7;color:rgba(255,255,255,.85);margin:0;text-align:justify;text-justify:inter-word}
 .footer-ctas{display:flex;flex-direction:column;gap:14px;min-width:220px}
-.cta-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:#FDEEC5;color:var(--teal-deep);border:2px solid var(--teal-deep);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);letter-spacing:.3px;white-space:nowrap;cursor:default;user-select:none;opacity:.85}
-.cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap;cursor:default;user-select:none;opacity:.85}
+.cta-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:#FDEEC5;color:var(--teal-deep);border:2px solid var(--teal-deep);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);letter-spacing:.3px;white-space:nowrap}
+.cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap}
 .footer-cols{position:relative;padding:32px 80px 24px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding:8px 16px 8px 10px;background:rgba(255,255,255,.92);border-radius:999px;width:fit-content;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .footer-brand img.icon{width:34px;height:34px;object-fit:contain;flex-shrink:0}
@@ -636,7 +460,6 @@ body.menu-locked #container{overflow:hidden}
 .footer-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
 .footer-cols ul a{font-size:13px;color:rgba(255,255,255,.82);text-decoration:none;transition:color .2s ease}
 .footer-cols ul a:hover{color:var(--cyan)}
-.footer-cols ul span.footer-static{font-size:13px;color:rgba(255,255,255,.72);cursor:default;user-select:none}
 .footer-bottom{position:relative;padding:18px 80px;background:rgba(0,0,0,.25);display:flex;align-items:center;gap:28px}
 .footer-copy{font-size:11.5px;color:rgba(255,255,255,.65);line-height:1.55;flex:1;min-width:0}
 .footer-rule{width:1px;align-self:stretch;background:rgba(129,246,239,.2);flex-shrink:0}
@@ -664,6 +487,7 @@ body.menu-locked #container{overflow:hidden}
 
   .slide { width: 100% !important; height: auto !important; padding: 16px 16px 32px !important; overflow: visible !important; }
 
+  /* HEADER HP: Logo kiri & tombol garis tiga kanan sejajar */
   .site-header {
     position: relative !important;
     top: 0 !important;
@@ -686,6 +510,7 @@ body.menu-locked #container{overflow:hidden}
   .logo-pill .text { width: 96px; height: 28px; }
   .site-nav { display: none !important; }
 
+  /* Tombol Hamburger (Garis Tiga) sejajar dengan logo-pill */
   .mob-menu-toggle {
     display: inline-flex !important;
     flex-direction: column;
@@ -755,6 +580,7 @@ body.menu-locked #container{overflow:hidden}
     transform: translateY(0) scale(1);
   }
 
+  /* Header Drawer */
   .mob-dr-head {
     background: linear-gradient(135deg, #0B3B3A 0%, #0E5E5A 100%);
     padding: 18px 18px 16px;
@@ -826,6 +652,7 @@ body.menu-locked #container{overflow:hidden}
 
   .mob-dr-body { padding: 18px 16px 20px; }
 
+  /* Tampilan Grid 2 Kolom (1-2, 3-4, 5-6) */
   .mob-menu-intro {
     font-size: 12.5px;
     line-height: 1.55;
@@ -914,12 +741,11 @@ body.menu-locked #container{overflow:hidden}
     font-size: 13.5px;
     font-weight: 800;
     color: var(--teal-deep);
-    line-height: 1.32;
+    line-height: 1.3;
     margin-bottom: 8px;
     position: relative;
     z-index: 1;
     overflow-wrap: break-word;
-    word-spacing:.12em;
   }
   .mob-card-meta {
     font-size: 10.5px;
@@ -986,7 +812,6 @@ body.menu-locked #container{overflow:hidden}
     font-weight: 800;
     margin: 0 0 6px;
     line-height: 1.25;
-    word-spacing:.12em;
   }
   .mob-sub-desc {
     font-size: 12.5px;
@@ -994,7 +819,6 @@ body.menu-locked #container{overflow:hidden}
     color: rgba(255,255,255,.84);
     margin: 0;
     text-align: left;
-    word-spacing:.06em;
   }
 
   .mob-sub-list {
@@ -1012,11 +836,9 @@ body.menu-locked #container{overflow:hidden}
     background: linear-gradient(135deg, #F6FCFA 0%, #E7F6F1 100%);
     border: 1px solid rgba(11,110,106,.16);
     border-radius: 14px;
-    text-decoration: none;
     color: var(--teal-deep);
     box-shadow: 0 3px 10px rgba(11,59,58,.05);
     cursor: default;
-    user-select: none;
   }
   .mob-sub-item-left {
     display: flex;
@@ -1043,23 +865,9 @@ body.menu-locked #container{overflow:hidden}
     font-size: 13.5px;
     font-weight: 700;
     color: var(--teal-deep);
-    line-height: 1.38;
-    overflow-wrap: break-word;
-    word-spacing:.12em;
-  }
-  .mob-sub-go {
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    background: rgba(11,110,106,.45);
-    color: rgba(255,255,255,.85);
-    font-size: 13px;
-    font-weight: 700;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    line-height: 1;
-    flex-shrink: 0;
+    line-height: 1.35;
+    word-spacing: 2px;
+    overflow-wrap: anywhere;
   }
 
   .mob-dr-foot {
@@ -1073,6 +881,7 @@ body.menu-locked #container{overflow:hidden}
     border-radius: 0 0 24px 24px;
   }
 
+  /* Overlay desktop disembunyikan di HP */
   .overlay-menu { display: none !important; }
 
   .hero-text { position: relative !important; left: 0 !important; top: 0 !important; width: 100% !important; margin-top: 6px; }
@@ -1099,7 +908,7 @@ body.menu-locked #container{overflow:hidden}
   .sec-intro .img-frame { width: 100% !important; height: auto !important; aspect-ratio: 4/3 !important; border-radius: 16px; border-width: 4px; }
   .sec-intro .img-badge { bottom: 10px; left: 10px; padding: 8px 12px; }
   .sec-intro h2 { font-size: 20px !important; white-space: normal !important; }
-  .sec-intro p { font-size: 14px !important; line-height: 1.78 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
+  .sec-intro p { font-size: 14px !important; line-height: 1.75 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
   .sec-flow { padding: 32px 16px !important; }
   .sec-flow h2 { font-size: 20px !important; max-width: 100% !important; }
@@ -1127,20 +936,6 @@ body.menu-locked #container{overflow:hidden}
   .mob-tree-sub strong { display: block; color: var(--teal-deep); margin-bottom: 2px; }
   .tree-note { font-size: 12px !important; margin-top: 16px !important; }
 
-  .sec-domains { padding: 36px 16px !important; }
-  .dom-header { margin-bottom: 24px; padding-bottom: 18px; }
-  .dom-header h2 { font-size: 20px !important; }
-  .dom-header .lede { font-size: 13.5px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .dom-list { gap: 18px; }
-  .dom-row, .dom-row--reverse { display: flex !important; flex-direction: column !important; grid-template-columns: 1fr !important; border-radius: 16px; }
-  .dom-row--reverse .dom-title-panel { order: 0; }
-  .dom-row--reverse .dom-desc-panel { order: 1; }
-  .dom-title-panel, .dom-desc-panel { padding: 20px 16px !important; width: 100% !important; border-left: none !important; border-right: none !important; }
-  .dom-title { font-size: 19px !important; }
-  .dom-desc-text { font-size: 13.5px !important; line-height: 1.75 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .dom-desc-points { grid-template-columns: 1fr !important; gap: 10px; }
-  .dom-point span { text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-
   .sec-showcase { padding: 36px 16px !important; }
   .showcase-header { margin-bottom: 24px; padding-bottom: 16px; }
   .showcase-header h2 { font-size: 20px !important; }
@@ -1148,13 +943,27 @@ body.menu-locked #container{overflow:hidden}
   .showcase-slides-wrap { min-height: auto !important; }
   .showcase-slide { display: none !important; flex-direction: column !important; gap: 18px !important; }
   .showcase-slide.active { display: flex !important; }
-  .showcase-text-col { padding: 20px 16px !important; border-radius: 16px; }
-  .showcase-text-col p { font-size: 14px !important; line-height: 1.8 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .showcase-visual-col { width: 100% !important; border-radius: 16px; }
-  .showcase-img-frame { width: 100% !important; height: auto !important; min-height: 0 !important; aspect-ratio: 16/10 !important; }
-  .showcase-content-box { padding: 16px !important; }
-  .showcase-item-title { font-size: 16px !important; }
-  .showcase-box-sub { font-size: 12.5px !important; text-align: left !important; }
+  .showcase-text-col p { font-size: 14px !important; line-height: 1.75 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
+  .showcase-visual-col { width: 100% !important; gap: 12px; }
+  .showcase-visual-col::before { display: none !important; }
+  .showcase-img-frame { width: 100% !important; height: auto !important; aspect-ratio: 16/10 !important; border-radius: 16px; border-width: 3px; }
+  .showcase-content-box {
+    margin-top: 0 !important;
+    padding: 16px;
+    border-radius: 14px;
+    background-color: #0B3B3A;
+    background-image: linear-gradient(180deg,rgba(11,59,58,.62) 0%,rgba(11,59,58,.88) 100%),var(--box-img);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid rgba(129,246,239,.35);
+  }
+  .showcase-slide[data-showcase-slide="1"] .showcase-content-box{--box-img:url("slide/hero_4_narasumber.jpg")}
+  .showcase-slide[data-showcase-slide="2"] .showcase-content-box{--box-img:url("slide/hero_pembangunan.jpg")}
+  .showcase-slide[data-showcase-slide="3"] .showcase-content-box{--box-img:url("1000007538.png")}
+  .showcase-slide[data-showcase-slide="4"] .showcase-content-box{--box-img:url("slide/hero_berbagi_sesama.jpg")}
+  .showcase-slide[data-showcase-slide="5"] .showcase-content-box{--box-img:url("1000007373.png")}
+  .showcase-item-title { font-size: 16px !important; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.45); }
   .showcase-nav-dots { gap: 8px; margin-top: 24px; flex-wrap: wrap; }
   .showcase-dot { width: 34px; height: 34px; font-size: 13px; }
 
@@ -1194,11 +1003,12 @@ body.menu-locked #container{overflow:hidden}
             <nav class="site-nav" aria-label="Navigasi utama">
               <a class="nav-link" href="#" data-nav="Beranda">Beranda</a>
               <a class="nav-link" href="#" data-nav="Tentang INFOTRINK">Tentang <span translate="no">INFOTRINK</span></a>
-              <a class="nav-link" href="#" data-nav="Ruang Gagasan">Ruang Gagasan</a>
-              <a class="nav-link" href="#" data-nav="Arah &amp; Inovasi">Arah &amp; Inovasi</a>
-              <a class="nav-link" href="#" data-nav="Rekam Jejak">Rekam Jejak</a>
+              <a class="nav-link" href="#" data-nav="Ruang INFOTRINK">Ruang <span translate="no">INFOTRINK</span></a>
+              <a class="nav-link" href="#" data-nav="Pengembangan INFOTRINK">Pengembangan <span translate="no">INFOTRINK</span></a>
+              <a class="nav-link" href="#" data-nav="Jejak INFOTRINK">Jejak <span translate="no">INFOTRINK</span></a>
               <a class="nav-link" href="#" data-nav="Media Digital">Media Digital</a>
             </nav>
+            <!-- Tombol Garis Tiga Khusus HP -->
             <button type="button" class="mob-menu-toggle" id="mobMenuOpen" aria-label="Buka daftar isi menu" aria-controls="mobDrawer" aria-expanded="false">
               <span></span>
               <span></span>
@@ -1207,14 +1017,14 @@ body.menu-locked #container{overflow:hidden}
           </header>
 
           <div class="hero-text">
-            <h1 class="hero-title">Menangkap Denyut Zaman,<br>Merajut Makna yang Bertahan</h1>
+            <h1 class="hero-title">Satu Wadah untuk Perjalanan<br>Gagasan dan Berbagai Karya</h1>
             <div class="hero-quote">
               <img src="Tanda Kutip Biru Mengilap.png" alt="" loading="eager" decoding="sync">
-              <p><span translate="no">INFOTRINK</span> hadir menyatukan kabar hangat, obrolan narasumber, dan kerja nyata di lapangan ke dalam satu alur baca yang jernih, berwibawa, dan mudah diikuti siapa saja.</p>
+              <p><span translate="no">INFOTRINK</span> menghimpun informasi dan dokumentasi di beragam bidang, dirangkum mulai dari awal mula, perencanaan, sampai perwujudan dan pengembangannya — semuanya tertata rapi dan terus diperbarui, sehingga perjalanan di balik setiap gagasan dan karya dapat dikenali dengan jelas.</p>
             </div>
             <div class="hero-actions">
-              <span class="btn-image btn-telusuri" aria-disabled="true"><img src="button2 (1).png" alt="" loading="eager" decoding="sync"><span>Telusuri</span></span>
-              <span class="btn-image btn-kenali" aria-disabled="true"><img src="button1 (1).png" alt="" loading="eager" decoding="sync"><span>Kenali</span></span>
+              <a class="btn-image btn-telusuri" href="telusuri.html"><img src="button2 (1).png" alt="" loading="eager" decoding="sync"><span>Telusuri</span></a>
+              <a class="btn-image btn-kenali" href="mengenal-infotrink.html"><img src="button1 (1).png" alt="" loading="eager" decoding="sync"><span>Kenali</span></a>
             </div>
             <div class="hero-marquee" aria-label="Instagram @jri_munawar, Twitter @Jri_munawar, Bagian dari jaringan JRI MUNAWAR GROUP">
               <div class="hero-marquee-inner">
@@ -1246,33 +1056,31 @@ body.menu-locked #container{overflow:hidden}
       <!-- ============ KONTEN DI BAWAH HERO ============ -->
       <div class="sections">
 
-        <!-- SECTION 1: PENGENALAN SINGKAT (DIPERPANJANG & UTUH) -->
+        <!-- SECTION 1: PENGENALAN SINGKAT -->
         <section class="sec-intro">
           <div class="float-img">
             <div class="img-frame">
               <img src="suasana-kerja-kolaboratif.webp" alt="Tim berdiskusi dan bekerja sama di ruang kerja" loading="eager" decoding="sync">
               <div class="img-badge">
-                <div class="label">JEJARING INFOTRINK</div>
-                <div class="title">Tajam, Hangat, Terpercaya</div>
+                <div class="label">RUANG DOKUMENTASI</div>
+                <div class="title">Perjalanan Gagasan dan Karya</div>
               </div>
             </div>
           </div>
           <div>
-            <div class="pill-badge">JATI DIRI INFOTRINK</div>
-            <h2>Ruang Baca yang Menenangkan di Tengah Derasnya Kabar</h2>
-            <p>Di era ketika informasi datang bertubi-tubi dan sering kehilangan arah, orang tidak lagi sekadar membutuhkan kecepatan—melainkan kejujuran sudut pandang. <span translate="no">INFOTRINK</span> dibangun sebagai rumah cerita yang merangkum dinamika kehidupan dengan napas yang matang: mempertemukan suara narasumber yang berpengalaman, denyut pembangunan yang sedang tumbuh, serta aksi sosial yang benar-benar dirasakan warga. Kami tidak mengejar sensasi sesaat yang cepat menguap, melainkan menata setiap sajian agar punya bobot, empati, dan kejelasan. Pembaca diajak melihat gambaran utuhnya—memahami apa yang sedang bergerak, mengapa sebuah langkah diambil, dan ke mana arah perubahan itu bermuara—sehingga setiap kunjungan meninggalkan kesan yang kuat sekaligus relevan untuk dibagikan.</p>
-            <p>Lebih dari sekadar etalase berita singkat, <span translate="no">INFOTRINK</span> merawat cara bercerita yang memanusiakan konteks. Setiap peristiwa yang diangkat selalu ditempatkan dalam rangkaian waktu yang jelas: apa yang memicunya, siapa yang paling terdampak di lapangan, hingga bagaimana percakapan publik menyikapinya. Dengan bahasa yang lugas namun tetap berwibawa, pembaca tidak perlu menebak-nebak maksud di balik judul, melainkan bisa langsung menangkap inti persoalan, membandingkan perspektif, dan menyimpan rujukan yang bernilai untuk kehidupan sehari-hari.</p>
-            <p>Di balik layar, keterhubungan antar-rubrik dijaga agar tidak terpecah menjadi pulau-pulau yang saling melupakan. Satu cerita tentang gotong royong warga bisa berlanjut ke kupasan penataan ruang, lalu bertemu obrolan tokoh yang menyingkap tantangan di balik kebijakan. Itulah alasan <span translate="no">INFOTRINK</span> terus bertumbuh sebagai ruang baca yang menenangkan—tempat di mana ketajaman informasi, kehangatan manusia, dan keberlanjutan gagasan saling menguatkan.</p>
+            <div class="pill-badge">TENTANG PLATFORM</div>
+            <h2>Setiap Pembangunan Mempunyai Awal</h2>
+            <p>Keyakinan sederhana itulah yang melatarbelakangi <span translate="no">INFOTRINK</span>: hampir semua hal yang berdiri hari ini bermula dari sebuah gagasan yang dirumuskan dan dirancang sebelum akhirnya diwujudkan sedikit demi sedikit. Atas dasar itu, perjalanan pada berbagai lini dicatat sesuai tahapannya, mulai dari perencanaan dan perintisan, berlanjut ke perwujudan dan pelaksanaan, hingga pengelolaan dan pengembangannya. Penyajiannya dibuat jujur pada posisinya. Yang masih berupa gagasan diperkenalkan sebagai gagasan, sedangkan yang sudah berjalan dipaparkan sebagaimana perkembangannya, tanpa diperbesar dan tanpa diperkecil. Kedudukannya pun dijaga dengan batas yang jelas. <span translate="no">INFOTRINK</span> tidak berperan sebagai pihak yang memiliki atau membawahi apa yang diperkenalkan, dan setiap hal tetap berada di bawah pengelolaan pihaknya masing-masing. Yang tersaji di sini hanyalah gambaran, uraian, dan tautan yang mengarah pada sumbernya, bukan pengganti dari peran resminya. Berbeda dengan unggahan yang cepat berganti atau pemberitaan yang mudah berlalu, dokumentasi semacam ini disusun untuk bertahan lebih lama: setiap kemajuan ditambahkan, setiap perubahan diperbarui, agar yang terbaca selalu sesuai keadaan terkininya dan tidak berhenti pada versi lama. Dengan cara itulah sebuah awal tidak berhenti sebagai kenangan, melainkan terus hidup sebagai catatan yang berguna, baik bagi pihak yang melanjutkan perjalanannya maupun bagi siapa pun yang ingin memahami dari mana semuanya dimulai.</p>
           </div>
         </section>
 
-        <!-- SECTION 2: ALUR PERJALANAN (GRAFIS ANAK TANGGA / GELOMBANG INFOTRINK) -->
+        <!-- SECTION 2: ALUR PERJALANAN -->
         <section class="sec-flow">
-          <div class="pill-badge">IRAMA PENCIPTAAN</div>
-          <h2>Bagaimana Sebuah Percikan Menjadi Sajian yang Berwibawa</h2>
-          <p class="lede">Setiap edisi yang singgah di layar pembaca selalu lahir dari tarikan napas yang terukur. Tujuh fase ini menggambarkan perjalanan <span translate="no">INFOTRINK</span> mengolah keresahan dan peristiwa menjadi cerita yang matang—bukan proses riset akademik, melainkan alur redaksi, kurasi, dan penyajian khas <span translate="no">INFOTRINK</span>.</p>
+          <div class="pill-badge">FILOSOFI DASAR</div>
+          <h2>Menumbuhkan Pembangunan Langkah demi Langkah</h2>
+          <p class="lede">Seperti menumbuhkan sesuatu dari tanah, sebuah pembangunan tidak langsung berdiri dalam bentuk akhirnya. Ia melewati urutan tahap yang saling menyambung — dimulai dari pemikiran yang dirumuskan, disusun dan dirancang, diwujudkan, kemudian dirawat dan terus dikembangkan. Jalur di bawah ini menggambarkan alur itulah yang dicatat pada setiap dokumentasi, sehingga yang terbaca bukan hanya bentuk jadinya, tetapi juga perjalanan yang membentuknya.</p>
           <div class="flow-chart" data-flow>
-            <svg width="1120" height="472" viewBox="0 0 1120 472" role="img" aria-label="Jalur tahapan penciptaan konten INFOTRINK dari percikan hingga gaung">
+            <svg width="1120" height="472" viewBox="0 0 1120 472" role="img" aria-label="Jalur tahapan pembangunan dari gagasan hingga pengembangan">
               <path class="flow-bg" d="M 80 345 C 140 345 175 110 235 110 C 295 110 330 345 390 345 C 450 345 485 110 545 110 C 605 110 640 345 700 345 C 760 345 795 110 855 110 C 915 110 950 345 1010 345"/>
               <path class="flow-line" d="M 80 345 C 140 345 175 110 235 110 C 295 110 330 345 390 345 C 450 345 485 110 545 110 C 605 110 640 345 700 345 C 760 345 795 110 855 110 C 915 110 950 345 1010 345"/>
               <line class="flow-cap" x1="34" y1="345" x2="76" y2="345"/>
@@ -1282,23 +1090,23 @@ body.menu-locked #container{overflow:hidden}
             </svg>
           </div>
           <div class="mobile-flow-list">
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">01. Percikan</div><p class="mob-flow-desc">Menangkap kegelisahan dan rasa ingin tahu dari denyut sekitar.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">02. Arah Baca</div><p class="mob-flow-desc">Menentukan sudut pandang paling tajam dan relevan bagi pembaca.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">03. Racikan</div><p class="mob-flow-desc">Menenun alur, visual, dan nada bicara yang berwibawa.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">04. Sentuhan Lapangan</div><p class="mob-flow-desc">Menghadirkan suara pelaku dan suasana nyata di lokasi.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">05. Terbit</div><p class="mob-flow-desc">Menghadirkan edisi ke ruang publik dengan tempo yang pas.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">06. Rawatan</div><p class="mob-flow-desc">Menjaga benang merah tetap segar dan mudah diakses kembali.</p></div></div>
-            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">07. Gaung</div><p class="mob-flow-desc">Memperluas percakapan dan membuka bab baru yang lebih matang.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">01. Gagasan</div><p class="mob-flow-desc">Bermula dari pemikiran yang dicatat apa adanya.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">02. Perencanaan</div><p class="mob-flow-desc">Tujuan, kebutuhan, dan kemampuan disusun terarah.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">03. Perancangan</div><p class="mob-flow-desc">Rencana diberi bentuk, struktur, dan identitas.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">04. Perintisan</div><p class="mob-flow-desc">Langkah pertama diambil sesuai kesiapan.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">05. Pelaksanaan</div><p class="mob-flow-desc">Konsep dijalankan melalui kegiatan yang nyata.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">06. Pengelolaan</div><p class="mob-flow-desc">Yang berjalan dirawat dan dievaluasi secara teratur.</p></div></div>
+            <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">07. Pengembangan</div><p class="mob-flow-desc">Kualitas ditingkatkan bertahap dan terukur.</p></div></div>
           </div>
         </section>
 
-        <!-- SECTION 2B: PETA BIDANG (POHON HIERARKI — STRUKTUR INFOTRINK) -->
+        <!-- SECTION 2B: PETA BIDANG (POHON HIERARKI) -->
         <section class="sec-scope">
-          <div class="pill-badge">WAJAH KANAL</div>
-          <h2>Empat Nadi Utama yang Menggerakkan <span translate="no">INFOTRINK</span></h2>
-          <p class="lede">Agar pembaca tidak terjebak pada satu nuansa saja, <span translate="no">INFOTRINK</span> membagi energinya ke empat nadi utama—masing-masing ditopang dua rubrik khas yang saling melengkapi.</p>
+          <div class="pill-badge">PETA BIDANG</div>
+          <h2>Satu Wadah, Tumbuh Mencabang ke Berbagai Bidang</h2>
+          <p class="lede">Bila bagian sebelumnya menjelaskan bagaimana sebuah perjalanan tumbuh melalui tahapannya, bagian ini memetakan di mana perjalanan-perjalanan itu berlangsung. Semua yang terdokumentasi di <span translate="no">INFOTRINK</span> berangkat dari satu wadah yang sama, lalu mencabang ke empat lini, dan tiap lini terbagi lagi ke bagian-bagian kecilnya. Yang dipetakan di sini bukan isi dan urusan dalam setiap jalur, melainkan keberadaannya dan arah perkembangannya — sehingga terbaca ke mana perjalanan ini tumbuh, tanpa membahas lebih jauh dari itu.</p>
           <div class="tree-chart">
-            <svg width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-label="Peta bidang: satu wadah mencabang ke empat lini INFOTRINK, tiap lini terpecah ke dua bagian">
+            <svg width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-label="Peta bidang: satu wadah mencabang ke empat lini, tiap lini terpecah ke bagian kecilnya">
               <path class="tree-bg" d="M 250 280 H 292 M 292 59 V 503 M 292 59 H 330 M 292 207 H 330 M 292 355 H 330 M 292 503 H 330 M 500 59 H 540 M 540 28 V 90 M 540 28 H 580 M 540 90 H 580 M 500 207 H 540 M 540 176 V 238 M 540 176 H 580 M 540 238 H 580 M 500 355 H 540 M 540 324 V 386 M 540 324 H 580 M 540 386 H 580 M 500 503 H 540 M 540 472 V 534 M 540 472 H 580 M 540 534 H 580"/>
               <path class="tree-line" d="M 250 280 H 292 M 292 59 V 503 M 292 59 H 330 M 292 207 H 330 M 292 355 H 330 M 292 503 H 330 M 500 59 H 540 M 540 28 V 90 M 540 28 H 580 M 540 90 H 580 M 500 207 H 540 M 540 176 V 238 M 540 176 H 580 M 540 238 H 580 M 500 355 H 540 M 540 324 V 386 M 540 324 H 580 M 540 386 H 580 M 500 503 H 540 M 540 472 V 534 M 540 472 H 580 M 540 534 H 580"/>
               <circle class="tree-dot" cx="292" cy="59" r="4"/>
@@ -1311,281 +1119,146 @@ body.menu-locked #container{overflow:hidden}
               <circle class="tree-dot" cx="540" cy="503" r="3"/>
             </svg>
             <div class="tree-root">
-              <span class="tag">POROS UTAMA</span>
+              <span class="tag">SATU WADAH</span>
               <span class="nm"><span translate="no">INFOTRINK</span></span>
-              <span class="sb">Kabar, narasi &amp; percakapan<br>lintas ruang</span>
+              <span class="sb">Pintu informasi &amp; dokumentasi<br>perjalanan gagasan dan karya</span>
             </div>
-            <div class="tree-branch branch--1"><span class="num">01</span><span class="nm">Denyut Kabar</span><span class="hint">Sinyal cepat &amp; giliran isu</span></div>
-            <div class="tree-branch branch--2"><span class="num">02</span><span class="nm">Ruang Gerak</span><span class="hint">Aksi nyata &amp; tata laku</span></div>
-            <div class="tree-branch branch--3"><span class="num">03</span><span class="nm">Bedah Makna</span><span class="hint">Bahasa lugas &amp; sketsa alur</span></div>
-            <div class="tree-branch branch--4"><span class="num">04</span><span class="nm">Simpul Relasi</span><span class="hint">Tautan tokoh &amp; agenda esok</span></div>
-            <div class="tree-sub sub--1a"><span class="dot"></span><span class="tt">Kilas Waktu</span><span class="dd">Potret singkat perkembangan yang sedang hangat dibicarakan.</span></div>
-            <div class="tree-sub sub--1b"><span class="dot"></span><span class="tt">Rantai Babak</span><span class="dd">Merangkai peristiwa demi peristiwa agar tidak patah di tengah.</span></div>
-            <div class="tree-sub sub--2a"><span class="dot"></span><span class="tt">Irama Kerja</span><span class="dd">Menyingkap ritme kolaborasi dan keputusan di balik layar.</span></div>
-            <div class="tree-sub sub--2b"><span class="dot"></span><span class="tt">Gema Lapangan</span><span class="dd">Suara langsung dari lokasi, warga, dan situasi sesungguhnya.</span></div>
-            <div class="tree-sub sub--3a"><span class="dot"></span><span class="tt">Kamus Konteks</span><span class="dd">Mengurai istilah ramai agar siapa pun langsung paham.</span></div>
-            <div class="tree-sub sub--3b"><span class="dot"></span><span class="tt">Peta Visual</span><span class="dd">Meringkas hubungan rumit menjadi gambar yang ramah mata.</span></div>
-            <div class="tree-sub sub--4a"><span class="dot"></span><span class="tt">Jejak Kanal</span><span class="dd">Menghubungkan pembaca ke ruang diskusi dan jejaring terkait.</span></div>
-            <div class="tree-sub sub--4b"><span class="dot"></span><span class="tt">Radar Depan</span><span class="dd">Mengintip topik potensial yang patut dinantikan berikutnya.</span></div>
+            <div class="tree-branch branch--1"><span class="num">01</span><span class="nm">Ruang Digital</span><span class="hint">Perjalanan yang hidup dan berkembang di ruang maya</span></div>
+            <div class="tree-branch branch--2"><span class="num">02</span><span class="nm">Lini Pengelolaan</span><span class="hint">Perjalanan yang dijalankan secara terarah maupun mandiri</span></div>
+            <div class="tree-branch branch--3"><span class="num">03</span><span class="nm">Ruang Karya</span><span class="hint">Perjalanan yang diabadikan dalam tulisan maupun rupa</span></div>
+            <div class="tree-branch branch--4"><span class="num">04</span><span class="nm">Lini Perluasan</span><span class="hint">Perjalanan yang tumbuh melampaui tiga lini lainnya</span></div>
+            <div class="tree-sub sub--1a"><span class="dot"></span><span class="tt">Kanal Aktif</span><span class="dd">Titik hadir yang dapat diikuti secara langsung — keberadaannya dirawat agar selalu hidup dan terkini.</span></div>
+            <div class="tree-sub sub--1b"><span class="dot"></span><span class="tt">Seri Berkala</span><span class="dd">Rangkaian tayangan yang terbit dari waktu ke waktu — tiap bagian mencatat keadaan pada masanya.</span></div>
+            <div class="tree-sub sub--2a"><span class="dot"></span><span class="tt">Pengelolaan Terarah</span><span class="dd">Dijalankan dalam bingkai yang terarah — tahapannya tercatat rapi dari perintisan hingga perawatan.</span></div>
+            <div class="tree-sub sub--2b"><span class="dot"></span><span class="tt">Pengelolaan Mandiri</span><span class="dd">Ditempuh dengan daya dan langkah sendiri — jalannya tetap terekam dalam dokumentasi apa adanya.</span></div>
+            <div class="tree-sub sub--3a"><span class="dot"></span><span class="tt">Karya Tulis</span><span class="dd">Gagasan yang dituangkan lewat kata dan kalimat — proses dari naskah pertama hingga jadinya tercatat.</span></div>
+            <div class="tree-sub sub--3b"><span class="dot"></span><span class="tt">Karya Visual</span><span class="dd">Gagasan yang dihidupkan lewat rupa dan rancangan — setiap tahap pembentukannya ikut terabadikan.</span></div>
+            <div class="tree-sub sub--4a"><span class="dot"></span><span class="tt">Langkah Bersama</span><span class="dd">Dijalani beriringan dengan pihak lain — tetap mendapat tempat dalam alur dokumentasi.</span></div>
+            <div class="tree-sub sub--4b"><span class="dot"></span><span class="tt">Langkah Berikutnya</span><span class="dd">Tempat bagi jalur yang belum masuk lini mana pun — karena perjalanan ini masih terus berjalan.</span></div>
           </div>
 
           <div class="mobile-tree-list">
             <div class="mob-tree-card">
               <div class="mob-tree-header"><span class="mob-tree-num">01</span></div>
-              <div class="mob-tree-title">Denyut Kabar</div>
-              <div class="mob-tree-hint">Sinyal cepat &amp; giliran isu</div>
+              <div class="mob-tree-title">Ruang Digital</div>
+              <div class="mob-tree-hint">Perjalanan yang hidup dan berkembang di ruang maya</div>
               <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Kilas Waktu</strong>Potret singkat perkembangan yang sedang hangat dibicarakan.</div>
-                <div class="mob-tree-sub"><strong>Rantai Babak</strong>Merangkai peristiwa demi peristiwa agar tidak patah di tengah.</div>
+                <div class="mob-tree-sub"><strong>Kanal Aktif</strong>Titik hadir yang dapat diikuti secara langsung — keberadaannya dirawat agar selalu hidup dan terkini.</div>
+                <div class="mob-tree-sub"><strong>Seri Berkala</strong>Rangkaian tayangan yang terbit dari waktu ke waktu — tiap bagian mencatat keadaan pada masanya.</div>
               </div>
             </div>
             <div class="mob-tree-card">
               <div class="mob-tree-header"><span class="mob-tree-num">02</span></div>
-              <div class="mob-tree-title">Ruang Gerak</div>
-              <div class="mob-tree-hint">Aksi nyata &amp; tata laku</div>
+              <div class="mob-tree-title">Lini Pengelolaan</div>
+              <div class="mob-tree-hint">Perjalanan yang dijalankan secara terarah maupun mandiri</div>
               <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Irama Kerja</strong>Menyingkap ritme kolaborasi dan keputusan di balik layar.</div>
-                <div class="mob-tree-sub"><strong>Gema Lapangan</strong>Suara langsung dari lokasi, warga, dan situasi sesungguhnya.</div>
+                <div class="mob-tree-sub"><strong>Pengelolaan Terarah</strong>Dijalankan dalam bingkai yang terarah — tahapannya tercatat rapi dari perintisan hingga perawatan.</div>
+                <div class="mob-tree-sub"><strong>Pengelolaan Mandiri</strong>Ditempuh dengan daya dan langkah sendiri — jalannya tetap terekam dalam dokumentasi apa adanya.</div>
               </div>
             </div>
             <div class="mob-tree-card">
               <div class="mob-tree-header"><span class="mob-tree-num">03</span></div>
-              <div class="mob-tree-title">Bedah Makna</div>
-              <div class="mob-tree-hint">Bahasa lugas &amp; sketsa alur</div>
+              <div class="mob-tree-title">Ruang Karya</div>
+              <div class="mob-tree-hint">Perjalanan yang diabadikan dalam tulisan maupun rupa</div>
               <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Kamus Konteks</strong>Mengurai istilah ramai agar siapa pun langsung paham.</div>
-                <div class="mob-tree-sub"><strong>Peta Visual</strong>Meringkas hubungan rumit menjadi gambar yang ramah mata.</div>
+                <div class="mob-tree-sub"><strong>Karya Tulis</strong>Gagasan yang dituangkan lewat kata dan kalimat — proses dari naskah pertama hingga jadinya tercatat.</div>
+                <div class="mob-tree-sub"><strong>Karya Visual</strong>Gagasan yang dihidupkan lewat rupa dan rancangan — setiap tahap pembentukannya ikut terabadikan.</div>
               </div>
             </div>
             <div class="mob-tree-card">
               <div class="mob-tree-header"><span class="mob-tree-num">04</span></div>
-              <div class="mob-tree-title">Simpul Relasi</div>
-              <div class="mob-tree-hint">Tautan tokoh &amp; agenda esok</div>
+              <div class="mob-tree-title">Lini Perluasan</div>
+              <div class="mob-tree-hint">Perjalanan yang tumbuh melampaui tiga lini lainnya</div>
               <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Jejak Kanal</strong>Menghubungkan pembaca ke ruang diskusi dan jejaring terkait.</div>
-                <div class="mob-tree-sub"><strong>Radar Depan</strong>Mengintip topik potensial yang patut dinantikan berikutnya.</div>
+                <div class="mob-tree-sub"><strong>Langkah Bersama</strong>Dijalani beriringan dengan pihak lain — tetap mendapat tempat dalam alur dokumentasi.</div>
+                <div class="mob-tree-sub"><strong>Langkah Berikutnya</strong>Tempat bagi jalur yang belum masuk lini mana pun — karena perjalanan ini masih terus berjalan.</div>
               </div>
             </div>
           </div>
 
-          <p class="tree-note">Susunan ini menggambarkan karakter rubrik <span translate="no">INFOTRINK</span> dalam merawat percakapan publik.</p>
+          <p class="tree-note">Pemetaan di atas menunjukkan kedudukan dan arah tumbuhnya setiap jalur, bukan kepemilikan — setiap cabang tetap berada di bawah pengelolaan pihaknya masing-masing, sebagaimana dijelaskan pada bagian pengenalan.</p>
         </section>
 
-        <!-- SECTION 2C: URAIAN EMPAT CABANG BIDANG (DIPERPANJANG & JELAS) -->
-        <section class="sec-domains">
-          <div class="dom-header">
-            <div class="dom-header-top">
-              <div class="pill-badge">WATak &amp; ARAH NADI</div>
-            </div>
-            <h2>Rasa, Napas, dan Fokus di Tiap Nadi <span translate="no">INFOTRINK</span></h2>
-            <p class="lede">Tiap nadi membawa suasana tersendiri—ada yang sigap menangkap momentum, ada yang menelusuri kerja di balik layar, ada yang menerangi istilah, dan ada yang membuka pintu ke percakapan baru. Uraian di bawah ini menjelaskan cara masing-masing nadi bekerja mendampingi pembaca.</p>
-          </div>
-
-          <div class="dom-list">
-            <article class="dom-row dom-row--1">
-              <div class="dom-title-panel">
-                <div class="dom-panel-top"><span class="dom-num-pill">NADI 01 • MOMEN</span></div>
-                <div class="dom-panel-main">
-                  <span class="dom-kicker">Suara Pertama</span>
-                  <h3 class="dom-title">Denyut Kabar</h3>
-                  <p class="dom-subtitle">Menangkap getar awal peristiwa dan perubahan suasana tanpa ikut terseret gaduh.</p>
-                </div>
-                <div class="dom-panel-foot">
-                  <span class="dom-subtag">Kilas Waktu</span>
-                  <span class="dom-subtag">Rantai Babak</span>
-                </div>
-              </div>
-              <div class="dom-desc-panel">
-                <div class="dom-desc-label">Warna Sajian</div>
-                <p class="dom-desc-text">Di sini pembaca mendapatkan pijakan cepat sebelum ikut berpendapat. Kami menata urutan kejadian agar arah cerita terasa masuk akal sejak kalimat pertama, bukan sekadar potongan kejutan yang membuat orang salah sangka. Setiap pembaruan dirangkai agar tetap terhubung dengan latar belakangnya sehingga pembaca tahu mana isu yang sekadar lewat dan mana yang benar-benar mengubah keadaan.</p>
-                <div class="dom-desc-points">
-                  <div class="dom-point"><strong>Kilas Waktu</strong><span>Menyorot inti kabar yang paling terasa dampaknya hari ini dengan kalimat ringkas, terarah, dan mudah dicerna tanpa mengorbankan ketepatan.</span></div>
-                  <div class="dom-point"><strong>Rantai Babak</strong><span>Menghubungkan edisi lama dengan kabar susulan supaya konteks tidak terputus di tengah jalan dan perkembangan sebuah cerita bisa diikuti secara utuh.</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="dom-row dom-row--2 dom-row--reverse">
-              <div class="dom-title-panel">
-                <div class="dom-panel-top"><span class="dom-num-pill">NADI 02 • AKSI</span></div>
-                <div class="dom-panel-main">
-                  <span class="dom-kicker">Suara Lapangan</span>
-                  <h3 class="dom-title">Ruang Gerak</h3>
-                  <p class="dom-subtitle">Membuka tirai usaha, kompromi, dan ketekunan orang-orang yang bekerja di lapangan.</p>
-                </div>
-                <div class="dom-panel-foot">
-                  <span class="dom-subtag">Irama Kerja</span>
-                  <span class="dom-subtag">Gema Lapangan</span>
-                </div>
-              </div>
-              <div class="dom-desc-panel">
-                <div class="dom-desc-label">Warna Sajian</div>
-                <p class="dom-desc-text">Kisah terbaik sering lahir dari ruang yang tidak terekam kamera utama. Rubrik ini menghadirkan cerita yang jujur tentang tantangan, adaptasi, serta langkah nyata yang membuat sebuah rencana benar-benar hidup. Pembaca diajak merasakan bagaimana keputusan diuji oleh waktu, cuaca, dan kebutuhan warga di sekitar lokasi.</p>
-                <div class="dom-desc-points">
-                  <div class="dom-point"><strong>Irama Kerja</strong><span>Menggambarkan bagaimana keputusan disepakati saat rencana bertemu kenyataan di lapangan, termasuk penyesuaian teknis dan koordinasi tim.</span></div>
-                  <div class="dom-point"><strong>Gema Lapangan</strong><span>Menghadirkan nuansa lokasi dan pengalaman manusiawi yang membuat cerita terasa dekat, membumi, dan dapat dipercaya.</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="dom-row dom-row--3">
-              <div class="dom-title-panel">
-                <div class="dom-panel-top"><span class="dom-num-pill">NADI 03 • KEJELASAN</span></div>
-                <div class="dom-panel-main">
-                  <span class="dom-kicker">Suara Penjernih</span>
-                  <h3 class="dom-title">Bedah Makna</h3>
-                  <p class="dom-subtitle">Menerjemahkan istilah ramai dan alur berlapis menjadi obrolan yang ramah dipahami.</p>
-                </div>
-                <div class="dom-panel-foot">
-                  <span class="dom-subtag">Kamus Konteks</span>
-                  <span class="dom-subtag">Peta Visual</span>
-                </div>
-              </div>
-              <div class="dom-desc-panel">
-                <div class="dom-desc-label">Warna Sajian</div>
-                <p class="dom-desc-text">Ketika diskusi publik mulai kabur oleh jargon, rubrik ini hadir menenangkan keadaan—membantu pembaca melihat benang merah tanpa merasa digurui atau tenggelam dalam bahasa yang berjarak. Tujuannya sederhana: menyamakan frekuensi pemahaman agar siapa pun bisa ikut berdiskusi dengan percaya diri.</p>
-                <div class="dom-desc-points">
-                  <div class="dom-point"><strong>Kamus Konteks</strong><span>Meluruskan arti istilah populer dan frasa teknis agar percakapan berada di frekuensi yang sama dan tidak memicu salah tafsir.</span></div>
-                  <div class="dom-point"><strong>Peta Visual</strong><span>Menyusun alur sebab-akibat dalam tata letak yang nyaman ditelusuri mata sehingga hubungan antar-bagian langsung terlihat.</span></div>
-                </div>
-              </div>
-            </article>
-
-            <article class="dom-row dom-row--4 dom-row--reverse">
-              <div class="dom-title-panel">
-                <div class="dom-panel-top"><span class="dom-num-pill">NADI 04 • CAKRAWALA</span></div>
-                <div class="dom-panel-main">
-                  <span class="dom-kicker">Suara Penghubung</span>
-                  <h3 class="dom-title">Simpul Relasi</h3>
-                  <p class="dom-subtitle">Merajut jejaring narasumber, kanal pendamping, dan percakapan yang patut tumbuh.</p>
-                </div>
-                <div class="dom-panel-foot">
-                  <span class="dom-subtag">Jejak Kanal</span>
-                  <span class="dom-subtag">Radar Depan</span>
-                </div>
-              </div>
-              <div class="dom-desc-panel">
-                <div class="dom-desc-label">Warna Sajian</div>
-                <p class="dom-desc-text">Satu halaman tidak perlu menjadi jalan buntu. Nadi keempat mengarahkan pembaca ke ruang lanjutan agar rasa ingin tahu terus menemukan kawan diskusi dan horizon baru—menghubungkan satu edisi ke jejaring sosial, arsip momen, serta agenda yang sedang disiapkan berikutnya.</p>
-                <div class="dom-desc-points">
-                  <div class="dom-point"><strong>Jejak Kanal</strong><span>Mempertemukan pembaca dengan pintu informasi pendamping yang relevan, terarah, dan mudah diakses lintas perangkat.</span></div>
-                  <div class="dom-point"><strong>Radar Depan</strong><span>Membuka ruang antisipasi untuk gagasan, topik, dan agenda yang sedang bertumbuh agar pembaca selalu selangkah lebih siap.</span></div>
-                </div>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART — SOROTAN INFOTRINK) ============ -->
+        <!-- ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ -->
         <section class="sec-showcase">
           <div class="showcase-header">
-            <div class="pill-badge">SOROTAN PILIHAN</div>
-            <h2>Lima Wajah Penyampaian di <span translate="no">INFOTRINK</span></h2>
-            <p class="lede">Tekan angka 1–5 atau geser panel untuk mencicipi lima nuansa penyampaian khas <span translate="no">INFOTRINK</span>—dari dialog narasumber, kerja lapangan, kenyamanan alur baca, kepedulian sosial, hingga kesinambungan edisi.</p>
+            <div class="pill-badge">EKSPLORASI KHUSUS</div>
+            <h2>Sorotan Utama &amp; Dokumentasi Pilihan</h2>
+            <p class="lede">Menampilkan materi pilihan dan inisiatif terpadu yang dirangkum khusus untuk memberikan pemahaman mendalam mengenai arah pengembangan serta dokumentasi berharga di dalam <span translate="no">INFOTRINK</span>.</p>
           </div>
 
           <div class="showcase-slides-wrap" id="showcaseWrap">
-            <!-- SLIDE 1 -->
             <div class="showcase-slide active" data-showcase-slide="1">
               <div class="showcase-text-col">
-                <div>
-                  <p>Wawancara yang berkesan tidak sekadar mengejar kutipan viral, melainkan menangkap jeda jujur saat narasumber menjelaskan alasan di balik sikapnya. Di <span translate="no">INFOTRINK</span>, percakapan dibingkai agar pembaca ikut merasakan suasana ruang duduknya—lengkap dengan latar belakang, keraguan yang pernah dihadapi, serta keyakinan yang membuat mereka bertahan ketika keadaan tidak selalu mudah.</p>
-                  <p>Ketika suara pengalaman bertemu pertanyaan yang tepat, kabar tidak lagi terasa jauh dari kehidupan sehari-hari. Pembaca diajak menimbang berbagai sudut pandang dengan kepala dingin, memahami pertimbangan di balik setiap keputusan, lalu menemukan pelajaran yang benar-benar bisa dibawa pulang dan diterapkan dalam langkah mereka sendiri.</p>
-                  <p>Lebih jauh lagi, penyampaian dialog di <span translate="no">INFOTRINK</span> menjaga keseimbangan antara empati dan ketepatan: tidak memoles kekurangan menjadi slogan kosong, tetapi juga tidak memotong kalimat narasumber hingga kehilangan arah aslinya.</p>
-                </div>
+                <p>Bagian pertama ini menghadirkan tinjauan mendalam atas proses dokumentasi riset dan kajian strategis yang dikumpulkan secara berkala dari berbagai sumber tepercaya. Arah penyusunannya difokuskan untuk memastikan bahwa setiap catatan tidak hanya merekam hasil akhir, melainkan juga menelusuri jejak perintisan, latar belakang pemikiran, serta metodologi yang digunakan sejak tahap konseptual hingga realisasinya di lapangan. Seluruh data dan temuan disajikan dengan format penulisan yang terstruktur rapi, mendalam, dan menggunakan tata letak rata kanan-kiri agar pembaca dapat menelusuri alur logika, konteks, serta arah pengembangan di balik setiap inisiatif secara transparan, utuh, dan mudah dipahami lintas waktu.</p>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_4_narasumber.jpg" alt="Dialog hangat bersama narasumber pilihan INFOTRINK" width="480" height="360" loading="eager" decoding="sync" onerror="this.style.display='none'">
+                  <img src="slide/hero_4_narasumber.jpg" alt="Dokumentasi Riset Pilihan" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
                 </div>
                 <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Dialog Jujur di Balik Panggung</h3>
-                  <p class="showcase-box-sub">Menghadirkan suara narasumber dengan konteks yang utuh, hangat, dan mudah diikuti tanpa kehilangan bobot gagasan.</p>
-                  <span class="showcase-btn" aria-disabled="true">Edisi Pilihan</span>
+                  <h3 class="showcase-item-title">Arsip Riset &amp; Kajian Strategis</h3>
+                  <a class="showcase-btn" href="hasil-riset.html">Masuk ke Halaman →</a>
                 </div>
               </div>
             </div>
 
-            <!-- SLIDE 2 -->
             <div class="showcase-slide" data-showcase-slide="2">
               <div class="showcase-text-col">
-                <div>
-                  <p>Pembangunan selalu punya dua cerita yang berjalan berdampingan: garis rapi di atas kertas dan debu, ketelitian, serta perundingan di lokasi. Melalui sorotan ini, <span translate="no">INFOTRINK</span> memotret bagaimana sebuah rencana beradaptasi dengan cuaca, waktu, ketersediaan bahan, dan kerja sama banyak tangan sebelum benar-benar berdiri kokoh.</p>
-                  <p>Pendekatan ini membuat pembaca lebih menghargai proses di balik fasilitas yang akhirnya dinikmati bersama—bukan sekadar melihat hasilnya dalam satu jepretan sesaat yang melupakan perjuangan di baliknya.</p>
-                  <p>Dengan bahasa yang membumi, pembaca dapat membaca keterkaitan antara denah awal, penyesuaian di lapangan, serta manfaat jangka panjangnya bagi lingkungan sekitar.</p>
-                </div>
+                <p>Bagian kedua menyoroti rangkaian catatan pembangunan dan langkah perintisan yang dikelola secara berkelanjutan dan terarah. Fokus utama diletakkan pada transparansi tahapan pelaksanaan, mulai dari rancangan konseptual awal, persiapan infrastruktur, hingga evaluasi berkala di lapangan. Seluruh dokumentasi disajikan dengan standar kerapian tinggi, estetika visual yang berwibawa, serta kelengkapan informasi yang mendalam untuk menjadi rujukan yang andal bagi siapa saja yang ingin mempelajari perkembangannya secara utuh dari masa ke masa. Melalui penyajian yang sistematis ini, setiap detail perencanaan dan pelaksanaan dapat ditelusuri kembali sebagai bahan evaluasi berkelanjutan, sehingga arah pembangunan selalu terukur dan terarah pada tujuan yang telah ditetapkan sejak awal perintisan.</p>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_pembangunan.jpg" alt="Peninjauan denah dan kesiapan di lapangan" width="480" height="360" loading="eager" decoding="sync" onerror="this.style.display='none'">
+                  <img src="slide/hero_pembangunan.jpg" alt="Dokumentasi Pembangunan &amp; Perencanaan" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
                 </div>
                 <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Denyut Denah &amp; Kerja Lapangan</h3>
-                  <p class="showcase-box-sub">Menyibak proses fisik, ketelitian koordinasi, dan penyesuaian nyata di balik setiap ruang yang bertumbuh.</p>
-                  <span class="showcase-btn" aria-disabled="true">Edisi Pilihan</span>
+                  <h3 class="showcase-item-title">Catatan Pembangunan &amp; Perencanaan</h3>
+                  <a class="showcase-btn" href="pembangunan.html">Masuk ke Halaman →</a>
                 </div>
               </div>
             </div>
 
-            <!-- SLIDE 3 -->
             <div class="showcase-slide" data-showcase-slide="3">
               <div class="showcase-text-col">
-                <div>
-                  <p>Kabar yang bagus sering kehilangan daya jangkau karena rumahnya berantakan. Sorotan ketiga menaruh perhatian pada kenyamanan menjelajah—bagaimana tajuk, alur baca, pemetaan rubrik, dan jejaring tautan dirapikan agar pembaca betah singgah lebih lama tanpa merasa terbebani.</p>
-                  <p>Di <span translate="no">INFOTRINK</span>, kerapian bukan sekadar hiasan visual, melainkan bentuk hormat kepada waktu pembaca yang ingin menemukan inti cerita, mengaitkan bab satu dengan bab berikutnya, dan pulang dengan pemahaman yang tuntas.</p>
-                  <p>Setiap transisi antar-bagian dirancang agar mata dan pikiran tetap tenang, baik saat dibuka di layar lebar maupun saat dibaca cepat di gawai.</p>
-                </div>
+                <p>Bagian ketiga mengulas secara komprehensif dinamika ruang digital serta berbagai kanal aktif yang dikelola untuk memastikan arus informasi tetap terhubung secara langsung. Melalui pemantauan tren teknologi dan interaksi publik yang transparan, dokumentasi ini merekam bagaimana sebuah gagasan virtual dapat tumbuh, beradaptasi, dan memberikan dampak positif yang berkelanjutan bagi komunitas luas. Seluruh catatan disusun secara sistematis untuk memetakan jejak langkah serta adaptasi strategi agar tetap relevan di tengah derasnya arus informasi masa kini. Pendekatan dokumentasi ini memastikan setiap dinamika kanal digital terekam sebagai bagian dari perjalanan platform yang terus berbenah, sembari tetap menjaga keterbukaan terhadap masukan dan perkembangan zaman yang kian dinamis.</p>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="1000007538.png" alt="Tata letak dan keterhubungan kanal INFOTRINK" width="480" height="360" loading="eager" decoding="sync" onerror="this.style.display='none'">
+                  <img src="1000007538.png" alt="Dokumentasi Ruang Digital" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
                 </div>
                 <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Jalur Baca yang Tak Terputus</h3>
-                  <p class="showcase-box-sub">Merajut keterhubungan antar-topik dan tata letak yang jernih agar pengalaman menjelajah terasa mulus.</p>
-                  <span class="showcase-btn" aria-disabled="true">Edisi Pilihan</span>
+                  <h3 class="showcase-item-title">Dinamika Ruang Digital &amp; Kanal</h3>
+                  <a class="showcase-btn" href="media-digital.html">Masuk ke Halaman →</a>
                 </div>
               </div>
             </div>
 
-            <!-- SLIDE 4 -->
             <div class="showcase-slide" data-showcase-slide="4">
               <div class="showcase-text-col">
-                <div>
-                  <p>Solidaritas paling kuat justru sering terlihat pada gestur sederhana: paket yang diserahkan tepat waktu, senyum yang saling menguatkan, dan kepedulian yang tidak menunggu sorotan kamera. <span translate="no">INFOTRINK</span> merawat kisah-kisah seperti ini agar tetap terasa dekat, jujur, dan menggerakkan.</p>
-                  <p>Bukan untuk memamerkan kebaikan atau membungkusnya dengan retorika berlebihan, melainkan menyalakan kembali keyakinan bahwa gotong royong dan empati masih hidup di sekitar kita.</p>
-                  <p>Melalui sudut pandang yang santun, cerita berbagi ditempatkan sebagai bagian dari denyut sosial yang memperkuat ketahanan bersama.</p>
-                </div>
+                <p>Bagian keempat berfokus pada eksplorasi karya visual, infografis, dan dokumentasi artistik yang merefleksikan estetika serta identitas platform. Setiap elemen visual dirancang dengan perhitungan spasial yang presisi, warna berkelas, dan filosofi mendalam agar mampu menyampaikan pesan secara visual tanpa meninggalkan esensi informasi yang ingin ditargetkan. Pendekatan ini memastikan bahwa setiap karya tidak hanya memikat secara kasat mata, tetapi juga berfungsi sebagai media penyampai pesan yang efektif dan bermakna bagi audiensnya. Melalui kumpulan karya ini, arah estetika platform terdokumentasi dengan rapi sebagai rujukan pengembangan visual di masa mendatang, memastikan konsistensi identitas dalam setiap medium penyampaian yang dipilih.</p>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_berbagi_sesama.jpg" alt="Momen kebersamaan dan kepedulian warga" width="480" height="360" loading="eager" decoding="sync" onerror="this.style.display='none'">
+                  <img src="slide/hero_berbagi_sesama.jpg" alt="Dokumentasi Karya Visual" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
                 </div>
                 <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Hangatnya Tangan yang Saling Menguatkan</h3>
-                  <p class="showcase-box-sub">Merangkum cerita kepedulian sosial dan gotong royong warga dengan nada yang tulus, sopan, dan bermakna.</p>
-                  <span class="showcase-btn" aria-disabled="true">Edisi Pilihan</span>
+                  <h3 class="showcase-item-title">Koleksi Karya Visual &amp; Infografis</h3>
+                  <a class="showcase-btn" href="visual-infografis.html">Masuk ke Halaman →</a>
                 </div>
               </div>
             </div>
 
-            <!-- SLIDE 5 -->
             <div class="showcase-slide" data-showcase-slide="5">
               <div class="showcase-text-col">
-                <div>
-                  <p>Media yang dewasa tahu kapan harus melaju dan kapan harus menengok ke belakang. Sorotan kelima menangkap momen peralihan—saat sebuah bab ditutup dengan rapi untuk memberi ruang bagi gagasan yang lebih matang dan keberanian mengambil arah baru.</p>
-                  <p>Dengan ritme yang terjaga, <span translate="no">INFOTRINK</span> memastikan setiap edisi punya daya tahan, tidak mudah usang ditelan waktu, dan tetap terasa segar saat dibuka kembali di kemudian hari.</p>
-                  <p>Kesinambungan inilah yang menjadikan arsip perjalanan <span translate="no">INFOTRINK</span> tetap relevan sebagai pijakan untuk membaca perubahan berikutnya.</p>
-                </div>
+                <p>Bagian kelima menyajikan rangkuman langkah perluasan, inisiatif sinergi bersama pihak ketiga, serta visi masa depan yang terus dirintis. Ruang terbuka ini mencerminkan komitmen platform untuk senantiasa berkembang, terbuka terhadap inovasi lintas sektor, dan siap menghadapi tantangan zaman dengan fondasi tata kelola yang matang dan terstruktur. Melalui kolaborasi ini, arah pengembangan senantiasa diselaraskan dengan kebutuhan nyata di lapangan guna memastikan keberlanjutan program serta memberikan manfaat yang nyata bagi masyarakat luas. Seluruh inisiatif dan arah perluasan dicatat secara transparan sebagai wujud tanggung jawab dan pembelajaran bersama ke depan, sehingga setiap langkah yang diambil dapat dipertanggungjawabkan dan menjadi pijakan yang kokoh untuk fase pertumbuhan selanjutnya.</p>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="1000007373.png" alt="Momentum pembaruan dan arah lanjutan INFOTRINK" width="480" height="360" loading="eager" decoding="sync" onerror="this.style.display='none'">
+                  <img src="1000007373.png" alt="Langkah Perluasan dan Visi" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
                 </div>
                 <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Menutup Bab, Menyiapkan Panggung Baru</h3>
-                  <p class="showcase-box-sub">Menjaga kesinambungan cerita, arsip, dan pembaruan agar setiap edisi berikutnya terasa segar dan tepat sasaran.</p>
-                  <span class="showcase-btn" aria-disabled="true">Edisi Pilihan</span>
+                  <h3 class="showcase-item-title">Langkah Perluasan &amp; Visi Masa Depan</h3>
+                  <a class="showcase-btn" href="mengenal-infotrink.html">Masuk ke Halaman →</a>
                 </div>
               </div>
             </div>
@@ -1608,10 +1281,10 @@ body.menu-locked #container{overflow:hidden}
           <div class="mark r">&rdquo;</div>
           <div class="corners"><div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div></div>
           <div class="body">
-            <div class="tag-wrap"><div class="quote-tag"><i></i>NAPAS INFOTRINK<i></i></div></div>
-            <h2>Kejernihan Selalu Menang atas Kebisingan</h2>
+            <div class="tag-wrap"><div class="quote-tag"><i></i>SEMANGAT KERJA<i></i></div></div>
+            <h2>Tidak Ada Perkembangan Tanpa Kesungguhan</h2>
             <div class="divider"><div class="ln"></div><div class="dot"></div><div class="ln r"></div></div>
-            <p>Yang paling lama diingat orang bukan siapa yang paling keras bersuara, melainkan siapa yang paling tepat menyampaikan makna—dengan kepala tegak, rasa hormat pada fakta, dan hati yang terbuka.</p>
+            <p>Menumbuhkan sesuatu menuntut kerja yang sungguh-sungguh: disiplin dalam menjalankan, teliti dalam memeriksa, sabar dalam menanti hasil, dan rendah hati dalam memperbaiki kekurangan. Kecepatan tidak boleh mengorbankan ketelitian, dan hasil yang dicapai tidak boleh mengabaikan tanggung jawab — sebab perkembangan yang baik selalu dibangun di atas proses yang benar.</p>
           </div>
         </section>
 
@@ -1649,12 +1322,12 @@ body.menu-locked #container{overflow:hidden}
             </div>
             <div class="row">
               <div class="lead">
-                <h2>Terus Ikuti Gelombang Cerita Berikutnya</h2>
-                <p>Pilih rubrik yang paling dekat dengan rasa ingin tahumu—setiap sudut <span translate="no">INFOTRINK</span> dirancang untuk membuka percakapan baru yang bernilai.</p>
+                <h2>Dokumentasi yang Terhimpun Menanti untuk Ditelusuri</h2>
+                <p>Berbagai gagasan, karya, dan inisiatif telah terdokumentasi dalam satu wadah yang terstruktur. Setiap catatan memuat konteks dan tahapan perkembangannya sehingga siap dijelajahi dan dimanfaatkan kembali kapan saja.</p>
               </div>
               <div class="footer-ctas">
-                <span class="cta-primary" aria-disabled="true">Telusuri</span>
-                <span class="cta-secondary" aria-disabled="true">Kenali <span translate="no">INFOTRINK</span></span>
+                <a class="cta-primary" href="telusuri.html">Telusuri →</a>
+                <a class="cta-secondary" href="mengenal-infotrink.html">Kenali <span translate="no">INFOTRINK</span></a>
               </div>
             </div>
           </div>
@@ -1664,47 +1337,47 @@ body.menu-locked #container{overflow:hidden}
                 <img class="icon" src="ChatGPT Image Jul 17, 2026, 03_37_39 PM(1).png" alt="Logo INFOTRINK" loading="eager" decoding="sync">
                 <img class="text" src="Logo 3D Glossy INFOTRINK Kuning Biru (1).png" alt="INFOTRINK" loading="eager" decoding="sync">
               </div>
-              <p class="footer-desc">Ruang cerita dan wawasan yang merangkum kabar, pergerakan, serta gagasan segar dengan gaya yang berwibawa.</p>
+              <p class="footer-desc">Wadah dokumentasi independen yang mencatat perjalanan gagasan, perintisan, hingga pengembangan karya secara jujur, terstruktur, dan terus diperbarui.</p>
               <div class="footer-tags">
-                <span class="ftag ftag-m">Denyut Kabar</span>
-                <span class="ftag ftag-p">Ruang Gerak</span>
-                <span class="ftag ftag-pe">Bedah Makna</span>
-                <span class="ftag ftag-l">Simpul Relasi</span>
+                <span class="ftag ftag-m">Digital</span>
+                <span class="ftag ftag-p">Tata Kelola</span>
+                <span class="ftag ftag-pe">Karya</span>
+                <span class="ftag ftag-l">Perluasan</span>
               </div>
             </div>
             <div>
-              <h4>JELAJAH KANAL</h4>
+              <h4>EKOSISTEM UTAMA</h4>
               <ul>
                 <li><a href="#" data-nav="Beranda">Beranda</a></li>
                 <li><a href="#" data-nav="Tentang INFOTRINK">Tentang <span translate="no">INFOTRINK</span></a></li>
-                <li><a href="#" data-nav="Ruang Gagasan">Ruang Gagasan</a></li>
-                <li><a href="#" data-nav="Arah &amp; Inovasi">Arah &amp; Inovasi</a></li>
-                <li><a href="#" data-nav="Rekam Jejak">Rekam Jejak</a></li>
+                <li><a href="#" data-nav="Ruang INFOTRINK">Ruang <span translate="no">INFOTRINK</span></a></li>
+                <li><a href="#" data-nav="Pengembangan INFOTRINK">Pengembangan <span translate="no">INFOTRINK</span></a></li>
+                <li><a href="#" data-nav="Jejak INFOTRINK">Jejak <span translate="no">INFOTRINK</span></a></li>
                 <li><a href="#" data-nav="Media Digital">Media Digital</a></li>
               </ul>
             </div>
             <div>
-              <h4>NADI UTAMA</h4>
+              <h4>PILAR DOKUMENTASI</h4>
               <ul>
-                <li><span class="footer-static">Denyut Kabar</span></li>
-                <li><span class="footer-static">Ruang Gerak</span></li>
-                <li><span class="footer-static">Bedah Makna</span></li>
-                <li><span class="footer-static">Simpul Relasi</span></li>
+                <li><a href="media-digital.html">Ruang Digital</a></li>
+                <li><a href="pembangunan.html">Lini Pengelolaan</a></li>
+                <li><a href="visual-infografis.html">Ruang Karya</a></li>
+                <li><a href="mengenal-infotrink.html">Lini Perluasan</a></li>
               </ul>
             </div>
             <div>
-              <h4>JANJI REDAKSI</h4>
+              <h4>ARAH &amp; PRINSIP</h4>
               <ul>
-                <li><span class="footer-static">Bahasa Jernih &amp; Berbobot</span></li>
-                <li><span class="footer-static">Konteks Utuh Tanpa Potongan</span></li>
-                <li><span class="footer-static">Menghormati Suara Lapangan</span></li>
-                <li><span class="footer-static">Keterbukaan pada Pembaruan</span></li>
-                <li><span class="footer-static">Rujukan yang Dapat Dilacak</span></li>
+                <li><a href="mengenal-infotrink.html">Dokumentasi Berkelanjutan</a></li>
+                <li><a href="telusuri.html">Transparansi Tahapan</a></li>
+                <li><a href="hasil-riset.html">Batas Peran yang Jelas</a></li>
+                <li><a href="telusuri.html">Pembaruan Terukur</a></li>
+                <li><a href="telusuri.html">Arsip Lintas Waktu</a></li>
               </ul>
             </div>
           </div>
           <div class="footer-bottom">
-            <div class="footer-copy">© 2026 <span translate="no">INFOTRINK</span>. Hak cipta dilindungi. Seluruh sajian dan cerita di halaman ini diracik untuk memperkaya wawasan serta percakapan publik.</div>
+            <div class="footer-copy">© 2026 <span translate="no">INFOTRINK</span>. Hak cipta dilindungi. Seluruh materi yang dipublikasikan merupakan hasil riset, kajian, pemikiran, dan dokumentasi yang dikelola secara terstruktur untuk kepentingan pengetahuan.</div>
             <div class="footer-rule"></div>
             <div class="footer-legal"><span>Syarat &amp; Ketentuan</span><span class="sep">•</span><span>Kebijakan Privasi</span></div>
           </div>
@@ -1730,15 +1403,17 @@ body.menu-locked #container{overflow:hidden}
     </div>
 
     <div class="mob-dr-body">
+      <!-- TAMPILAN 1: DAFTAR ISI 2 KOLOM (1,2 / 3,4 / 5,6) -->
       <div class="mob-main-view" id="mobMainView">
-        <p class="mob-menu-intro">Pilih rubrik di bawah ini untuk masuk ke halaman <span translate="no">INFOTRINK</span> yang kamu butuhkan.</p>
+        <p class="mob-menu-intro">Pilih salah satu menu di bawah ini untuk menelusuri halaman dan dokumentasi <span translate="no">INFOTRINK</span> secara terstruktur.</p>
         <div class="mob-menu-grid" id="mobMenuGrid"></div>
       </div>
 
+      <!-- TAMPILAN 2: SUB-MENU DENGAN TOMBOL KEMBALI -->
       <div class="mob-sub-view" id="mobSubView">
         <button type="button" class="mob-back-btn" id="mobBackBtn">← Kembali ke Daftar Isi</button>
         <div class="mob-sub-hero">
-          <span class="mob-sub-kicker" id="mobSubKicker">RUBRIK</span>
+          <span class="mob-sub-kicker" id="mobSubKicker">SUB-MENU</span>
           <h4 class="mob-sub-title" id="mobSubTitle"></h4>
           <p class="mob-sub-desc" id="mobSubDesc"></p>
         </div>
@@ -1762,12 +1437,15 @@ function esc(s){
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
 function brand(s){
-  var normalized = String(s)
-    .replace(/([A-Za-z])INFOTRINK/g, "$1 INFOTRINK")
-    .replace(/INFOTRINK([A-Za-z])/g, "INFOTRINK $1")
-    .replace(/\s{2,}/g, " ")
-    .trim();
-  return esc(normalized).replace(/\bINFOTRINK\b/g, '<span translate="no">INFOTRINK</span>');
+  var parts = String(s).split("INFOTRINK"), out = "";
+  for(var i=0;i<parts.length;i++){
+    var seg = parts[i];
+    if(i>0 && seg && seg[0] !== " ") seg = " " + seg;
+    if(i<parts.length-1 && seg && seg[seg.length-1] !== " ") seg = seg + " ";
+    out += esc(seg);
+    if(i<parts.length-1) out += '<span translate="no">INFOTRINK</span>';
+  }
+  return out;
 }
 
 var ICONS = {
@@ -1781,55 +1459,56 @@ var ICONS = {
 };
 
 var FLOW_STAGES = [
-  {icon:"Lightbulb", name:"Percikan", desc:"Menangkap kegelisahan dan rasa ingin tahu dari denyut sekitar."},
-  {icon:"Compass", name:"Arah Baca", desc:"Menentukan sudut pandang paling tajam dan relevan bagi pembaca."},
-  {icon:"PenLine", name:"Racikan", desc:"Menenun alur, visual, dan nada bicara yang berwibawa."},
-  {icon:"Flag", name:"Sentuhan Lapangan", desc:"Menghadirkan suara pelaku dan suasana nyata di lokasi."},
-  {icon:"Workflow", name:"Terbit", desc:"Menghadirkan edisi ke ruang publik dengan tempo yang pas."},
-  {icon:"Archive", name:"Rawatan", desc:"Menjaga benang merah tetap segar dan mudah diakses kembali."},
-  {icon:"TrendingUp", name:"Gaung", desc:"Memperluas percakapan dan membuka bab baru yang lebih matang."}
+  {icon:"Lightbulb", name:"Gagasan", desc:"Bermula dari pemikiran yang dicatat apa adanya."},
+  {icon:"Compass", name:"Perencanaan", desc:"Tujuan, kebutuhan, dan kemampuan disusun terarah."},
+  {icon:"PenLine", name:"Perancangan", desc:"Rencana diberi bentuk, struktur, dan identitas."},
+  {icon:"Flag", name:"Perintisan", desc:"Langkah pertama diambil sesuai kesiapan."},
+  {icon:"Workflow", name:"Pelaksanaan", desc:"Konsep dijalankan melalui kegiatan yang nyata."},
+  {icon:"Archive", name:"Pengelolaan", desc:"Yang berjalan dirawat dan dievaluasi secara teratur."},
+  {icon:"TrendingUp", name:"Pengembangan", desc:"Kualitas ditingkatkan bertahap dan terukur."}
 ];
 
 var SUB_MENUS = {
   "Tentang INFOTRINK":{
-    description:"Jati diri, semangat redaksi, dan alasan INFOTRINK hadir di ruang publik.",
-    items:["Jiwa INFOTRINK","Mengapa Kami Hadir","Sikap Redaksi","Kualitas Sajian","Arah Ke Depan"]
+    description:"Mengenal identitas dasar, latar belakang, tujuan, filosofi, serta visi dan arah perjalanan INFOTRINK.",
+    items:["Mengenal INFOTRINK","Latar Belakang","Tujuan dan Maksud","Filosofi INFOTRINK","Visi dan Arah"]
   },
-  "Ruang Gagasan":{
-    description:"Obrolan segar, cerita lapangan, dan kupasan yang menyalakan perspektif.",
-    items:["Suara Pilihan","Cerita Lapangan","Kupasan Tajam","Naskah Spesial","Sari Bacaan"]
+  "Ruang INFOTRINK":{
+    description:"Pusat informasi, wawasan, pemikiran, karya kreasi, serta materi pengetahuan dan pembelajaran.",
+    items:["Informasi dan Penjelasan","Wawasan dan Pemahaman","Ide dan Pemikiran","Karya dan Kreasi","Pengetahuan dan Pembelajaran"]
   },
-  "Arah & Inovasi":{
-    description:"Cara baru mengemas kabar agar tetap relevan, modern, dan enak diikuti.",
-    items:["Wajah Konsisten","Kesiapan Kanal","Format Segar","Peta Isu","Agenda Mendatang"]
+  "Pengembangan INFOTRINK":{
+    description:"Inisiatif penguatan identitas, ekosistem digital, kreativitas, bidang garapan, dan rencana pengembangan.",
+    items:["Pengembangan Identitas","Pengembangan Digital","Pengembangan Kreativitas","Pengembangan Bidang","Rencana Pengembangan"]
   },
-  "Rekam Jejak":{
-    description:"Perjalanan bab demi bab yang membentuk karakter INFOTRINK hingga hari ini.",
-    items:["Awal Mula","Putaran Cerita","Titik Balik","Momen Kunci"]
+  "Jejak INFOTRINK":{
+    description:"Rekam jejak dari awal pembentukan, perjalanan, pencapaian perkembangan, hingga tonggak penting.",
+    items:["Awal Pembentukan","Perjalanan INFOTRINK","Pencapaian Perkembangan","Tonggak Perjalanan"]
   },
   "Media Digital":{
-    description:"Pintu terhubung ke jejaring, siaran singkat, dan publikasi INFOTRINK.",
-    items:["Jejaring Sosial","Galeri Momen","Edisi Terbit"]
+    description:"Direktori kanal digital yang terhubung dalam ekosistem media sosial, pembangunan, dan karya.",
+    items:["Media Sosial","Media Pembangunan","Media Karya"]
   }
 };
 
+/* Konfigurasi 6 Menu Utama untuk Drawer HP (2 kolom: 1-2, 3-4, 5-6) */
 var MOB_MENUS = [
   { key:"Beranda", label:"Beranda", meta:"Halaman Utama", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>' },
-  { key:"Tentang INFOTRINK", label:"Tentang INFOTRINK", meta:"5 Rubrik →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>' },
-  { key:"Ruang Gagasan", label:"Ruang Gagasan", meta:"5 Rubrik →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>' },
-  { key:"Arah & Inovasi", label:"Arah & Inovasi", meta:"5 Rubrik →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>' },
-  { key:"Rekam Jejak", label:"Rekam Jejak", meta:"4 Rubrik →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' },
-  { key:"Media Digital", label:"Media Digital", meta:"3 Rubrik →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>' }
+  { key:"Tentang INFOTRINK", label:"Tentang INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>' },
+  { key:"Ruang INFOTRINK", label:"Ruang INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>' },
+  { key:"Pengembangan INFOTRINK", label:"Pengembangan INFOTRINK", meta:"5 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>' },
+  { key:"Jejak INFOTRINK", label:"Jejak INFOTRINK", meta:"4 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' },
+  { key:"Media Digital", label:"Media Digital", meta:"3 Sub-menu →", icon:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>' }
 ];
 
-var NAV_X = { "Tentang INFOTRINK":640, "Ruang Gagasan":775, "Arah & Inovasi":935, "Rekam Jejak":1075, "Media Digital":1175 };
+var NAV_X = { "Tentang INFOTRINK":640, "Ruang INFOTRINK":775, "Pengembangan INFOTRINK":935, "Jejak INFOTRINK":1075, "Media Digital":1175 };
 var OV_LEFT = 60;
 var OV_TOP = 124;
 var OV_ACCENTS = {
   "Tentang INFOTRINK":["#0B6E6A","#0B3B3A"],
-  "Ruang Gagasan":["#0B6E6A","#0B3B3A"],
-  "Arah & Inovasi":["#0B6E6A","#0B3B3A"],
-  "Rekam Jejak":["#0B6E6A","#0B3B3A"],
+  "Ruang INFOTRINK":["#0B6E6A","#0B3B3A"],
+  "Pengembangan INFOTRINK":["#0B6E6A","#0B3B3A"],
+  "Jejak INFOTRINK":["#0B6E6A","#0B3B3A"],
   "Media Digital":["#0B6E6A","#0B3B3A"]
 };
 
@@ -1853,7 +1532,7 @@ function renderOverlays(){
         + '<div class="ov-card-top"><span class="ov-num">'+String(i+1).padStart(2,"0")+'</span></div>'
         + '<div class="ov-title">'+brand(itemTitle)+'</div>'
         + '</div>'
-        + '<span class="ov-status" aria-disabled="true">Siap Dibaca</span>'
+        + '<span class="ov-status" aria-disabled="true">Sub-menu</span>'
         + '</div>';
     }
     var xd = (1.88 + (total-1)*0.05 + 0.28).toFixed(2);
@@ -1868,7 +1547,7 @@ function renderOverlays(){
       + '<path class="ov-bead" d="M '+OV_LEFT+' '+(OV_TOP-6.5)+' L '+(OV_LEFT+6.5)+' '+OV_TOP+' L '+OV_LEFT+' '+(OV_TOP+6.5)+' L '+(OV_LEFT-6.5)+' '+OV_TOP+' Z"></path>'
       + '</svg>'
       + '<div class="ov-box">'
-      + '<div class="ov-head"><h2 class="ov-h2">'+brand(menu)+'</h2><p class="ov-desc">'+brand(data.description)+'</p></div>'
+      + '<div class="ov-head"><h2 class="ov-h2">'+brand(menu)+'</h2><p class="ov-desc">'+esc(data.description)+'</p></div>'
       + '<div class="ov-divider"></div>'
       + '<div class="ov-cards">'+cards+'</div>'
       + '</div>'
@@ -1878,6 +1557,7 @@ function renderOverlays(){
   host.innerHTML = html;
 }
 
+/* ============ DRAWER MENU HP (2 KOLOM + SUB-MENU) ============ */
 function renderMobileMenuGrid(){
   var grid = $("#mobMenuGrid"); if(!grid) return;
   var html = "";
@@ -1919,21 +1599,20 @@ function showMobSubView(menuKey){
   var subKicker = $("#mobSubKicker");
   var subList = $("#mobSubList");
 
-  if(eyebrow) eyebrow.textContent = "RUBRIK";
+  if(eyebrow) eyebrow.textContent = "SUB-MENU";
   if(title) title.innerHTML = brand(menuKey);
-  if(subKicker) subKicker.textContent = data.items.length + " PILIHAN TERSEDIA";
+  if(subKicker) subKicker.textContent = data.items.length + " BAGIAN TERSEDIA";
   if(subTitle) subTitle.innerHTML = brand(menuKey);
-  if(subDesc) subDesc.innerHTML = brand(data.description);
+  if(subDesc) subDesc.textContent = data.description;
 
   var html = "";
   for(var i=0;i<data.items.length;i++){
     var itemTitle = data.items[i];
-    html += '<div class="mob-sub-item" aria-disabled="true">'
+    html += '<div class="mob-sub-item">'
       + '<span class="mob-sub-item-left">'
       + '<span class="mob-sub-num">'+String(i+1).padStart(2,"0")+'</span>'
       + '<span class="mob-sub-name">'+brand(itemTitle)+'</span>'
       + '</span>'
-      + '<span class="mob-sub-go">•</span>'
       + '</div>';
   }
   if(subList) subList.innerHTML = html;
