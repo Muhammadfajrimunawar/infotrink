@@ -175,146 +175,77 @@ body.menu-locked #container{overflow:hidden}
 
 .mobile-flow-list{display:none !important}
 
-/* ============ SECTION 2B: ARSITEKTUR PORTOFOLIO & DOKUMENTASI INFOTRINK ============ */
-.sec-arah{position:relative;padding:66px 56px 76px;background:linear-gradient(180deg,#FFFFFF 0%,#F4FBF9 55%,#EDF8F5 100%);overflow:hidden;border-bottom:1px solid rgba(11,110,106,.14)}
+/* ============ SECTION 2B: ARSITEKTUR PORTOFOLIO & DOKUMENTASI INFOTRINK (DESKTOP PENUH) ============ */
+.sec-arah{position:relative;padding:66px 56px 76px;background:linear-gradient(180deg,#FFFFFF 0%,#F7FCFB 100%);overflow:hidden;border-bottom:1px solid rgba(11,110,106,.12)}
 .sec-arah::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal-deep),var(--teal) 26%,var(--cyan) 50%,var(--gold) 74%,var(--teal-deep))}
 .sec-arah .arah-head{position:relative;width:100%;margin:0;text-align:center}
 .sec-arah .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
 .sec-arah h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;text-transform:uppercase}
 .sec-arah .lede{font-size:15px;line-height:1.78;color:#37605D;margin:0;text-align:justify;text-justify:inter-word}
 
-.arch-board{position:relative;width:100%;margin:38px 0 0}
+.org-chart{position:relative;width:100%;margin:38px 0 0}
 
-/* Pusat Utama */
-.arch-root{position:relative;z-index:2;width:100%;padding:26px 34px;background:linear-gradient(125deg,#072A29 0%,var(--teal-deep) 48%,#0B6E6A 100%);border-radius:22px;color:#fff;text-align:center;box-shadow:0 18px 40px rgba(11,59,58,.24);border:1px solid rgba(129,246,239,.34);overflow:hidden}
-.arch-root::after{content:"";position:absolute;right:-60px;top:-60px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,rgba(129,246,239,.22),transparent 70%);pointer-events:none}
-.arch-root-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:2.4px;color:var(--cyan);background:rgba(255,255,255,.11);padding:5px 16px;border-radius:999px;border:1px solid rgba(129,246,239,.26)}
-.arch-root h3{font-size:21.5px;font-weight:800;margin:11px 0 7px;letter-spacing:.4px;text-transform:uppercase;line-height:1.3;position:relative;z-index:1}
-.arch-root p{font-size:13.5px;color:rgba(255,255,255,.9);margin:0;line-height:1.68;text-align:center;position:relative;z-index:1}
+/* Poros Utama */
+.org-root{position:relative;z-index:2;width:100%;padding:24px 34px;background:linear-gradient(125deg,var(--teal-deep) 0%,#0B6E6A 58%,#135A57 100%);border-radius:20px;color:#fff;text-align:center;box-shadow:0 16px 36px rgba(11,59,58,.24);border:1px solid rgba(129,246,239,.4)}
+.org-root .org-r-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:2.4px;color:var(--cyan);background:rgba(255,255,255,.11);padding:5px 16px;border-radius:999px;border:1px solid rgba(129,246,239,.25)}
+.org-root h3{font-size:21px;font-weight:800;margin:10px 0 6px;letter-spacing:.35px;text-transform:uppercase;line-height:1.3}
+.org-root p{font-size:13.4px;color:rgba(255,255,255,.9);margin:0;line-height:1.65;text-align:center}
 
-/* Konektor Bersih Tanpa Titik Mengganggu (Desktop) */
-.arch-bus-top{position:relative;height:44px;width:100%}
-.arch-bus-top svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.arch-bus-line{fill:none;stroke:url(#archTopGrad);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.arch-bus-glow{fill:none;stroke:rgba(11,110,106,.12);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+/* Konektor SVG bervariasi tanpa titik lingkaran kecil: poros -> 3 pilar */
+.org-connector-top{position:relative;height:52px;width:100%}
+.org-connector-top svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.org-connector-top .track{fill:none;stroke:rgba(11,110,106,.12);stroke-width:6;stroke-linecap:round}
+.org-connector-top .wire{fill:none;stroke:var(--teal);stroke-width:2.4;stroke-linecap:round}
+.org-connector-top .wire-gold{fill:none;stroke:#B68F34;stroke-width:2.4;stroke-linecap:round}
 
-/* 3 Kolom Pilar Interaktif Bervariasi */
-.arch-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;width:100%}
+/* Tingkat 1: 3 Pilar Dokumentasi (selalu terbuka di PC/Laptop) */
+.org-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;width:100%}
+.org-pillar{position:relative;background:#fff;border:1px solid rgba(11,110,106,.2);border-radius:18px 6px 18px 18px;padding:20px 22px;box-shadow:0 10px 24px rgba(11,59,58,.07);text-align:left;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.org-pillar::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--teal-deep),var(--teal),var(--cyan))}
+.org-pillar:nth-child(2){border-radius:18px 18px 6px 6px}
+.org-pillar:nth-child(2)::before{background:linear-gradient(90deg,#B68F34,var(--gold),var(--teal))}
+.org-pillar:nth-child(3){border-radius:6px 18px 18px 18px}
+.org-pillar:nth-child(3)::before{background:linear-gradient(90deg,var(--teal),#0F766E,var(--teal-deep))}
+.org-pillar:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(11,59,58,.13);border-color:rgba(11,110,106,.45)}
+.org-kicker{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.09);padding:4px 11px;border-radius:999px;margin-bottom:10px}
+.org-pillar:nth-child(2) .org-kicker{color:#8E6B1E;background:rgba(217,180,91,.18)}
+.org-name{font-size:15px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.25px;line-height:1.35;margin-bottom:8px}
+.org-desc{font-size:13px;line-height:1.68;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
 
-.arch-branch{position:relative;display:flex;flex-direction:column}
+/* Tombol/toggle di pilar hanya muncul di HP */
+.org-mob-toggle{display:none}
+.org-mob-pair{display:none}
 
-/* Bentuk & karakter berbeda per pilar */
-.arch-pillar-btn{
-  position:relative;
-  width:100%;
-  text-align:left;
-  background:#fff;
-  border:1.5px solid rgba(11,110,106,.22);
-  padding:22px 22px 20px;
-  cursor:pointer;
-  font-family:var(--font);
-  box-shadow:0 12px 26px rgba(11,59,58,.08);
-  transition:transform .24s cubic-bezier(.22,1,.36,1),box-shadow .24s ease,border-color .24s ease,background .24s ease;
-  overflow:hidden;
-}
-.arch-branch[data-branch="1"] .arch-pillar-btn{border-radius:22px 8px 22px 22px}
-.arch-branch[data-branch="2"] .arch-pillar-btn{border-radius:22px 22px 10px 10px;border-color:rgba(182,143,52,.36)}
-.arch-branch[data-branch="3"] .arch-pillar-btn{border-radius:8px 22px 22px 22px}
+/* Konektor SVG bervariasi tanpa titik lingkaran kecil: 3 pilar -> 6 ruang portofolio */
+.org-bridge-6{position:relative;height:56px;width:100%}
+.org-bridge-6 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.org-bridge-6 .curve-teal{fill:none;stroke:var(--teal);stroke-width:2.1;stroke-linecap:round;opacity:.85}
+.org-bridge-6 .curve-gold{fill:none;stroke:#B68F34;stroke-width:2.1;stroke-linecap:round;opacity:.88}
+.org-bridge-6 .curve-deep{fill:none;stroke:var(--teal-deep);stroke-width:2.1;stroke-linecap:round;opacity:.78}
 
-.arch-pillar-btn::before{content:"";position:absolute;inset:0 0 auto 0;height:5px}
-.arch-branch[data-branch="1"] .arch-pillar-btn::before{background:linear-gradient(90deg,#072A29,var(--teal),var(--cyan))}
-.arch-branch[data-branch="2"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--teal))}
-.arch-branch[data-branch="3"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--teal),#0F766E,#072A29)}
+/* Tingkat 2: 6 Ruang Portofolio & Dokumentasi (selalu terbuka di PC/Laptop) */
+.org-grid-6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;width:100%}
+.org-subnode{position:relative;background:linear-gradient(180deg,#FFFFFF 0%,#F3FAF8 100%);border:1px solid rgba(11,110,106,.18);border-radius:16px 16px 10px 10px;padding:16px 15px;box-shadow:0 8px 18px rgba(11,59,58,.06);text-align:left;transition:transform .22s ease,box-shadow .22s ease}
+.org-subnode::after{content:"";position:absolute;left:15px;right:15px;bottom:0;height:3px;border-radius:999px 999px 0 0;background:linear-gradient(90deg,var(--teal),var(--cyan))}
+.org-subnode:nth-child(n+3):nth-child(-n+4){background:linear-gradient(180deg,#FFFFFF 0%,#FCF9F0 100%);border-color:rgba(182,143,52,.28)}
+.org-subnode:nth-child(n+3):nth-child(-n+4)::after{background:linear-gradient(90deg,#B68F34,var(--gold))}
+.org-subnode:nth-child(n+5)::after{background:linear-gradient(90deg,var(--teal-deep),#0F766E)}
+.org-subnode:hover{transform:translateY(-3px);box-shadow:0 14px 24px rgba(11,59,58,.12)}
+.org-sub-tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.1);padding:3px 8px;border-radius:999px;margin-bottom:8px}
+.org-subnode:nth-child(n+3):nth-child(-n+4) .org-sub-tag{color:#8E6B1E;background:rgba(217,180,91,.18)}
+.org-sub-title{font-size:13.2px;font-weight:800;color:var(--teal-deep);line-height:1.35;margin:0 0 7px;text-transform:uppercase}
+.org-sub-desc{font-size:12px;line-height:1.62;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
 
-.arch-pillar-btn:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(11,59,58,.14);border-color:var(--teal)}
-.arch-branch[data-branch="2"] .arch-pillar-btn:hover{border-color:var(--gold-dark)}
+/* Konektor SVG bervariasi: 6 ruang -> muara INFOTRINK */
+.org-connector-base{position:relative;height:46px;width:100%}
+.org-connector-base svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.org-connector-base .base-arc{fill:none;stroke:url(#infotrinkGrad);stroke-width:2.3;stroke-linecap:round;opacity:.88}
+.org-connector-base .base-spine{stroke:var(--teal-deep);stroke-width:3;stroke-linecap:round}
 
-.arch-branch.is-open .arch-pillar-btn{
-  background:linear-gradient(160deg,#F7FCFB 0%,#E6F6F2 100%);
-  border-color:var(--teal);
-  box-shadow:0 16px 34px rgba(11,59,58,.16);
-}
-.arch-branch[data-branch="2"].is-open .arch-pillar-btn{
-  background:linear-gradient(160deg,#FFFDF7 0%,#F9F1DA 100%);
-  border-color:var(--gold-dark);
-}
-
-.arch-pillar-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.arch-kicker{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:4px 11px;border-radius:999px}
-.arch-branch[data-branch="2"] .arch-kicker{color:var(--gold-dark);background:rgba(217,180,91,.20)}
-
-.arch-toggle-pill{
-  display:inline-flex;align-items:center;gap:6px;
-  font-size:11px;font-weight:800;letter-spacing:.3px;
-  color:var(--teal-deep);background:rgba(11,59,58,.07);
-  padding:5px 11px;border-radius:999px;flex-shrink:0;
-  transition:background .2s ease,color .2s ease;
-}
-.arch-branch.is-open .arch-toggle-pill{background:var(--teal-deep);color:#fff}
-.arch-branch[data-branch="2"].is-open .arch-toggle-pill{background:#7A5A14;color:#fff}
-
-.arch-chevron{display:inline-flex;width:14px;height:14px;align-items:center;justify-content:center;transition:transform .28s cubic-bezier(.22,1,.36,1)}
-.arch-branch.is-open .arch-chevron{transform:rotate(180deg)}
-
-.arch-name{font-size:15.5px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.25px;line-height:1.35;margin:0 0 8px}
-.arch-desc{font-size:13px;line-height:1.68;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
-.arch-hint{margin-top:12px;font-size:11.5px;font-weight:700;color:var(--teal);display:flex;align-items:center;gap:6px}
-.arch-branch[data-branch="2"] .arch-hint{color:var(--gold-dark)}
-
-/* Panel 2 Bagian di Bawah Masing-Masing Pilar (Smooth Accordion) */
-.arch-children-wrap{
-  display:grid;
-  grid-template-rows:0fr;
-  opacity:0;
-  transition:grid-template-rows .36s cubic-bezier(.22,1,.36,1),opacity .26s ease;
-}
-.arch-branch.is-open .arch-children-wrap{
-  grid-template-rows:1fr;
-  opacity:1;
-}
-.arch-children-inner{overflow:hidden;min-height:0}
-
-.arch-fork-svg{display:block;width:100%;height:34px;overflow:visible}
-.arch-fork-path{fill:none;stroke:var(--teal);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.arch-branch[data-branch="2"] .arch-fork-path{stroke:var(--gold-dark)}
-.arch-branch[data-branch="3"] .arch-fork-path{stroke:var(--teal-deep)}
-
-.arch-pair{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-  padding-bottom:6px;
-}
-.arch-subcard{
-  position:relative;
-  background:#fff;
-  border:1px solid rgba(11,110,106,.20);
-  border-radius:16px;
-  padding:15px 15px 16px;
-  box-shadow:0 8px 20px rgba(11,59,58,.07);
-  text-align:left;
-  overflow:hidden;
-}
-.arch-subcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.5px;background:linear-gradient(90deg,var(--teal),var(--cyan))}
-.arch-branch[data-branch="2"] .arch-subcard{border-color:rgba(182,143,52,.32);background:linear-gradient(180deg,#FFFFFF 0%,#FCF9F0 100%)}
-.arch-branch[data-branch="2"] .arch-subcard::after{background:linear-gradient(90deg,var(--gold-dark),var(--gold))}
-.arch-branch[data-branch="3"] .arch-subcard{background:linear-gradient(180deg,#FFFFFF 0%,#F2FAF8 100%)}
-.arch-branch[data-branch="3"] .arch-subcard::after{background:linear-gradient(90deg,var(--teal-deep),#0F766E)}
-
-.arch-sub-tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:3px 9px;border-radius:999px;margin-bottom:8px}
-.arch-branch[data-branch="2"] .arch-sub-tag{color:var(--gold-dark);background:rgba(217,180,91,.20)}
-.arch-sub-title{font-size:13px;font-weight:800;color:var(--teal-deep);line-height:1.35;margin:0 0 6px;text-transform:uppercase}
-.arch-sub-desc{font-size:11.8px;line-height:1.6;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
-
-/* Konektor Penutup Menuju Muara */
-.arch-bus-base{position:relative;height:44px;width:100%;margin-top:8px}
-.arch-bus-base svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.arch-base-line{fill:none;stroke:url(#archBaseGrad);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-
-/* Muara Penuh ke Tepi */
-.arch-base{position:relative;z-index:2;width:100%;padding:22px 34px;background:linear-gradient(135deg,#E3F8F4 0%,#D1F1EB 55%,#E6FAF7 100%);border:1.5px solid rgba(11,110,106,.28);border-radius:20px;text-align:center;box-shadow:0 12px 26px rgba(11,59,58,.09)}
-.arch-base-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 20px;border-radius:999px;letter-spacing:2.2px;margin-bottom:10px}
-.arch-base p{font-size:14px;line-height:1.76;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
+/* Muara / Inti Penuh ke Tepi */
+.org-base{position:relative;z-index:2;width:100%;padding:22px 34px;background:linear-gradient(135deg,#E7FAF6 0%,#D3F2EC 55%,#E6FAF7 100%);border:1px solid rgba(11,110,106,.32);border-radius:18px;text-align:center;box-shadow:0 12px 26px rgba(11,59,58,.09)}
+.org-base .org-b-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 20px;border-radius:999px;letter-spacing:2.2px;margin-bottom:10px}
+.org-base p{font-size:14px;line-height:1.76;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -498,27 +429,113 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; letter-spacing: .2px; }
   .mob-flow-desc { font-size: 12.8px; line-height: 1.55; color: #4A6A67; margin: 0; }
 
-  /* Arsitektur Portofolio & Dokumentasi (HP Bervariasi & Interaktif) */
+  /* Arsitektur Portofolio & Dokumentasi (HP: 3 Pilar Interaktif Klik -> 2 Bagian) */
   .sec-arah { padding: 40px 16px 46px !important; }
   .sec-arah h2 { font-size: 20px !important; }
   .sec-arah .lede { font-size: 13.5px !important; line-height: 1.72 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .arch-board { margin-top: 24px !important; }
-  .arch-root { padding: 18px 16px !important; border-radius: 18px !important; }
-  .arch-root h3 { font-size: 16px !important; }
-  .arch-root p { font-size: 12.5px !important; }
-  .arch-bus-top, .arch-bus-base { height: 26px !important; }
-  .arch-columns { grid-template-columns: 1fr !important; gap: 14px !important; }
-  .arch-pillar-btn { padding: 16px 16px 15px !important; border-radius: 16px !important; }
-  .arch-branch[data-branch="2"] .arch-pillar-btn { border-radius: 16px !important; }
-  .arch-branch[data-branch="3"] .arch-pillar-btn { border-radius: 16px !important; }
-  .arch-name { font-size: 14.5px !important; }
-  .arch-pair { grid-template-columns: 1fr !important; gap: 10px !important; }
-  .arch-subcard { padding: 13px 14px !important; border-radius: 14px !important; border-left: 3.5px solid var(--teal); }
-  .arch-branch[data-branch="2"] .arch-subcard { border-left-color: var(--gold-dark); }
-  .arch-branch[data-branch="3"] .arch-subcard { border-left-color: var(--teal-deep); }
-  .arch-subcard::after { display: none; }
-  .arch-base { padding: 18px 16px !important; border-radius: 16px !important; }
-  .arch-base p { font-size: 13px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
+  .org-connector-top, .org-bridge-6, .org-connector-base, .org-grid-6 { display: none !important; }
+  .org-chart { margin-top: 24px !important; }
+  .org-root { padding: 18px 16px !important; border-radius: 18px !important; }
+  .org-root h3 { font-size: 16px !important; }
+  .org-root p { font-size: 12.5px !important; }
+
+  .org-grid-3 { display: flex !important; flex-direction: column !important; gap: 14px !important; margin-top: 16px !important; position: relative; }
+  .org-grid-3::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 8px;
+    bottom: 24px;
+    width: 2.5px;
+    border-radius: 999px;
+    background: linear-gradient(180deg,var(--teal),var(--gold),var(--teal-deep));
+    opacity: .38;
+    pointer-events: none;
+  }
+
+  .org-pillar {
+    position: relative;
+    margin-left: 34px;
+    padding: 0 !important;
+    border-radius: 18px !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .org-pillar::before { display: none !important; }
+  .org-pillar::after {
+    content: "";
+    position: absolute;
+    left: -20px;
+    top: 28px;
+    width: 20px;
+    height: 2.5px;
+    background: var(--teal);
+    border-radius: 999px;
+  }
+  .org-pillar:nth-child(2)::after { background: var(--gold-dark); }
+  .org-pillar:nth-child(3)::after { background: var(--teal-deep); }
+
+  .org-mob-toggle {
+    display: block !important;
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1.5px solid rgba(11,110,106,.22);
+    border-radius: 18px;
+    padding: 16px 16px 15px;
+    font-family: var(--font);
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(11,59,58,.08);
+    position: relative;
+    overflow: hidden;
+  }
+  .org-pillar:nth-child(2) .org-mob-toggle { border-color: rgba(182,143,52,.36); }
+  .org-mob-toggle::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg,var(--teal-deep),var(--teal),var(--cyan)); }
+  .org-pillar:nth-child(2) .org-mob-toggle::before { background: linear-gradient(90deg,var(--gold-dark),var(--gold),var(--teal)); }
+  .org-pillar:nth-child(3) .org-mob-toggle::before { background: linear-gradient(90deg,var(--teal),#0F766E,var(--teal-deep)); }
+
+  .org-mob-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .org-mob-badge { font-size: 10.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: rgba(11,59,58,.08); color: var(--teal-deep); display: inline-flex; align-items: center; gap: 5px; }
+  .org-pillar.is-open .org-mob-badge { background: var(--teal-deep); color: #fff; }
+  .org-pillar:nth-child(2).is-open .org-mob-badge { background: #7A5A14; color: #fff; }
+  .org-mob-arrow { display: inline-block; transition: transform .25s ease; }
+  .org-pillar.is-open .org-mob-arrow { transform: rotate(180deg); }
+
+  .org-mob-pair {
+    display: grid !important;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows .32s cubic-bezier(.22,1,.36,1), opacity .24s ease;
+  }
+  .org-pillar.is-open .org-mob-pair {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  .org-mob-pair-inner { overflow: hidden; min-height: 0; }
+  .org-mob-pair-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0 4px 14px;
+    border-left: 2px dashed rgba(11,110,106,.35);
+    margin-left: 10px;
+  }
+  .org-pillar:nth-child(2) .org-mob-pair-list { border-left-color: rgba(182,143,52,.45); }
+  .org-mob-subcard {
+    background: linear-gradient(150deg,#FFFFFF 0%,#F2FAF8 100%);
+    border: 1px solid rgba(11,110,106,.18);
+    border-left: 3.5px solid var(--teal);
+    border-radius: 14px;
+    padding: 13px 14px;
+    box-shadow: 0 4px 12px rgba(11,59,58,.05);
+  }
+  .org-pillar:nth-child(2) .org-mob-subcard { background: linear-gradient(150deg,#FFFFFF 0%,#FCF9F0 100%); border-left-color: var(--gold-dark); }
+  .org-pillar:nth-child(3) .org-mob-subcard { border-left-color: var(--teal-deep); }
+
+  .org-base { padding: 18px 16px !important; margin-top: 16px !important; border-radius: 16px !important; }
+  .org-base p { font-size: 13px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
   .sec-quote .body { padding: 44px 16px !important; }
   .sec-quote h2 { font-size: 20px !important; white-space: normal !important; }
@@ -657,159 +674,180 @@ body.menu-locked #container{overflow:hidden}
           <div class="arah-head">
             <div class="pill-badge">ARSITEKTUR DOKUMENTASI &amp; PORTOFOLIO</div>
             <h2>Jaringan Gagasan yang Bermuara pada INFOTRINK</h2>
-            <p class="lede">Seluruh catatan di halaman ini disusun sebagai peta dokumentasi dan portofolio yang mengarah pada <span translate="no">INFOTRINK</span>. Klik salah satu dari tiga pilar utama di bawah untuk membuka atau menutup dua ruang arsip di bawahnya secara rapi.</p>
+            <p class="lede">Seluruh catatan di halaman ini disusun sebagai peta dokumentasi dan portofolio yang mengarah pada <span translate="no">INFOTRINK</span>: berawal dari satu pusat gagasan, diuraikan ke dalam tiga kelompok utama, lalu diperluas ke enam ruang arsip yang saling melengkapi agar setiap jejak karya tetap mudah dibaca dan ditelusuri.</p>
           </div>
 
-          <div class="arch-board">
-            <!-- Pusat Utama -->
-            <div class="arch-root">
-              <span class="arch-root-tag">PUSAT IDENTITAS &amp; DOKUMENTASI</span>
+          <div class="org-chart">
+            <!-- Pusat / Muara Utama -->
+            <div class="org-root">
+              <span class="org-r-tag">PUSAT IDENTITAS &amp; DOKUMENTASI</span>
               <h3>Ekosistem Karya &amp; Arsip <span translate="no">INFOTRINK</span></h3>
               <p>Menghubungkan gagasan awal, proses perancangan, serta dokumentasi lintas bidang ke dalam satu rujukan yang terarah.</p>
             </div>
 
-            <!-- Konektor Bersih (Tanpa Lingkaran Kecil Mengganggu) -->
-            <div class="arch-bus-top" aria-hidden="true">
-              <svg viewBox="0 0 1168 44" preserveAspectRatio="none">
-                <defs>
-                  <linearGradient id="archTopGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#0B6E6A"/>
-                    <stop offset="50%" stop-color="#B68F34"/>
-                    <stop offset="100%" stop-color="#0B3B3A"/>
-                  </linearGradient>
-                </defs>
-                <path class="arch-bus-glow" d="M 584 0 L 584 18 L 194.6 18 L 194.6 44 M 584 18 L 973.3 18 L 973.3 44 M 584 18 L 584 44"/>
-                <path class="arch-bus-line" d="M 584 0 L 584 18 L 194.6 18 L 194.6 44 M 584 18 L 973.3 18 L 973.3 44 M 584 18 L 584 44"/>
+            <!-- Konektor Melengkung (Tanpa Titik Lingkaran Kecil): Pusat -> 3 Pilar -->
+            <div class="org-connector-top" aria-hidden="true">
+              <svg viewBox="0 0 1168 52" preserveAspectRatio="none">
+                <path class="track" d="M 584 0 C 584 26 194.6 18 194.6 52 M 584 0 L 584 52 M 584 0 C 584 26 973.3 18 973.3 52"/>
+                <path class="wire" d="M 584 0 C 584 26 194.6 18 194.6 52"/>
+                <path class="wire-gold" d="M 584 0 L 584 52"/>
+                <path class="wire" d="M 584 0 C 584 26 973.3 18 973.3 52"/>
               </svg>
             </div>
 
-            <!-- 3 Pilar Interaktif (Masing-Masing Membuka 2 Bagian di Bawahnya) -->
-            <div class="arch-columns">
-
-              <!-- PILAR 1 -->
-              <div class="arch-branch" data-branch="1">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-1">
-                  <div class="arch-pillar-top">
-                    <span class="arch-kicker">Kurasi Pemikiran</span>
-                    <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
-                      <span class="arch-chevron" aria-hidden="true">▾</span>
-                    </span>
+            <!-- 3 Pilar Dokumentasi (Desktop: Statis Penuh | HP: Klik Buka/Tutup 2 Bagian) -->
+            <div class="org-grid-3">
+              <div class="org-pillar">
+                <button type="button" class="org-mob-toggle" aria-expanded="false">
+                  <div class="org-mob-top">
+                    <span class="org-kicker">Kurasi Pemikiran</span>
+                    <span class="org-mob-badge"><span class="org-mob-label">Buka 2 Bagian</span> <span class="org-mob-arrow">▾</span></span>
                   </div>
-                  <div class="arch-name">Fondasi Gagasan &amp; Kajian</div>
-                  <p class="arch-desc">Menyimpan konteks awal, catatan pengamatan, dan kerangka berpikir sebelum sebuah inisiatif diberi bentuk resmi.</p>
-                  <div class="arch-hint">Klik untuk melihat ruang riset &amp; kronik</div>
+                  <div class="org-name">Fondasi Gagasan &amp; Kajian</div>
+                  <p class="org-desc">Menyimpan konteks awal, catatan pengamatan, dan kerangka berpikir sebelum sebuah inisiatif diberi bentuk resmi.</p>
                 </button>
-                <div class="arch-children-wrap" id="arch-sub-1">
-                  <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 14 L 86 14 L 86 34 M 180 14 L 274 14 L 274 34"/>
-                    </svg>
-                    <div class="arch-pair">
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Riset</span>
-                        <div class="arch-sub-title">Catatan &amp; Telaah</div>
-                        <p class="arch-sub-desc">Merangkum latar belakang persoalan dan rujukan awal sebagai pijakan informasi.</p>
+                <div class="org-mob-pair">
+                  <div class="org-mob-pair-inner">
+                    <div class="org-mob-pair-list">
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Riset</span>
+                        <div class="org-sub-title">Catatan &amp; Telaah</div>
+                        <p class="org-sub-desc">Merangkum latar belakang persoalan dan rujukan awal sebagai pijakan informasi.</p>
                       </div>
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Kronik</span>
-                        <div class="arch-sub-title">Arsip Lintas Masa</div>
-                        <p class="arch-sub-desc">Menjaga kesinambungan pembaruan agar dokumen tidak berhenti pada versi lama.</p>
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Kronik</span>
+                        <div class="org-sub-title">Arsip Lintas Masa</div>
+                        <p class="org-sub-desc">Menjaga kesinambungan pembaruan agar dokumen tidak berhenti pada versi lama.</p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- PILAR 2 -->
-              <div class="arch-branch" data-branch="2">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-2">
-                  <div class="arch-pillar-top">
-                    <span class="arch-kicker">Rekam Proses</span>
-                    <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
-                      <span class="arch-chevron" aria-hidden="true">▾</span>
-                    </span>
+              <div class="org-pillar">
+                <button type="button" class="org-mob-toggle" aria-expanded="false">
+                  <div class="org-mob-top">
+                    <span class="org-kicker">Rekam Proses</span>
+                    <span class="org-mob-badge"><span class="org-mob-label">Buka 2 Bagian</span> <span class="org-mob-arrow">▾</span></span>
                   </div>
-                  <div class="arch-name">Portofolio Rancang &amp; Karya</div>
-                  <p class="arch-desc">Menampilkan tahapan perancangan, pengujian di lapangan, serta penyempurnaan karya secara proporsional dan jujur.</p>
-                  <div class="arch-hint">Klik untuk melihat struktur &amp; realisasi</div>
+                  <div class="org-name">Portofolio Rancang &amp; Karya</div>
+                  <p class="org-desc">Menampilkan tahapan perancangan, pengujian di lapangan, serta penyempurnaan karya secara proporsional dan jujur.</p>
                 </button>
-                <div class="arch-children-wrap" id="arch-sub-2">
-                  <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 14 L 86 14 L 86 34 M 180 14 L 274 14 L 274 34"/>
-                    </svg>
-                    <div class="arch-pair">
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Tata Letak</span>
-                        <div class="arch-sub-title">Struktur &amp; Visual</div>
-                        <p class="arch-sub-desc">Mengolah alur gagasan menjadi tampilan editorial yang jernih dan mudah dipindai.</p>
+                <div class="org-mob-pair">
+                  <div class="org-mob-pair-inner">
+                    <div class="org-mob-pair-list">
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Tata Letak</span>
+                        <div class="org-sub-title">Struktur &amp; Visual</div>
+                        <p class="org-sub-desc">Mengolah alur gagasan menjadi tampilan editorial yang jernih dan mudah dipindai.</p>
                       </div>
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Lapangan</span>
-                        <div class="arch-sub-title">Realisasi Bertahap</div>
-                        <p class="arch-sub-desc">Mencatat langkah implementasi sesuai kesiapan sumber daya dan batas peran.</p>
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Lapangan</span>
+                        <div class="org-sub-title">Realisasi Bertahap</div>
+                        <p class="org-sub-desc">Mencatat langkah implementasi sesuai kesiapan sumber daya dan batas peran.</p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- PILAR 3 -->
-              <div class="arch-branch" data-branch="3">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-3">
-                  <div class="arch-pillar-top">
-                    <span class="arch-kicker">Jejak Terbuka</span>
-                    <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
-                      <span class="arch-chevron" aria-hidden="true">▾</span>
-                    </span>
+              <div class="org-pillar">
+                <button type="button" class="org-mob-toggle" aria-expanded="false">
+                  <div class="org-mob-top">
+                    <span class="org-kicker">Jejak Terbuka</span>
+                    <span class="org-mob-badge"><span class="org-mob-label">Buka 2 Bagian</span> <span class="org-mob-arrow">▾</span></span>
                   </div>
-                  <div class="arch-name">Ekosistem &amp; Keberlanjutan</div>
-                  <p class="arch-desc">Menyatukan tautan kanal, pembaruan berkala, dan arah pengembangan agar arsip tetap relevan lintas waktu.</p>
-                  <div class="arch-hint">Klik untuk melihat kanal &amp; pembaruan</div>
+                  <div class="org-name">Ekosistem &amp; Keberlanjutan</div>
+                  <p class="org-desc">Menyatukan tautan kanal, pembaruan berkala, dan arah pengembangan agar arsip tetap relevan lintas waktu.</p>
                 </button>
-                <div class="arch-children-wrap" id="arch-sub-3">
-                  <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 14 L 86 14 L 86 34 M 180 14 L 274 14 L 274 34"/>
-                    </svg>
-                    <div class="arch-pair">
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Kanal</span>
-                        <div class="arch-sub-title">Jaringan Digital</div>
-                        <p class="arch-sub-desc">Menghubungkan profil, media, dan rujukan resmi dalam satu titik akses.</p>
+                <div class="org-mob-pair">
+                  <div class="org-mob-pair-inner">
+                    <div class="org-mob-pair-list">
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Kanal</span>
+                        <div class="org-sub-title">Jaringan Digital</div>
+                        <p class="org-sub-desc">Menghubungkan profil, media, dan rujukan resmi dalam satu titik akses.</p>
                       </div>
-                      <div class="arch-subcard">
-                        <span class="arch-sub-tag">Cakrawala</span>
-                        <div class="arch-sub-title">Ruang Pembaruan</div>
-                        <p class="arch-sub-desc">Menyiapkan tempat bagi gagasan lanjutan tanpa kehilangan benang merah awal.</p>
+                      <div class="org-mob-subcard">
+                        <span class="org-sub-tag">Cakrawala</span>
+                        <div class="org-sub-title">Ruang Pembaruan</div>
+                        <p class="org-sub-desc">Menyiapkan tempat bagi gagasan lanjutan tanpa kehilangan benang merah awal.</p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-
             </div>
 
-            <!-- Konektor Penutup Menuju Muara -->
-            <div class="arch-bus-base" aria-hidden="true">
-              <svg viewBox="0 0 1168 44" preserveAspectRatio="none">
+            <!-- Konektor Bervariasi (Tanpa Titik Lingkaran Kecil): 3 Pilar -> 6 Ruang Portofolio -->
+            <div class="org-bridge-6" aria-hidden="true">
+              <svg viewBox="0 0 1168 56" preserveAspectRatio="none">
+                <path class="curve-teal" d="M 194.6 0 C 194.6 28 97.3 22 97.3 56"/>
+                <path class="curve-teal" d="M 194.6 0 C 194.6 28 292 22 292 56"/>
+                <path class="curve-gold" d="M 584 0 C 584 28 486.6 22 486.6 56"/>
+                <path class="curve-gold" d="M 584 0 C 584 28 681.3 22 681.3 56"/>
+                <path class="curve-deep" d="M 973.3 0 C 973.3 28 876 22 876 56"/>
+                <path class="curve-deep" d="M 973.3 0 C 973.3 28 1070.6 22 1070.6 56"/>
+              </svg>
+            </div>
+
+            <!-- 6 Ruang Portofolio & Dokumentasi (Desktop Penuh) -->
+            <div class="org-grid-6">
+              <div class="org-subnode">
+                <span class="org-sub-tag">Riset</span>
+                <div class="org-sub-title">Catatan &amp; Telaah</div>
+                <p class="org-sub-desc">Merangkum latar belakang persoalan dan rujukan awal sebagai pijakan informasi.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-tag">Kronik</span>
+                <div class="org-sub-title">Arsip Lintas Masa</div>
+                <p class="org-sub-desc">Menjaga kesinambungan pembaruan agar dokumen tidak berhenti pada versi lama.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-tag">Tata Letak</span>
+                <div class="org-sub-title">Struktur &amp; Visual</div>
+                <p class="org-sub-desc">Mengolah alur gagasan menjadi tampilan editorial yang jernih dan mudah dipindai.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-tag">Lapangan</span>
+                <div class="org-sub-title">Realisasi Bertahap</div>
+                <p class="org-sub-desc">Mencatat langkah implementasi sesuai kesiapan sumber daya dan batas peran.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-tag">Kanal</span>
+                <div class="org-sub-title">Jaringan Digital</div>
+                <p class="org-sub-desc">Menghubungkan profil, media, dan rujukan resmi dalam satu titik akses.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-tag">Cakrawala</span>
+                <div class="org-sub-title">Ruang Pembaruan</div>
+                <p class="org-sub-desc">Menyiapkan tempat bagi gagasan lanjutan tanpa kehilangan benang merah awal.</p>
+              </div>
+            </div>
+
+            <!-- Konektor Penutup Menuju Muara INFOTRINK -->
+            <div class="org-connector-base" aria-hidden="true">
+              <svg viewBox="0 0 1168 46" preserveAspectRatio="none">
                 <defs>
-                  <linearGradient id="archBaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <linearGradient id="infotrinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#0B6E6A"/>
-                    <stop offset="50%" stop-color="#B68F34"/>
+                    <stop offset="50%" stop-color="#D9B45B"/>
                     <stop offset="100%" stop-color="#0B3B3A"/>
                   </linearGradient>
                 </defs>
-                <path class="arch-base-line" d="M 194.6 0 L 194.6 24 L 973.3 24 L 973.3 0 M 584 0 L 584 44"/>
+                <path class="base-arc" d="M 97.3 0 C 160 34 420 20 584 46"/>
+                <path class="base-arc" d="M 292 0 C 340 30 490 22 584 46"/>
+                <path class="base-arc" d="M 486.6 0 C 510 24 550 30 584 46"/>
+                <path class="base-arc" d="M 681.3 0 C 658 24 618 30 584 46"/>
+                <path class="base-arc" d="M 876 0 C 828 30 678 22 584 46"/>
+                <path class="base-arc" d="M 1070.6 0 C 1008 34 748 20 584 46"/>
+                <line class="base-spine" x1="584" y1="0" x2="584" y2="46"/>
               </svg>
             </div>
 
             <!-- Muara Penuh ke Tepi -->
-            <div class="arch-base">
-              <span class="arch-base-tag">MUARA IDENTITAS <span translate="no">INFOTRINK</span></span>
+            <div class="org-base">
+              <span class="org-b-tag">MUARA IDENTITAS <span translate="no">INFOTRINK</span></span>
               <p><span translate="no">INFOTRINK</span> bukan sekadar sesuatu yang sudah terbentuk, melainkan sebuah identitas yang terus bertumbuh — memperluas cakupan dan mengembangkan berbagai kemungkinan tanpa kehilangan akar pemikiran yang menjadi awal keberadaannya.</p>
             </div>
           </div>
@@ -1208,21 +1246,17 @@ function renderFlowStages(){
   host.insertAdjacentHTML("beforeend", html);
 }
 
-/* Interaksi Klik 3 Pilar -> Buka / Tutup 2 Bagian di Bawahnya */
-function setupArchBranches(){
-  $$(".arch-branch").forEach(function(branch){
-    var btn = $(".arch-pillar-btn", branch);
-    var label = $(".arch-toggle-text", branch);
+/* Interaksi Klik 3 Pilar -> 2 Bagian KHUSUS HP (<= 768px) */
+function setupMobilePillarAccordion(){
+  $$(".org-pillar").forEach(function(pillar){
+    var btn = $(".org-mob-toggle", pillar);
+    var label = $(".org-mob-label", pillar);
     if(!btn) return;
     btn.addEventListener("click", function(){
-      var isOpen = branch.classList.toggle("is-open");
+      if(window.innerWidth > 768) return;
+      var isOpen = pillar.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      if(label) label.textContent = isOpen ? "Tutup Bagian" : "Buka 2 Bagian";
-      requestAnimationFrame(function(){
-        if(window.innerWidth > 768){
-          measureContentHeight();
-        }
-      });
+      if(label) label.textContent = isOpen ? "Tutup" : "Buka 2 Bagian";
     });
   });
 }
@@ -1378,7 +1412,7 @@ function init(){
   renderOverlays();
   renderMobileMenuGrid();
   renderFlowStages();
-  setupArchBranches();
+  setupMobilePillarAccordion();
   if(window.innerWidth > 768){
     updateScale(); applyZoom();
     requestAnimationFrame(function(){ measureContentHeight(); measureNavPositions(); });
