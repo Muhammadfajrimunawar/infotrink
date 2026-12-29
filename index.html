@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -135,7 +134,7 @@ body.menu-locked #container{overflow:hidden}
 .pill-badge{display:inline-block;font-size:13px;font-weight:700;color:var(--teal);background:rgba(11,110,106,.1);padding:6px 14px;border-radius:999px;letter-spacing:1px;margin-bottom:18px}
 
 /* ============ SECTION 1: INTRO ============ */
-.sec-intro{position:relative;min-height:700px;padding:50px 80px 48px;background:#fff}
+.sec-intro{position:relative;min-height:700px;padding:50px 56px 48px;background:#fff}
 .sec-intro::after{content:"";display:table;clear:both}
 .sec-intro .float-img{float:right;margin-top:54px;margin-left:40px;margin-bottom:24px;position:relative}
 .sec-intro .float-img::before{content:"";position:absolute;top:18px;left:-18px;width:100%;height:100%;background:linear-gradient(135deg,#0B6E6A,#5B7A78);border-radius:22px;opacity:.3}
@@ -148,9 +147,9 @@ body.menu-locked #container{overflow:hidden}
 .sec-intro p{font-size:16.5px;line-height:1.75;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
 
 /* ============ SECTION 2: ALUR PERJALANAN (FILOSOFI DASAR) ============ */
-.sec-flow{position:relative;padding:64px 80px 76px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);background-image:linear-gradient(rgba(11,110,106,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.035) 1px,transparent 1px);background-size:40px 40px;overflow:hidden}
+.sec-flow{position:relative;padding:64px 56px 76px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);background-image:linear-gradient(rgba(11,110,106,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.035) 1px,transparent 1px);background-size:40px 40px;overflow:hidden}
 .sec-flow .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
-.sec-flow h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;max-width:1060px;text-transform:uppercase}
+.sec-flow h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;text-transform:uppercase}
 .sec-flow .lede{font-size:15px;line-height:1.76;color:#37605D;margin:0 0 24px;text-align:justify;text-justify:inter-word}
 .flow-chart{position:relative;height:520px;margin-top:18px}
 .flow-chart > svg{position:absolute;inset:0;width:100%;height:100%}
@@ -165,57 +164,72 @@ body.menu-locked #container{overflow:hidden}
 .stage-name{font-size:14px;font-weight:800;color:var(--teal-deep);letter-spacing:.25px;text-transform:uppercase;white-space:nowrap}
 .stage-desc{font-size:12.2px;line-height:1.52;color:#4A6A67}
 
-/* Jarak atas-bawah lebih lega & tidak menempel */
 .stage--1{left:56px;top:312px} .stage-label--1{left:-6px;top:384px;width:172px}
-.stage--2{left:211px;top:148px} .stage-label--2{left:144px;top:12px;width:182px}
-.stage--3{left:366px;top:312px} .stage-label--3{left:299px;top:384px;width:182px}
-.stage--4{left:521px;top:148px} .stage-label--4{left:454px;top:12px;width:182px}
-.stage--5{left:676px;top:312px} .stage-label--5{left:609px;top:384px;width:182px}
-.stage--6{left:831px;top:148px} .stage-label--6{left:764px;top:12px;width:182px}
-.stage--7{left:986px;top:312px} .stage-label--7{left:919px;top:384px;width:182px}
+.stage--2{left:222px;top:148px} .stage-label--2{left:155px;top:12px;width:182px}
+.stage--3{left:388px;top:312px} .stage-label--3{left:321px;top:384px;width:182px}
+.stage--4{left:554px;top:148px} .stage-label--4{left:487px;top:12px;width:182px}
+.stage--5{left:720px;top:312px} .stage-label--5{left:653px;top:384px;width:182px}
+.stage--6{left:886px;top:148px} .stage-label--6{left:819px;top:12px;width:182px}
+.stage--7{left:1052px;top:312px} .stage-label--7{left:985px;top:384px;width:182px}
 
 .mobile-flow-list{display:none !important}
 
-/* ============ SECTION 2B: PETA ARAH (STRUKTUR) ============ */
-.sec-arah{position:relative;padding:66px 80px 74px;background:#FFFFFF;background-image:linear-gradient(rgba(11,110,106,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.045) 1px,transparent 1px);background-size:34px 34px;overflow:hidden;border-bottom:1px solid rgba(11,110,106,.12)}
+/* ============ SECTION 2B: PETA ARAH (STRUKTUR 3 -> 6 -> FONDASI PENUH) ============ */
+.sec-arah{position:relative;padding:66px 56px 76px;background:#FFFFFF;background-image:linear-gradient(rgba(11,110,106,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.045) 1px,transparent 1px);background-size:34px 34px;overflow:hidden;border-bottom:1px solid rgba(11,110,106,.12)}
 .sec-arah::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal-deep),var(--teal) 26%,var(--cyan) 50%,var(--teal) 74%,var(--teal-deep))}
-.sec-arah .arah-head{position:relative;max-width:960px;margin:0 auto;text-align:center}
+.sec-arah .arah-head{position:relative;width:100%;margin:0;text-align:center}
 .sec-arah .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
 .sec-arah h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;text-transform:uppercase}
 .sec-arah .lede{font-size:15px;line-height:1.78;color:#37605D;margin:0;text-align:justify;text-justify:inter-word}
-.org-chart{position:relative;max-width:1080px;margin:40px auto 0}
-.org-line{width:2px;background:linear-gradient(180deg,rgba(11,110,106,.2),var(--teal));margin:0 auto}
-.org-line--a{height:16px}
-.org-line--b{height:26px}
-.org-branch{position:relative}
-.org-bar{height:2px;background:linear-gradient(90deg,rgba(11,110,106,.15),var(--teal) 50%,rgba(11,110,106,.15))}
-.org-branch--3 .org-bar{margin:0 16.6%}
-.org-branch--2c{max-width:760px;margin:0 auto}
-.org-branch--2c .org-bar{margin:0 25%}
-.org-branch--2f .org-bar{margin:0 25%}
-.org-level{display:grid;gap:16px;margin-top:14px}
-.org-branch--3 .org-level{grid-template-columns:repeat(3,minmax(0,1fr))}
-.org-branch--2c .org-level{grid-template-columns:repeat(2,minmax(0,1fr))}
-.org-branch--2f .org-level{grid-template-columns:repeat(2,minmax(0,1fr))}
-.org-root{position:relative;z-index:2;width:500px;max-width:100%;margin:0 auto;padding:20px 28px;background:linear-gradient(150deg,var(--teal-deep) 0%,#0E5E5A 100%);border-radius:16px;color:#fff;text-align:center;box-shadow:0 14px 32px rgba(11,59,58,.25);border:1px solid rgba(129,246,239,.35)}
-.org-root .org-r-tag{display:block;font-size:10.5px;font-weight:800;letter-spacing:2.5px;color:var(--cyan)}
-.org-root h3{font-size:19px;font-weight:800;margin:7px 0 5px;letter-spacing:.3px;text-transform:uppercase;line-height:1.3}
-.org-root p{font-size:12.5px;color:rgba(255,255,255,.8);margin:0;line-height:1.55}
-.org-node{position:relative;background:#fff;border:1px solid rgba(11,110,106,.22);border-top:3px solid var(--teal);border-radius:14px;padding:18px 20px 17px;box-shadow:0 8px 20px rgba(11,59,58,.07);text-align:center;transition:transform .2s ease,box-shadow .2s ease}
-.org-node:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(11,59,58,.13)}
-.org-node::before{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:2px;height:14px;background:var(--teal)}
-.org-node::after{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%) rotate(45deg);width:8px;height:8px;background:var(--teal);border-radius:2px;box-shadow:0 0 0 3px rgba(11,110,106,.12)}
-.org-branch--2c .org-node{border-top-color:#B68F34}
-.org-branch--2c .org-node::before{background:#B68F34}
-.org-branch--2c .org-node::after{background:#B68F34;box-shadow:0 0 0 3px rgba(182,143,52,.16)}
-.org-branch--2f .org-node{border-top-color:var(--teal-deep)}
-.org-branch--2f .org-node::before{background:var(--teal-deep)}
-.org-branch--2f .org-node::after{background:var(--teal-deep);box-shadow:0 0 0 3px rgba(11,59,58,.14)}
-.org-name{font-size:15px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.2px;line-height:1.35;margin-bottom:7px}
-.org-desc{font-size:12.6px;line-height:1.65;color:#4A6A67;margin:0}
-.org-base{position:relative;z-index:2;margin-top:14px;padding:20px 34px;background:linear-gradient(180deg,#EAFBF8,#D7F4EF);border:1px solid rgba(11,110,106,.3);border-radius:14px;text-align:center;box-shadow:0 10px 24px rgba(11,59,58,.08)}
-.org-base .org-b-tag{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 18px;border-radius:999px;letter-spacing:2px;margin-bottom:8px}
-.org-base p{font-size:13.8px;line-height:1.72;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
+
+.org-chart{position:relative;width:100%;margin:38px 0 0}
+.org-root{position:relative;z-index:2;width:100%;padding:22px 32px;background:linear-gradient(135deg,var(--teal-deep) 0%,#0B6E6A 55%,#0E5E5A 100%);border-radius:16px;color:#fff;text-align:center;box-shadow:0 14px 32px rgba(11,59,58,.24);border:1px solid rgba(129,246,239,.38)}
+.org-root .org-r-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:2.5px;color:var(--cyan);background:rgba(255,255,255,.1);padding:4px 14px;border-radius:999px}
+.org-root h3{font-size:20px;font-weight:800;margin:8px 0 5px;letter-spacing:.35px;text-transform:uppercase;line-height:1.3}
+.org-root p{font-size:13.2px;color:rgba(255,255,255,.88);margin:0;line-height:1.6}
+
+/* Konektor batang & busbar presisi */
+.org-stem{position:relative;height:28px;width:100%}
+.org-stem::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2.5px;transform:translateX(-50%);background:linear-gradient(180deg,var(--teal),var(--teal-deep))}
+.org-stem::after{content:"";position:absolute;left:50%;bottom:-4px;width:9px;height:9px;border-radius:50%;transform:translateX(-50%);background:var(--cyan);border:2px solid var(--teal-deep)}
+
+.org-bus-3{position:relative;height:22px;width:100%}
+.org-bus-3::before{content:"";position:absolute;top:0;left:calc(100% / 6);right:calc(100% / 6);height:2.5px;background:linear-gradient(90deg,var(--teal-deep),var(--teal) 50%,var(--teal-deep));border-radius:99px}
+.org-bus-3::after{content:"";position:absolute;left:50%;top:-22px;height:22px;width:2.5px;transform:translateX(-50%);background:var(--teal)}
+
+.org-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;width:100%}
+.org-pillar{position:relative;background:#fff;border:1px solid rgba(11,110,106,.22);border-top:4px solid var(--teal);border-radius:14px;padding:18px 20px 18px;box-shadow:0 8px 20px rgba(11,59,58,.07);text-align:left;transition:transform .2s ease,box-shadow .2s ease}
+.org-pillar:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(11,59,58,.13)}
+.org-pillar::before{content:"";position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:2.5px;height:22px;background:var(--teal)}
+.org-pillar::after{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(45deg);width:8px;height:8px;background:var(--teal);border-radius:2px;box-shadow:0 0 0 3px rgba(11,110,106,.14)}
+.org-pillar-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.org-code{font-size:10.5px;font-weight:800;letter-spacing:1.2px;color:var(--teal);background:rgba(11,110,106,.1);padding:3px 9px;border-radius:999px}
+.org-name{font-size:14.5px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.2px;line-height:1.35;margin-bottom:7px}
+.org-desc{font-size:12.8px;line-height:1.65;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
+
+/* Cabang 6 modul terhubung dari 3 pilar (2 sub-node per pilar = 6 kartu) */
+.org-bridge-6{position:relative;height:38px;width:100%}
+.org-bridge-6 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.org-bridge-6 path,.org-bridge-6 line{fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;opacity:.75}
+.org-bridge-6 .gold-stroke{stroke:#B68F34}
+
+.org-grid-6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;width:100%}
+.org-subnode{position:relative;background:linear-gradient(180deg,#FFFFFF 0%,#F4FBF9 100%);border:1px solid rgba(11,110,106,.2);border-top:3px solid var(--teal-deep);border-radius:13px;padding:15px 14px 15px;box-shadow:0 6px 16px rgba(11,59,58,.06);text-align:left;transition:transform .2s ease,box-shadow .2s ease}
+.org-subnode:nth-child(n+3):nth-child(-n+4){border-top-color:#B68F34}
+.org-subnode:nth-child(n+5){border-top-color:#0F766E}
+.org-subnode:hover{transform:translateY(-3px);box-shadow:0 12px 22px rgba(11,59,58,.12)}
+.org-sub-num{display:inline-block;font-size:10px;font-weight:800;color:#fff;background:var(--teal-deep);padding:2px 8px;border-radius:6px;letter-spacing:.7px;margin-bottom:7px}
+.org-sub-title{font-size:13px;font-weight:800;color:var(--teal-deep);line-height:1.32;margin:0 0 6px;text-transform:uppercase}
+.org-sub-desc{font-size:11.8px;line-height:1.58;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
+
+/* Busbar penutup menuju fondasi penuh */
+.org-bus-base{position:relative;height:28px;width:100%}
+.org-bus-base::before{content:"";position:absolute;top:0;left:calc(100% / 12);right:calc(100% / 12);height:2px;background:linear-gradient(90deg,rgba(11,110,106,.35),var(--teal) 50%,rgba(11,110,106,.35))}
+.org-bus-base::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2.5px;transform:translateX(-50%);background:var(--teal-deep)}
+
+.org-base{position:relative;z-index:2;width:100%;padding:22px 32px;background:linear-gradient(180deg,#EAFBF8,#D7F4EF);border:1px solid rgba(11,110,106,.3);border-radius:16px;text-align:center;box-shadow:0 10px 24px rgba(11,59,58,.08)}
+.org-base .org-b-tag{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 18px;border-radius:999px;letter-spacing:2px;margin-bottom:10px}
+.org-base p{font-size:14px;line-height:1.75;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -230,7 +244,7 @@ body.menu-locked #container{overflow:hidden}
 .sec-quote .corner.tr{top:0;right:0;border-width:2px 2px 0 0}
 .sec-quote .corner.bl{bottom:0;left:0;border-width:0 0 2px 2px}
 .sec-quote .corner.br{bottom:0;right:0;border-width:0 2px 2px 0}
-.sec-quote .body{position:relative;padding:66px 96px}
+.sec-quote .body{position:relative;padding:66px 56px}
 .sec-quote .tag-wrap{display:flex;justify-content:center}
 .sec-quote .quote-tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;color:var(--teal);background:rgba(255,255,255,.8);border:1px solid rgba(11,110,106,.35);padding:8px 22px;border-radius:999px;letter-spacing:3px;box-shadow:0 3px 12px rgba(11,59,58,.08)}
 .sec-quote .quote-tag i{width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block;font-style:normal}
@@ -247,21 +261,21 @@ body.menu-locked #container{overflow:hidden}
 .sec-footer .b1{top:-150px;right:-150px;width:400px;height:400px;background:rgba(129,246,239,.08)}
 .sec-footer .b2{bottom:-100px;left:-100px;width:300px;height:300px;background:rgba(129,246,239,.06)}
 .sec-footer .b3{top:40%;left:35%;width:150px;height:150px;background:rgba(129,246,239,.04)}
-.footer-marquee{display:block;max-width:829px;margin-bottom:18px;padding:11px 0;background:rgba(129,246,239,.08);border-radius:999px;border:1px solid rgba(129,246,239,.25);overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,black 7%,black 93%,transparent);mask-image:linear-gradient(90deg,transparent,black 7%,black 93%,transparent)}
+.footer-marquee{display:block;width:100%;margin-bottom:18px;padding:11px 0;background:rgba(129,246,239,.08);border-radius:999px;border:1px solid rgba(129,246,239,.25);overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,black 7%,black 93%,transparent);mask-image:linear-gradient(90deg,transparent,black 7%,black 93%,transparent)}
 .fm-inner{display:inline-flex;align-items:center;animation:marqueeFoot 26s linear infinite;will-change:transform}
 .fm-group{display:inline-flex;align-items:center}
 .fm-item{display:inline-flex;align-items:center}
 .fm-text{font-size:13px;font-weight:700;letter-spacing:2.5px;color:#FFFFFF;padding:0 20px;white-space:nowrap}
 .fm-dot{color:rgba(255,255,255,.6);font-size:11px}
-.footer-main{position:relative;padding:34px 80px 26px}
+.footer-main{position:relative;padding:34px 56px 26px}
 .footer-main .row{display:flex;align-items:flex-start;justify-content:space-between;gap:60px}
-.footer-main .lead{flex:1;min-width:0;max-width:829px}
+.footer-main .lead{flex:1;min-width:0}
 .footer-main h2{font-size:22px;font-weight:800;color:#fff;margin:0 0 16px;letter-spacing:.2px;line-height:1.35;text-transform:uppercase}
 .footer-main p{font-size:16px;line-height:1.7;color:rgba(255,255,255,.85);margin:0;text-align:justify;text-justify:inter-word}
 .footer-ctas{display:flex;flex-direction:column;gap:14px;min-width:220px}
 .cta-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:#FDEEC5;color:var(--teal-deep);border:2px solid var(--teal-deep);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2);letter-spacing:.3px;white-space:nowrap}
 .cta-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.4);border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.3px;white-space:nowrap}
-.footer-cols{position:relative;padding:32px 80px 24px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.footer-cols{position:relative;padding:32px 56px 24px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding:8px 16px 8px 10px;background:rgba(255,255,255,.92);border-radius:999px;width:fit-content;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .footer-brand img.icon{width:34px;height:34px;object-fit:contain;flex-shrink:0}
 .footer-brand img.text{width:116px;height:34px;object-fit:contain;flex-shrink:0}
@@ -276,7 +290,7 @@ body.menu-locked #container{overflow:hidden}
 .footer-cols ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
 .footer-cols ul a{font-size:13px;color:rgba(255,255,255,.82);text-decoration:none;transition:color .2s ease}
 .footer-cols ul a:hover{color:var(--cyan)}
-.footer-bottom{position:relative;padding:18px 80px;background:rgba(0,0,0,.25);display:flex;align-items:center;gap:28px}
+.footer-bottom{position:relative;padding:18px 56px;background:rgba(0,0,0,.25);display:flex;align-items:center;gap:28px}
 .footer-copy{font-size:11.5px;color:rgba(255,255,255,.65);line-height:1.55;flex:1;min-width:0}
 .footer-rule{width:1px;align-self:stretch;background:rgba(129,246,239,.2);flex-shrink:0}
 .footer-legal{display:flex;gap:12px;font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.3px;flex-shrink:0;white-space:nowrap}
@@ -303,7 +317,6 @@ body.menu-locked #container{overflow:hidden}
 
   .slide { width: 100% !important; height: auto !important; padding: 16px 16px 32px !important; overflow: visible !important; }
 
-  /* HEADER HP: Logo kiri & tombol garis tiga kanan sejajar */
   .site-header {
     position: relative !important;
     top: 0 !important;
@@ -436,7 +449,7 @@ body.menu-locked #container{overflow:hidden}
 
   .sections { width: 100% !important; }
 
-  .sec-intro { min-height: auto !important; padding: 36px 18px 34px !important; }
+  .sec-intro { min-height: auto !important; padding: 36px 16px 34px !important; }
   .sec-intro .float-img { float: none !important; margin: 0 0 22px 0 !important; width: 100% !important; }
   .sec-intro .float-img::before { top: 8px; left: -8px; border-radius: 16px; }
   .sec-intro .img-frame { width: 100% !important; height: auto !important; aspect-ratio: 4/3 !important; border-radius: 16px; border-width: 4px; }
@@ -444,71 +457,46 @@ body.menu-locked #container{overflow:hidden}
   .sec-intro h2 { font-size: 20px !important; white-space: normal !important; }
   .sec-intro p { font-size: 14px !important; line-height: 1.78 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
-  /* Filosofi Dasar: jarak atas-bawah lebih rapi, lega, dan tidak saling menempel */
-  .sec-flow { padding: 40px 18px 46px !important; }
-  .sec-flow h2 { font-size: 20px !important; max-width: 100% !important; margin-bottom: 12px !important; }
+  .sec-flow { padding: 40px 16px 46px !important; }
+  .sec-flow h2 { font-size: 20px !important; margin-bottom: 12px !important; }
   .sec-flow .lede { font-size: 13.5px !important; line-height: 1.72 !important; margin-bottom: 22px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
   .flow-chart { display: none !important; }
   .mobile-flow-list { display: flex !important; flex-direction: column !important; gap: 14px !important; margin-top: 8px !important; }
-  .mob-flow-card {
-    position: relative;
-    background: linear-gradient(145deg,#FFFFFF 0%,#F3FBF9 100%);
-    border: 1px solid rgba(11,110,106,.18);
-    border-radius: 16px;
-    padding: 15px 16px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    box-shadow: 0 6px 16px rgba(11,59,58,.06);
-  }
-  .mob-flow-card:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    left: 33px;
-    bottom: -15px;
-    width: 2px;
-    height: 15px;
-    background: repeating-linear-gradient(to bottom,rgba(11,110,106,.45) 0 4px,transparent 4px 8px);
-  }
+  .mob-flow-card { position: relative; background: linear-gradient(145deg,#FFFFFF 0%,#F3FBF9 100%); border: 1px solid rgba(11,110,106,.18); border-radius: 16px; padding: 15px 16px; display: flex; align-items: center; gap: 14px; box-shadow: 0 6px 16px rgba(11,59,58,.06); }
+  .mob-flow-card:not(:last-child)::after { content: ""; position: absolute; left: 33px; bottom: -15px; width: 2px; height: 15px; background: repeating-linear-gradient(to bottom,rgba(11,110,106,.45) 0 4px,transparent 4px 8px); }
   .mob-flow-icon { width: 38px; height: 38px; border-radius: 50%; background: #E9F8F5; border: 2px solid var(--teal); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .mob-flow-content { flex: 1; min-width: 0; }
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; letter-spacing: .2px; }
   .mob-flow-desc { font-size: 12.8px; line-height: 1.55; color: #4A6A67; margin: 0; }
 
-  /* Peta Arah - Struktur (HP) */
-  .sec-arah { padding: 42px 18px 46px !important; }
+  /* Peta Arah 3 -> 6 -> Fondasi (HP) */
+  .sec-arah { padding: 42px 16px 46px !important; }
   .sec-arah h2 { font-size: 20px !important; }
   .sec-arah .lede { font-size: 13.5px !important; line-height: 1.72 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .org-line { display: none !important; }
-  .org-bar { display: none !important; }
-  .org-branch--2c { max-width: 100% !important; }
-  .org-level { margin-top: 12px !important; gap: 12px !important; }
-  .org-branch--3 .org-level, .org-branch--2c .org-level, .org-branch--2f .org-level { grid-template-columns: 1fr !important; }
-  .org-node { text-align: left !important; padding: 15px 16px !important; }
-  .org-node::before, .org-node::after { display: none !important; }
-  .org-name { font-size: 13.5px !important; }
-  .org-desc { font-size: 13px !important; line-height: 1.65 !important; }
-  .org-root { width: 100% !important; padding: 16px 16px !important; }
-  .org-root h3 { font-size: 15px !important; }
-  .org-root p { font-size: 12.5px !important; }
-  .org-base { padding: 18px 16px !important; margin-top: 12px !important; }
+  .org-stem, .org-bus-3, .org-bridge-6, .org-bus-base { display: none !important; }
+  .org-grid-3, .org-grid-6 { grid-template-columns: 1fr !important; gap: 12px !important; margin-top: 14px !important; }
+  .org-pillar, .org-subnode { padding: 15px 16px !important; }
+  .org-pillar::before, .org-pillar::after { display: none !important; }
+  .org-root { padding: 16px !important; }
+  .org-root h3 { font-size: 16px !important; }
+  .org-base { padding: 18px 16px !important; margin-top: 14px !important; }
   .org-base p { font-size: 13px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
-  .sec-quote .body { padding: 44px 18px !important; }
+  .sec-quote .body { padding: 44px 16px !important; }
   .sec-quote h2 { font-size: 20px !important; white-space: normal !important; }
   .sec-quote .divider { width: 100% !important; margin: 18px auto !important; }
   .sec-quote p { font-size: 14px !important; line-height: 1.8 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
   .sec-quote .corners, .sec-quote .mark { display: none !important; }
 
-  .footer-main { padding: 34px 18px 22px !important; }
+  .footer-main { padding: 34px 16px 22px !important; }
   .footer-main .row { flex-direction: column !important; gap: 18px !important; }
   .footer-main h2 { font-size: 18px !important; }
   .footer-main p { font-size: 13.5px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
   .footer-ctas { width: 100% !important; min-width: 0 !important; flex-direction: row !important; gap: 10px !important; }
   .cta-primary, .cta-secondary { flex: 1; padding: 12px 14px !important; font-size: 13.5px !important; }
-  .footer-cols { padding: 24px 18px !important; grid-template-columns: 1fr !important; gap: 22px !important; }
+  .footer-cols { padding: 24px 16px !important; grid-template-columns: 1fr !important; gap: 22px !important; }
   .footer-desc { text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .footer-bottom { padding: 18px !important; flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
+  .footer-bottom { padding: 18px 16px !important; flex-direction: column !important; align-items: flex-start !important; gap: 10px !important; }
   .footer-rule { display: none !important; }
   .footer-legal { flex-wrap: wrap; }
 }
@@ -606,13 +594,13 @@ body.menu-locked #container{overflow:hidden}
           <h2>Menumbuhkan Pembangunan Langkah demi Langkah</h2>
           <p class="lede">Seperti menumbuhkan sesuatu dari tanah, sebuah pembangunan tidak langsung berdiri dalam bentuk akhirnya. Ia melewati urutan tahap yang saling menyambung — dimulai dari pemikiran yang dirumuskan, disusun dan dirancang, diwujudkan, kemudian dirawat dan terus dikembangkan. Jalur di bawah ini menggambarkan alur itulah yang dicatat pada setiap dokumentasi, sehingga yang terbaca bukan hanya bentuk jadinya, tetapi juga perjalanan yang membentuknya.</p>
           <div class="flow-chart" data-flow>
-            <svg width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-label="Jalur tahapan pembangunan dari gagasan hingga pengembangan">
-              <path class="flow-bg" d="M 80 336 C 140 336 175 172 235 172 C 295 172 330 336 390 336 C 450 336 485 172 545 172 C 605 172 640 336 700 336 C 760 336 795 172 855 172 C 915 172 950 336 1010 336"/>
-              <path class="flow-line" d="M 80 336 C 140 336 175 172 235 172 C 295 172 330 336 390 336 C 450 336 485 172 545 172 C 605 172 640 336 700 336 C 760 336 795 172 855 172 C 915 172 950 336 1010 336"/>
-              <line class="flow-cap" x1="34" y1="336" x2="76" y2="336"/>
-              <circle class="flow-dot" cx="28" cy="336" r="4"/>
-              <line class="flow-cap" x1="1010" y1="336" x2="1080" y2="336"/>
-              <polygon class="flow-arrow" points="1080,329 1094,336 1080,343"/>
+            <svg width="1168" height="520" viewBox="0 0 1168 520" role="img" aria-label="Jalur tahapan pembangunan dari gagasan hingga pengembangan">
+              <path class="flow-bg" d="M 80 336 C 145 336 180 172 246 172 C 312 172 346 336 412 336 C 478 336 512 172 578 172 C 644 172 678 336 744 336 C 810 336 844 172 910 172 C 976 172 1010 336 1076 336"/>
+              <path class="flow-line" d="M 80 336 C 145 336 180 172 246 172 C 312 172 346 336 412 336 C 478 336 512 172 578 172 C 644 172 678 336 744 336 C 810 336 844 172 910 172 C 976 172 1010 336 1076 336"/>
+              <line class="flow-cap" x1="28" y1="336" x2="76" y2="336"/>
+              <circle class="flow-dot" cx="22" cy="336" r="4"/>
+              <line class="flow-cap" x1="1076" y1="336" x2="1138" y2="336"/>
+              <polygon class="flow-arrow" points="1138,329 1152,336 1138,343"/>
             </svg>
           </div>
           <div class="mobile-flow-list">
@@ -626,67 +614,96 @@ body.menu-locked #container{overflow:hidden}
           </div>
         </section>
 
-        <!-- SECTION 2B: PETA ARAH (STRUKTUR) -->
+        <!-- SECTION 2B: PETA ARAH (STRUKTUR 3 -> 6 -> FONDASI PENUH) -->
         <section class="sec-arah">
           <div class="arah-head">
             <div class="pill-badge">PETA ARAH PENGGEMBANGAN</div>
             <h2>Menumbuhkan Arah dari Dasar yang Kokoh</h2>
-            <p class="lede">Arah pengembangan <span translate="no">INFOTRINK</span> tidak dirumuskan secara sekali jadi, melainkan ditumbuhkan dari dasar-dasar yang saling menopang. Bagan berikut memperlihatkan tingkatan itulah: dimulai dari landasan yang dipegang, dilanjutkan dengan cara berpikir dan bekerja, hingga sikap yang menjaga perjalanan tetap berkelanjutan.</p>
+            <p class="lede">Arah pengembangan <span translate="no">INFOTRINK</span> tidak dirumuskan secara sekali jadi, melainkan ditumbuhkan dari dasar-dasar yang saling menopang. Bagan berikut memperlihatkan tingkatan yang saling terhubung penuh dari tepi ke tepi: dimulai dari satu poros arah utama, terpecah menjadi tiga pilar inti, meluas ke enam bidang kerja terukur, dan berakar pada fondasi perjalanan yang berkelanjutan.</p>
           </div>
 
           <div class="org-chart">
+            <!-- Tingkat 0: Poros Utama -->
             <div class="org-root">
               <span class="org-r-tag">ARAH YANG DIPEGANG</span>
               <h3>Perjalanan yang Terarah</h3>
               <p>Ditumbuhkan dari landasan yang kuat, dijalankan dengan cara yang tepat, dan dijaga agar terus berkembang.</p>
             </div>
-            <div class="org-line org-line--a"></div>
-            <div class="org-branch org-branch--3">
-              <div class="org-bar"></div>
-              <div class="org-level">
-                <div class="org-node">
-                  <div class="org-name">Memahami Sebelum Melangkah</div>
-                  <p class="org-desc">Setiap keputusan berangkat dari pemahaman yang dirintis lewat belajar, mengamati, dan menggali informasi.</p>
-                </div>
-                <div class="org-node">
-                  <div class="org-name">Menemukan Jalan yang Berbeda</div>
-                  <p class="org-desc">Keterbatasan dipandang sebagai ruang untuk mencari pendekatan baru yang mempunyai tujuan dan kegunaan jelas.</p>
-                </div>
-                <div class="org-node">
-                  <div class="org-name">Bijak Menimbang yang Baru</div>
-                  <p class="org-desc">Perkembangan zaman diterima berdasarkan manfaat dan kesesuaian kebutuhan, bukan sekadar mengikuti arus.</p>
-                </div>
+
+            <div class="org-stem" aria-hidden="true"></div>
+            <div class="org-bus-3" aria-hidden="true"></div>
+
+            <!-- Tingkat 1: 3 Pilar Utama -->
+            <div class="org-grid-3">
+              <div class="org-pillar">
+                <div class="org-pillar-top"><span class="org-code">PILAR 01</span></div>
+                <div class="org-name">Memahami Sebelum Melangkah</div>
+                <p class="org-desc">Setiap keputusan berangkat dari pemahaman yang dirintis lewat belajar, mengamati, dan menggali informasi secara menyeluruh.</p>
+              </div>
+              <div class="org-pillar">
+                <div class="org-pillar-top"><span class="org-code">PILAR 02</span></div>
+                <div class="org-name">Merencanakan &amp; Menemukan Jalan</div>
+                <p class="org-desc">Keterbatasan diolah menjadi ruang inovasi; arah yang dirancang matang diuji melalui langkah nyata dan evaluasi berkala.</p>
+              </div>
+              <div class="org-pillar">
+                <div class="org-pillar-top"><span class="org-code">PILAR 03</span></div>
+                <div class="org-name">Teguh, Bijak &amp; Terbuka</div>
+                <p class="org-desc">Teknologi dan perubahan disikapi berdasarkan manfaat, menjaga konsistensi prinsip sambil membuka kemungkinan masa depan.</p>
               </div>
             </div>
-            <div class="org-line org-line--b"></div>
-            <div class="org-branch org-branch--2c">
-              <div class="org-bar"></div>
-              <div class="org-level">
-                <div class="org-node">
-                  <div class="org-name">Merencanakan, Lalu Mewujudkan</div>
-                  <p class="org-desc">Arah yang dipikirkan matang diuji melalui langkah nyata; hasil pelaksanaan menjadi bahan penyempurnaan berikutnya.</p>
-                </div>
-                <div class="org-node">
-                  <div class="org-name">Membangun dengan Kesadaran</div>
-                  <p class="org-desc">Setiap langkah mempertimbangkan kesesuaian, kemampuan, dan dampaknya agar dapat dipertanggungjawabkan.</p>
-                </div>
+
+            <!-- Garis Penghubung 3 -> 6 -->
+            <div class="org-bridge-6" aria-hidden="true">
+              <svg viewBox="0 0 1168 38" preserveAspectRatio="none">
+                <!-- Cabang Pilar 1 ke Sub 1 & 2 -->
+                <path d="M 194.6 0 L 194.6 14 L 97.3 14 L 97.3 38"/>
+                <path d="M 194.6 14 L 292 14 L 292 38"/>
+                <!-- Cabang Pilar 2 ke Sub 3 & 4 -->
+                <path class="gold-stroke" d="M 584 0 L 584 14 L 486.6 14 L 486.6 38"/>
+                <path class="gold-stroke" d="M 584 14 L 681.3 14 L 681.3 38"/>
+                <!-- Cabang Pilar 3 ke Sub 5 & 6 -->
+                <path d="M 973.3 0 L 973.3 14 L 876 14 L 876 38"/>
+                <path d="M 973.3 14 L 1070.6 14 L 1070.6 38"/>
+              </svg>
+            </div>
+
+            <!-- Tingkat 2: 6 Bidang Kerja -->
+            <div class="org-grid-6">
+              <div class="org-subnode">
+                <span class="org-sub-num">01</span>
+                <div class="org-sub-title">Kajian &amp; Riset</div>
+                <p class="org-sub-desc">Mengurai konteks awal agar setiap catatan berdiri di atas fakta yang terverifikasi.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-num">02</span>
+                <div class="org-sub-title">Arsip Terukur</div>
+                <p class="org-sub-desc">Menyimpan pembaruan lintas waktu agar jejak perkembangan tidak terputus.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-num">03</span>
+                <div class="org-sub-title">Struktur &amp; Desain</div>
+                <p class="org-sub-desc">Menata alur gagasan menjadi antarmuka dan kerangka yang jelas dibaca.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-num">04</span>
+                <div class="org-sub-title">Eksekusi Bertahap</div>
+                <p class="org-sub-desc">Menghubungkan rencana dengan realisasi lapangan secara jujur dan proporsional.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-num">05</span>
+                <div class="org-sub-title">Ekosistem Digital</div>
+                <p class="org-sub-desc">Menautkan kanal, media, dan dokumentasi dalam satu jaringan yang rapi.</p>
+              </div>
+              <div class="org-subnode">
+                <span class="org-sub-num">06</span>
+                <div class="org-sub-title">Keberlanjutan</div>
+                <p class="org-sub-desc">Memelihara akar identitas sambil memperluas cakupan karya ke depan.</p>
               </div>
             </div>
-            <div class="org-line org-line--b"></div>
-            <div class="org-branch org-branch--2f">
-              <div class="org-bar"></div>
-              <div class="org-level">
-                <div class="org-node">
-                  <div class="org-name">Teguh pada Tujuan, Luwes pada Cara</div>
-                  <p class="org-desc">Tujuan dan prinsip dijaga konsisten, sementara pendekatan terus disesuaikan dan dipelihara dari waktu ke waktu.</p>
-                </div>
-                <div class="org-node">
-                  <div class="org-name">Menyambut Kemungkinan yang Terbuka</div>
-                  <p class="org-desc">Masa depan dilihat sebagai ruang bagi perkembangan baru, tanpa kehilangan dasar identitas awalnya.</p>
-                </div>
-              </div>
-            </div>
-            <div class="org-line org-line--b"></div>
+
+            <div class="org-bus-base" aria-hidden="true"></div>
+
+            <!-- Tingkat 3: Fondasi Penuh -->
             <div class="org-base">
               <span class="org-b-tag">INTI PERJALANAN <span translate="no">INFOTRINK</span></span>
               <p><span translate="no">INFOTRINK</span> bukan sekadar sesuatu yang sudah terbentuk, melainkan sebuah identitas yang terus bertumbuh — memperluas cakupan dan mengembangkan berbagai kemungkinan tanpa kehilangan akar pemikiran yang menjadi awal keberadaannya.</p>
