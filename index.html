@@ -230,7 +230,8 @@ body.menu-locked #container{overflow:hidden}
 }
 .ov-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .ov-num{display:inline-block;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(11,110,106,.11);padding:3px 9px;border-radius:6px;letter-spacing:.6px}
-.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;word-spacing:2px}
+.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;flex-wrap:wrap;gap:0.28em}
+.ov-title [translate="no"]{margin-left:0.08em}
 .ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;user-select:none}
 
 .ov-x{
@@ -314,39 +315,8 @@ body.menu-locked #container{overflow:hidden}
 
 .mobile-flow-list { display: none !important; }
 
-/* ============ SECTION 2B: PETA BIDANG ============ */
-.sec-scope{position:relative;padding:56px 80px 58px;background:#fff;border-bottom:1px solid rgba(11,110,106,.12);background-image:linear-gradient(rgba(11,110,106,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.03) 1px,transparent 1px);background-size:60px 60px;overflow:hidden}
-.sec-scope .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
-.sec-scope h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 12px;letter-spacing:.5px;line-height:1.3;max-width:1060px;text-transform:uppercase}
-.sec-scope .lede{font-size:15px;line-height:1.72;color:#37605D;margin:0 0 10px;text-align:justify;text-justify:inter-word}
-.tree-chart{position:relative;height:560px;margin-top:26px}
-.tree-chart svg{position:absolute;inset:0}
-.tree-bg{fill:none;stroke:rgba(11,110,106,.12);stroke-width:7;stroke-linecap:round}
-.tree-line{fill:none;stroke:var(--teal);stroke-width:2;stroke-dasharray:6 6;stroke-linecap:round;opacity:.5}
-.tree-dot{fill:var(--teal);opacity:.5}
-.tree-root{position:absolute;left:0;top:205px;width:250px;height:150px;background:var(--teal-deep);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 20px;box-shadow:0 10px 24px rgba(11,59,58,.28);z-index:1}
-.tree-root .tag{font-size:9.5px;font-weight:700;letter-spacing:2px;color:var(--cyan);background:rgba(129,246,239,.12);border:1px solid rgba(129,246,239,.35);padding:3px 10px;border-radius:999px;margin-bottom:7px}
-.tree-root .nm{font-size:21px;font-weight:800;color:#fff;letter-spacing:.5px}
-.tree-root .sb{font-size:11px;color:rgba(255,255,255,.75);margin-top:4px;line-height:1.4}
-.tree-branch{position:absolute;left:330px;width:170px;height:118px;background:#fff;border:2px solid var(--teal);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 12px;box-shadow:0 0 0 5px rgba(11,59,58,.08),0 6px 14px rgba(11,59,58,.12);z-index:1;transition:box-shadow .2s,transform .2s}
-.tree-branch:hover{transform:translateX(3px);box-shadow:0 0 0 5px rgba(11,59,58,.14),0 8px 18px rgba(11,59,58,.16)}
-.tree-branch .num{display:inline-block;font-size:10px;font-weight:700;color:var(--teal);background:rgba(11,110,106,.1);padding:2px 9px;border-radius:6px;margin-bottom:6px;letter-spacing:.5px}
-.tree-branch .nm{font-size:15px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.2px;line-height:1.25}
-.tree-branch .hint{font-size:10.5px;color:var(--teal-soft);margin-top:4px;line-height:1.3}
-.tree-sub{position:absolute;left:580px;width:540px;height:48px;background:linear-gradient(135deg,#F0FAF8,#DCF3EC);border:1px solid rgba(11,110,106,.14);border-radius:12px;display:flex;align-items:center;gap:12px;padding:0 16px;box-shadow:0 3px 10px rgba(11,59,58,.06);z-index:1;transition:border-color .2s,transform .2s}
-.tree-sub:hover{border-color:rgba(11,110,106,.4);transform:translateX(3px)}
-.tree-sub .dot{width:9px;height:9px;border-radius:50%;background:var(--teal);flex-shrink:0;box-shadow:0 0 0 3px rgba(11,110,106,.15)}
-.tree-sub .tt{font-size:13px;font-weight:800;color:var(--teal-deep);white-space:nowrap}
-.tree-sub .dd{font-size:12px;color:#4A6A67;line-height:1.35;flex:1;min-width:0}
-.branch--1{top:0}.branch--2{top:148px}.branch--3{top:296px}.branch--4{top:444px}
-.sub--1a{top:4px}.sub--1b{top:66px}.sub--2a{top:152px}.sub--2b{top:214px}
-.sub--3a{top:300px}.sub--3b{top:362px}.sub--4a{top:448px}.sub--4b{top:510px}
-.tree-note{text-align:center;font-size:12.5px;font-style:italic;color:var(--teal-soft);margin:20px auto 0;max-width:780px;line-height:1.6}
-
-.mobile-tree-list { display: none !important; }
-
 /* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ */
-.sec-showcase{position:relative;padding:64px 80px 72px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
+.sec-showcase{position:relative;padding:64px 80px 72px;background:#fff;border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
 .showcase-header{width:100%;margin-bottom:44px;padding-bottom:24px;border-bottom:1.5px solid rgba(11,110,106,.14)}
 .showcase-header h2{font-size:28px;font-weight:800;color:var(--teal-deep);margin:0 0 12px;letter-spacing:.4px;line-height:1.3;text-transform:uppercase}
 .showcase-header .lede{font-size:15.5px;line-height:1.78;color:#325855;margin:0;text-align:justify;text-justify:inter-word}
@@ -866,7 +836,7 @@ body.menu-locked #container{overflow:hidden}
     font-weight: 700;
     color: var(--teal-deep);
     line-height: 1.35;
-    word-spacing: 2px;
+    word-spacing: 0.25em;
     overflow-wrap: anywhere;
   }
 
@@ -920,21 +890,6 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-content { flex: 1; min-width: 0; }
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 3px; }
   .mob-flow-desc { font-size: 12.5px; line-height: 1.5; color: #4A6A67; margin: 0; }
-
-  .sec-scope { padding: 32px 16px !important; }
-  .sec-scope h2 { font-size: 20px !important; max-width: 100% !important; }
-  .sec-scope .lede { font-size: 13.5px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .tree-chart { display: none !important; }
-  .mobile-tree-list { display: flex !important; flex-direction: column !important; gap: 14px !important; margin-top: 18px !important; }
-  .mob-tree-card { background: #fff; border: 2px solid var(--teal); border-radius: 16px; padding: 16px; box-shadow: 0 6px 16px rgba(11,59,58,.08); }
-  .mob-tree-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
-  .mob-tree-num { font-size: 11px; font-weight: 700; color: var(--teal); background: rgba(11,110,106,.1); padding: 2px 8px; border-radius: 6px; }
-  .mob-tree-title { font-size: 15px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; }
-  .mob-tree-hint { font-size: 12px; color: var(--teal-soft); margin-bottom: 10px; }
-  .mob-tree-subs { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid rgba(11,110,106,.12); padding-top: 10px; }
-  .mob-tree-sub { background: linear-gradient(135deg,#F0FAF8,#DCF3EC); padding: 10px 12px; border-radius: 10px; font-size: 12px; color: #4A6A67; line-height: 1.45; }
-  .mob-tree-sub strong { display: block; color: var(--teal-deep); margin-bottom: 2px; }
-  .tree-note { font-size: 12px !important; margin-top: 16px !important; }
 
   .sec-showcase { padding: 36px 16px !important; }
   .showcase-header { margin-bottom: 24px; padding-bottom: 16px; }
@@ -1098,85 +1053,6 @@ body.menu-locked #container{overflow:hidden}
             <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">06. Pengelolaan</div><p class="mob-flow-desc">Yang berjalan dirawat dan dievaluasi secara teratur.</p></div></div>
             <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">07. Pengembangan</div><p class="mob-flow-desc">Kualitas ditingkatkan bertahap dan terukur.</p></div></div>
           </div>
-        </section>
-
-        <!-- SECTION 2B: PETA BIDANG (POHON HIERARKI) -->
-        <section class="sec-scope">
-          <div class="pill-badge">PETA BIDANG</div>
-          <h2>Satu Wadah, Tumbuh Mencabang ke Berbagai Bidang</h2>
-          <p class="lede">Bila bagian sebelumnya menjelaskan bagaimana sebuah perjalanan tumbuh melalui tahapannya, bagian ini memetakan di mana perjalanan-perjalanan itu berlangsung. Semua yang terdokumentasi di <span translate="no">INFOTRINK</span> berangkat dari satu wadah yang sama, lalu mencabang ke empat lini, dan tiap lini terbagi lagi ke bagian-bagian kecilnya. Yang dipetakan di sini bukan isi dan urusan dalam setiap jalur, melainkan keberadaannya dan arah perkembangannya — sehingga terbaca ke mana perjalanan ini tumbuh, tanpa membahas lebih jauh dari itu.</p>
-          <div class="tree-chart">
-            <svg width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-label="Peta bidang: satu wadah mencabang ke empat lini, tiap lini terpecah ke bagian kecilnya">
-              <path class="tree-bg" d="M 250 280 H 292 M 292 59 V 503 M 292 59 H 330 M 292 207 H 330 M 292 355 H 330 M 292 503 H 330 M 500 59 H 540 M 540 28 V 90 M 540 28 H 580 M 540 90 H 580 M 500 207 H 540 M 540 176 V 238 M 540 176 H 580 M 540 238 H 580 M 500 355 H 540 M 540 324 V 386 M 540 324 H 580 M 540 386 H 580 M 500 503 H 540 M 540 472 V 534 M 540 472 H 580 M 540 534 H 580"/>
-              <path class="tree-line" d="M 250 280 H 292 M 292 59 V 503 M 292 59 H 330 M 292 207 H 330 M 292 355 H 330 M 292 503 H 330 M 500 59 H 540 M 540 28 V 90 M 540 28 H 580 M 540 90 H 580 M 500 207 H 540 M 540 176 V 238 M 540 176 H 580 M 540 238 H 580 M 500 355 H 540 M 540 324 V 386 M 540 324 H 580 M 540 386 H 580 M 500 503 H 540 M 540 472 V 534 M 540 472 H 580 M 540 534 H 580"/>
-              <circle class="tree-dot" cx="292" cy="59" r="4"/>
-              <circle class="tree-dot" cx="292" cy="207" r="4"/>
-              <circle class="tree-dot" cx="292" cy="355" r="4"/>
-              <circle class="tree-dot" cx="292" cy="503" r="4"/>
-              <circle class="tree-dot" cx="540" cy="59" r="3"/>
-              <circle class="tree-dot" cx="540" cy="207" r="3"/>
-              <circle class="tree-dot" cx="540" cy="355" r="3"/>
-              <circle class="tree-dot" cx="540" cy="503" r="3"/>
-            </svg>
-            <div class="tree-root">
-              <span class="tag">SATU WADAH</span>
-              <span class="nm"><span translate="no">INFOTRINK</span></span>
-              <span class="sb">Pintu informasi &amp; dokumentasi<br>perjalanan gagasan dan karya</span>
-            </div>
-            <div class="tree-branch branch--1"><span class="num">01</span><span class="nm">Ruang Digital</span><span class="hint">Perjalanan yang hidup dan berkembang di ruang maya</span></div>
-            <div class="tree-branch branch--2"><span class="num">02</span><span class="nm">Lini Pengelolaan</span><span class="hint">Perjalanan yang dijalankan secara terarah maupun mandiri</span></div>
-            <div class="tree-branch branch--3"><span class="num">03</span><span class="nm">Ruang Karya</span><span class="hint">Perjalanan yang diabadikan dalam tulisan maupun rupa</span></div>
-            <div class="tree-branch branch--4"><span class="num">04</span><span class="nm">Lini Perluasan</span><span class="hint">Perjalanan yang tumbuh melampaui tiga lini lainnya</span></div>
-            <div class="tree-sub sub--1a"><span class="dot"></span><span class="tt">Kanal Aktif</span><span class="dd">Titik hadir yang dapat diikuti secara langsung — keberadaannya dirawat agar selalu hidup dan terkini.</span></div>
-            <div class="tree-sub sub--1b"><span class="dot"></span><span class="tt">Seri Berkala</span><span class="dd">Rangkaian tayangan yang terbit dari waktu ke waktu — tiap bagian mencatat keadaan pada masanya.</span></div>
-            <div class="tree-sub sub--2a"><span class="dot"></span><span class="tt">Pengelolaan Terarah</span><span class="dd">Dijalankan dalam bingkai yang terarah — tahapannya tercatat rapi dari perintisan hingga perawatan.</span></div>
-            <div class="tree-sub sub--2b"><span class="dot"></span><span class="tt">Pengelolaan Mandiri</span><span class="dd">Ditempuh dengan daya dan langkah sendiri — jalannya tetap terekam dalam dokumentasi apa adanya.</span></div>
-            <div class="tree-sub sub--3a"><span class="dot"></span><span class="tt">Karya Tulis</span><span class="dd">Gagasan yang dituangkan lewat kata dan kalimat — proses dari naskah pertama hingga jadinya tercatat.</span></div>
-            <div class="tree-sub sub--3b"><span class="dot"></span><span class="tt">Karya Visual</span><span class="dd">Gagasan yang dihidupkan lewat rupa dan rancangan — setiap tahap pembentukannya ikut terabadikan.</span></div>
-            <div class="tree-sub sub--4a"><span class="dot"></span><span class="tt">Langkah Bersama</span><span class="dd">Dijalani beriringan dengan pihak lain — tetap mendapat tempat dalam alur dokumentasi.</span></div>
-            <div class="tree-sub sub--4b"><span class="dot"></span><span class="tt">Langkah Berikutnya</span><span class="dd">Tempat bagi jalur yang belum masuk lini mana pun — karena perjalanan ini masih terus berjalan.</span></div>
-          </div>
-
-          <div class="mobile-tree-list">
-            <div class="mob-tree-card">
-              <div class="mob-tree-header"><span class="mob-tree-num">01</span></div>
-              <div class="mob-tree-title">Ruang Digital</div>
-              <div class="mob-tree-hint">Perjalanan yang hidup dan berkembang di ruang maya</div>
-              <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Kanal Aktif</strong>Titik hadir yang dapat diikuti secara langsung — keberadaannya dirawat agar selalu hidup dan terkini.</div>
-                <div class="mob-tree-sub"><strong>Seri Berkala</strong>Rangkaian tayangan yang terbit dari waktu ke waktu — tiap bagian mencatat keadaan pada masanya.</div>
-              </div>
-            </div>
-            <div class="mob-tree-card">
-              <div class="mob-tree-header"><span class="mob-tree-num">02</span></div>
-              <div class="mob-tree-title">Lini Pengelolaan</div>
-              <div class="mob-tree-hint">Perjalanan yang dijalankan secara terarah maupun mandiri</div>
-              <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Pengelolaan Terarah</strong>Dijalankan dalam bingkai yang terarah — tahapannya tercatat rapi dari perintisan hingga perawatan.</div>
-                <div class="mob-tree-sub"><strong>Pengelolaan Mandiri</strong>Ditempuh dengan daya dan langkah sendiri — jalannya tetap terekam dalam dokumentasi apa adanya.</div>
-              </div>
-            </div>
-            <div class="mob-tree-card">
-              <div class="mob-tree-header"><span class="mob-tree-num">03</span></div>
-              <div class="mob-tree-title">Ruang Karya</div>
-              <div class="mob-tree-hint">Perjalanan yang diabadikan dalam tulisan maupun rupa</div>
-              <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Karya Tulis</strong>Gagasan yang dituangkan lewat kata dan kalimat — proses dari naskah pertama hingga jadinya tercatat.</div>
-                <div class="mob-tree-sub"><strong>Karya Visual</strong>Gagasan yang dihidupkan lewat rupa dan rancangan — setiap tahap pembentukannya ikut terabadikan.</div>
-              </div>
-            </div>
-            <div class="mob-tree-card">
-              <div class="mob-tree-header"><span class="mob-tree-num">04</span></div>
-              <div class="mob-tree-title">Lini Perluasan</div>
-              <div class="mob-tree-hint">Perjalanan yang tumbuh melampaui tiga lini lainnya</div>
-              <div class="mob-tree-subs">
-                <div class="mob-tree-sub"><strong>Langkah Bersama</strong>Dijalani beriringan dengan pihak lain — tetap mendapat tempat dalam alur dokumentasi.</div>
-                <div class="mob-tree-sub"><strong>Langkah Berikutnya</strong>Tempat bagi jalur yang belum masuk lini mana pun — karena perjalanan ini masih terus berjalan.</div>
-              </div>
-            </div>
-          </div>
-
-          <p class="tree-note">Pemetaan di atas menunjukkan kedudukan dan arah tumbuhnya setiap jalur, bukan kepemilikan — setiap cabang tetap berada di bawah pengelolaan pihaknya masing-masing, sebagaimana dijelaskan pada bagian pengenalan.</p>
         </section>
 
         <!-- ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ -->
@@ -1439,11 +1315,15 @@ function esc(s){
 function brand(s){
   var parts = String(s).split("INFOTRINK"), out = "";
   for(var i=0;i<parts.length;i++){
-    var seg = parts[i];
-    if(i>0 && seg && seg[0] !== " ") seg = " " + seg;
-    if(i<parts.length-1 && seg && seg[seg.length-1] !== " ") seg = seg + " ";
-    out += esc(seg);
-    if(i<parts.length-1) out += '<span translate="no">INFOTRINK</span>';
+    var seg = parts[i].trim();
+    if(seg){
+      if(i>0) out += "&nbsp;";
+      out += esc(seg);
+    }
+    if(i<parts.length-1){
+      if(seg) out += "&nbsp;";
+      out += '<span translate="no">INFOTRINK</span>';
+    }
   }
   return out;
 }
@@ -1471,7 +1351,7 @@ var FLOW_STAGES = [
 var SUB_MENUS = {
   "Tentang INFOTRINK":{
     description:"Mengenal identitas dasar, latar belakang, tujuan, filosofi, serta visi dan arah perjalanan INFOTRINK.",
-    items:["Mengenal INFOTRINK","Latar Belakang","Tujuan dan Maksud","Filosofi INFOTRINK","Visi dan Arah"]
+    items:["Mengenal Infotrink","Latar Belakang","Tujuan dan Maksud","Filosofi Infotrink","Visi dan Arah"]
   },
   "Ruang INFOTRINK":{
     description:"Pusat informasi, wawasan, pemikiran, karya kreasi, serta materi pengetahuan dan pembelajaran.",
