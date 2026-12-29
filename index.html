@@ -193,49 +193,39 @@ body.menu-locked #container{overflow:hidden}
 .arch-root p{font-size:13.5px;color:rgba(255,255,255,.9);margin:0;line-height:1.68;text-align:center;position:relative;z-index:1}
 
 /* Konektor Bus Bertingkat (Desktop) */
-.arch-bus-top{position:relative;height:46px;width:100%}
+.arch-bus-top{position:relative;height:48px;width:100%}
 .arch-bus-top svg{display:block;width:100%;height:100%;overflow:visible}
 .arch-bus-glow{fill:none;stroke:rgba(11,110,106,.14);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
 .arch-bus-line{fill:none;stroke:url(#archTopGrad);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.arch-bus-node{fill:#fff;stroke:var(--teal);stroke-width:2.4}
+.arch-bus-node--gold{stroke:var(--gold-dark)}
+.arch-bus-node--deep{stroke:var(--teal-deep)}
 
-/* 3 Kolom Pilar Interaktif Bervariasi */
-.arch-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;width:100%}
+/* 3 Kolom Pilar Statis Terbuka Penuh (Desktop) */
+.arch-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;width:100%}
 .arch-branch{position:relative;display:flex;flex-direction:column}
 
+/* Di Desktop, tombol pilar bersifat informatif/non-toggle (tidak buka-tutup) */
 .arch-pillar-btn{
   position:relative;
   width:100%;
   text-align:left;
   background:#fff;
-  border:1.5px solid rgba(11,110,106,.22);
+  border:1.5px solid rgba(11,110,106,.24);
   padding:22px 22px 20px;
-  cursor:pointer;
   font-family:var(--font);
   box-shadow:0 12px 26px rgba(11,59,58,.08);
-  transition:transform .24s cubic-bezier(.22,1,.36,1),box-shadow .24s ease,border-color .24s ease,background .24s ease;
   overflow:hidden;
+  cursor:default;
 }
-.arch-branch[data-branch="1"] .arch-pillar-btn{border-radius:24px 8px 24px 14px}
-.arch-branch[data-branch="2"] .arch-pillar-btn{border-radius:16px 16px 24px 24px;border-color:rgba(182,143,52,.38)}
-.arch-branch[data-branch="3"] .arch-pillar-btn{border-radius:8px 24px 14px 24px}
+.arch-branch[data-branch="1"] .arch-pillar-btn{border-radius:24px 8px 24px 14px;background:linear-gradient(160deg,#FFFFFF 0%,#F2FAF8 100%)}
+.arch-branch[data-branch="2"] .arch-pillar-btn{border-radius:16px 16px 24px 24px;border-color:rgba(182,143,52,.42);background:linear-gradient(160deg,#FFFFFF 0%,#FCF9F0 100%)}
+.arch-branch[data-branch="3"] .arch-pillar-btn{border-radius:8px 24px 14px 24px;background:linear-gradient(160deg,#FFFFFF 0%,#EEF7F6 100%)}
 
 .arch-pillar-btn::before{content:"";position:absolute;inset:0 0 auto 0;height:5px}
 .arch-branch[data-branch="1"] .arch-pillar-btn::before{background:linear-gradient(90deg,#062625,var(--teal),var(--cyan))}
 .arch-branch[data-branch="2"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--teal))}
 .arch-branch[data-branch="3"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--teal),#0F766E,#062625)}
-
-.arch-pillar-btn:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(11,59,58,.14);border-color:var(--teal)}
-.arch-branch[data-branch="2"] .arch-pillar-btn:hover{border-color:var(--gold-dark)}
-
-.arch-branch.is-open .arch-pillar-btn{
-  background:linear-gradient(160deg,#F7FCFB 0%,#E3F5F0 100%);
-  border-color:var(--teal);
-  box-shadow:0 16px 34px rgba(11,59,58,.16);
-}
-.arch-branch[data-branch="2"].is-open .arch-pillar-btn{
-  background:linear-gradient(160deg,#FFFDF7 0%,#F8EED3 100%);
-  border-color:var(--gold-dark);
-}
 
 .arch-pillar-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
 .arch-kicker{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:4px 11px;border-radius:999px}
@@ -243,37 +233,35 @@ body.menu-locked #container{overflow:hidden}
 
 .arch-toggle-pill{
   display:inline-flex;align-items:center;gap:6px;
-  font-size:11px;font-weight:800;letter-spacing:.3px;
-  color:var(--teal-deep);background:rgba(11,59,58,.07);
+  font-size:10.5px;font-weight:800;letter-spacing:.4px;
+  color:var(--teal-deep);background:rgba(11,59,58,.08);
   padding:5px 11px;border-radius:999px;flex-shrink:0;
-  transition:background .2s ease,color .2s ease;
 }
-.arch-branch.is-open .arch-toggle-pill{background:var(--teal-deep);color:#fff}
-.arch-branch[data-branch="2"].is-open .arch-toggle-pill{background:#7A5A14;color:#fff}
-
-.arch-chevron{display:inline-flex;width:14px;height:14px;align-items:center;justify-content:center;transition:transform .28s cubic-bezier(.22,1,.36,1)}
-.arch-branch.is-open .arch-chevron{transform:rotate(180deg)}
+.arch-branch[data-branch="2"] .arch-toggle-pill{color:#7A5A14;background:rgba(217,180,91,.22)}
+.arch-chevron{display:none}
 
 .arch-name{font-size:15.5px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.25px;line-height:1.35;margin:0 0 8px}
 .arch-desc{font-size:13px;line-height:1.68;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
-.arch-hint{margin-top:12px;font-size:11.5px;font-weight:700;color:var(--teal);display:flex;align-items:center;gap:6px}
-.arch-branch[data-branch="2"] .arch-hint{color:var(--gold-dark)}
+.arch-hint{display:none}
 
-/* Panel 2 Bagian di Bawah Masing-Masing Pilar */
+/* Di Desktop, 2 bagian di bawah tiap pilar SELALU terbuka rapi */
 .arch-children-wrap{
-  display:grid;
-  grid-template-rows:0fr;
-  opacity:0;
-  transition:grid-template-rows .36s cubic-bezier(.22,1,.36,1),opacity .26s ease;
-}
-.arch-branch.is-open .arch-children-wrap{
-  grid-template-rows:1fr;
+  display:flex;
+  flex-direction:column;
+  flex:1;
   opacity:1;
 }
-.arch-children-inner{overflow:hidden;min-height:0}
+.arch-children-inner{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  min-height:0;
+}
 
-.arch-fork-svg{display:block;width:100%;height:34px;overflow:visible}
-.arch-fork-path{fill:none;stroke:var(--teal);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.arch-fork-svg{display:block;width:100%;height:38px;flex-shrink:0;overflow:visible}
+.arch-fork-glow{fill:none;stroke:rgba(11,110,106,.12);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.arch-fork-path{fill:none;stroke:var(--teal);stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.arch-branch[data-branch="2"] .arch-fork-glow{stroke:rgba(156,119,34,.14)}
 .arch-branch[data-branch="2"] .arch-fork-path{stroke:var(--gold-dark)}
 .arch-branch[data-branch="3"] .arch-fork-path{stroke:var(--teal-deep)}
 
@@ -281,32 +269,37 @@ body.menu-locked #container{overflow:hidden}
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:12px;
-  padding-bottom:6px;
+  flex:1;
+  align-items:stretch;
+  padding-bottom:2px;
 }
 .arch-subcard{
   position:relative;
   background:#fff;
-  border:1px solid rgba(11,110,106,.20);
+  border:1px solid rgba(11,110,106,.22);
   border-radius:16px;
   padding:15px 15px 16px;
   box-shadow:0 8px 20px rgba(11,59,58,.07);
   text-align:left;
   overflow:hidden;
+  display:flex;
+  flex-direction:column;
 }
 .arch-subcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.5px;background:linear-gradient(90deg,var(--teal),var(--cyan))}
-.arch-branch[data-branch="2"] .arch-subcard{border-color:rgba(182,143,52,.34);background:linear-gradient(180deg,#FFFFFF 0%,#FCF9F0 100%)}
+.arch-branch[data-branch="2"] .arch-subcard{border-color:rgba(182,143,52,.36);background:linear-gradient(180deg,#FFFFFF 0%,#FCF9F0 100%)}
 .arch-branch[data-branch="2"] .arch-subcard::after{background:linear-gradient(90deg,var(--gold-dark),var(--gold))}
 .arch-branch[data-branch="3"] .arch-subcard{background:linear-gradient(180deg,#FFFFFF 0%,#F2FAF8 100%)}
 .arch-branch[data-branch="3"] .arch-subcard::after{background:linear-gradient(90deg,var(--teal-deep),#0F766E)}
 
-.arch-sub-tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.arch-sub-tag{display:inline-block;width:fit-content;font-size:9.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:3px 9px;border-radius:999px;margin-bottom:8px}
 .arch-branch[data-branch="2"] .arch-sub-tag{color:var(--gold-dark);background:rgba(217,180,91,.22)}
 .arch-sub-title{font-size:13px;font-weight:800;color:var(--teal-deep);line-height:1.35;margin:0 0 6px;text-transform:uppercase}
 .arch-sub-desc{font-size:11.8px;line-height:1.6;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
 
-/* Konektor Penutup Menuju Muara */
-.arch-bus-base{position:relative;height:46px;width:100%;margin-top:8px}
+/* Konektor Penutup Menuju Muara (Presisi 3 Kolom -> Pusat) */
+.arch-bus-base{position:relative;height:52px;width:100%;margin-top:4px}
 .arch-bus-base svg{display:block;width:100%;height:100%;overflow:visible}
+.arch-base-glow{fill:none;stroke:rgba(11,110,106,.12);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 .arch-base-line{fill:none;stroke:url(#archBaseGrad);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 
 /* Muara Penuh ke Tepi */
@@ -496,7 +489,7 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; letter-spacing: .2px; }
   .mob-flow-desc { font-size: 12.8px; line-height: 1.55; color: #4A6A67; margin: 0; }
 
-  /* Arsitektur Portofolio & Dokumentasi (HP Bervariasi & Interaktif) */
+  /* Arsitektur Portofolio & Dokumentasi (HP Bervariasi & Interaktif - JANGAN DIUTAK-ATIK) */
   .sec-arah { padding: 40px 16px 46px !important; }
   .sec-arah h2 { font-size: 20px !important; }
   .sec-arah .lede { font-size: 13.5px !important; line-height: 1.72 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
@@ -531,14 +524,28 @@ body.menu-locked #container{overflow:hidden}
   }
   .arch-branch[data-branch="2"]::before { background: var(--gold-dark); }
   .arch-branch[data-branch="3"]::before { background: var(--teal-deep); }
-  .arch-pillar-btn { padding: 16px 16px 15px !important; border-radius: 16px !important; }
+  .arch-pillar-btn { padding: 16px 16px 15px !important; border-radius: 16px !important; cursor: pointer; }
   .arch-branch[data-branch="2"] .arch-pillar-btn { border-radius: 16px !important; }
   .arch-branch[data-branch="3"] .arch-pillar-btn { border-radius: 16px !important; }
+  .arch-chevron { display: inline-flex; }
+  .arch-hint { display: flex; }
   .arch-name { font-size: 14.5px !important; }
+  .arch-children-wrap {
+    display: grid !important;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    flex: none !important;
+    transition: grid-template-rows .36s cubic-bezier(.22,1,.36,1), opacity .26s ease;
+  }
+  .arch-branch.is-open .arch-children-wrap {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  .arch-children-inner { display: block !important; overflow: hidden; min-height: 0; }
   .arch-fork-svg { height: 22px !important; }
-  .arch-pair { grid-template-columns: 1fr !important; gap: 10px !important; padding-left: 12px; border-left: 2px dashed rgba(11,110,106,.32); margin-left: 10px; }
+  .arch-pair { grid-template-columns: 1fr !important; gap: 10px !important; padding-left: 12px; border-left: 2px dashed rgba(11,110,106,.32); margin-left: 10px; flex: none !important; }
   .arch-branch[data-branch="2"] .arch-pair { border-left-color: rgba(182,143,52,.45); }
-  .arch-subcard { padding: 13px 14px !important; border-radius: 14px !important; border-left: 3.5px solid var(--teal); }
+  .arch-subcard { padding: 13px 14px !important; border-radius: 14px !important; border-left: 3.5px solid var(--teal); display: block !important; }
   .arch-branch[data-branch="2"] .arch-subcard { border-left-color: var(--gold-dark); }
   .arch-branch[data-branch="3"] .arch-subcard { border-left-color: var(--teal-deep); }
   .arch-subcard::after { display: none; }
@@ -682,7 +689,7 @@ body.menu-locked #container{overflow:hidden}
           <div class="arah-head">
             <div class="pill-badge">ARSITEKTUR DOKUMENTASI &amp; PORTOFOLIO</div>
             <h2>Jaringan Gagasan yang Bermuara pada INFOTRINK</h2>
-            <p class="lede">Seluruh catatan di halaman ini disusun sebagai peta dokumentasi dan portofolio yang mengarah pada <span translate="no">INFOTRINK</span>. Klik salah satu dari tiga pilar utama di bawah untuk membuka atau menutup dua ruang arsip di bawahnya secara rapi.</p>
+            <p class="lede">Seluruh catatan di halaman ini disusun sebagai peta dokumentasi dan portofolio yang mengarah pada <span translate="no">INFOTRINK</span>. Pada layar PC/laptop, ketiga pilar beserta dua ruang arsip di bawahnya tampil terbuka penuh dengan garis penghubung terstruktur; di HP, Anda dapat mengetuk pilar untuk membuka atau menutup dua bagian di bawahnya.</p>
           </div>
 
           <div class="arch-board">
@@ -693,9 +700,9 @@ body.menu-locked #container{overflow:hidden}
               <p>Menghubungkan gagasan awal, proses perancangan, serta dokumentasi lintas bidang ke dalam satu rujukan yang terarah.</p>
             </div>
 
-            <!-- Konektor Bus Bertingkat (Presisi 3 Kolom) -->
+            <!-- Konektor Bus Bertingkat (Presisi 3 Kolom: 194.67, 584, 973.33 pada viewBox 1168) -->
             <div class="arch-bus-top" aria-hidden="true">
-              <svg viewBox="0 0 1168 46" preserveAspectRatio="none">
+              <svg viewBox="0 0 1168 48" preserveAspectRatio="none">
                 <defs>
                   <linearGradient id="archTopGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#0B6E6A"/>
@@ -703,21 +710,24 @@ body.menu-locked #container{overflow:hidden}
                     <stop offset="100%" stop-color="#0B3B3A"/>
                   </linearGradient>
                 </defs>
-                <path class="arch-bus-glow" d="M 584 0 L 584 18 L 188 18 L 188 46 M 584 18 L 980 18 L 980 46 M 584 18 L 584 46"/>
-                <path class="arch-bus-line" d="M 584 0 L 584 18 L 188 18 L 188 46 M 584 18 L 980 18 L 980 46 M 584 18 L 584 46"/>
+                <path class="arch-bus-glow" d="M 584 0 L 584 20 L 194.67 20 L 194.67 48 M 584 20 L 973.33 20 L 973.33 48 M 584 20 L 584 48"/>
+                <path class="arch-bus-line" d="M 584 0 L 584 20 L 194.67 20 L 194.67 48 M 584 20 L 973.33 20 L 973.33 48 M 584 20 L 584 48"/>
+                <circle class="arch-bus-node" cx="194.67" cy="20" r="4"/>
+                <circle class="arch-bus-node arch-bus-node--gold" cx="584" cy="20" r="4.5"/>
+                <circle class="arch-bus-node arch-bus-node--deep" cx="973.33" cy="20" r="4"/>
               </svg>
             </div>
 
-            <!-- 3 Pilar Interaktif (Masing-Masing Membuka 2 Bagian di Bawahnya) -->
+            <!-- 3 Pilar (PC/Laptop Terbuka Penuh Statis, HP Klik Buka/Tutup 2 Bagian) -->
             <div class="arch-columns">
 
               <!-- PILAR 1 -->
               <div class="arch-branch" data-branch="1">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-1">
+                <button type="button" class="arch-pillar-btn" aria-expanded="true" aria-controls="arch-sub-1">
                   <div class="arch-pillar-top">
                     <span class="arch-kicker">Kurasi Pemikiran</span>
                     <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
+                      <span class="arch-toggle-text">2 Ruang Arsip</span>
                       <span class="arch-chevron" aria-hidden="true">▾</span>
                     </span>
                   </div>
@@ -727,8 +737,10 @@ body.menu-locked #container{overflow:hidden}
                 </button>
                 <div class="arch-children-wrap" id="arch-sub-1">
                   <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 15 L 87 15 L 87 34 M 180 15 L 273 15 L 273 34"/>
+                    <svg class="arch-fork-svg" viewBox="0 0 360 38" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="arch-fork-glow" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <path class="arch-fork-path" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <circle cx="180" cy="18" r="3.5" fill="#0B6E6A"/>
                     </svg>
                     <div class="arch-pair">
                       <div class="arch-subcard">
@@ -748,11 +760,11 @@ body.menu-locked #container{overflow:hidden}
 
               <!-- PILAR 2 -->
               <div class="arch-branch" data-branch="2">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-2">
+                <button type="button" class="arch-pillar-btn" aria-expanded="true" aria-controls="arch-sub-2">
                   <div class="arch-pillar-top">
                     <span class="arch-kicker">Rekam Proses</span>
                     <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
+                      <span class="arch-toggle-text">2 Ruang Arsip</span>
                       <span class="arch-chevron" aria-hidden="true">▾</span>
                     </span>
                   </div>
@@ -762,8 +774,10 @@ body.menu-locked #container{overflow:hidden}
                 </button>
                 <div class="arch-children-wrap" id="arch-sub-2">
                   <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 15 L 87 15 L 87 34 M 180 15 L 273 15 L 273 34"/>
+                    <svg class="arch-fork-svg" viewBox="0 0 360 38" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="arch-fork-glow" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <path class="arch-fork-path" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <circle cx="180" cy="18" r="3.5" fill="#9C7722"/>
                     </svg>
                     <div class="arch-pair">
                       <div class="arch-subcard">
@@ -783,11 +797,11 @@ body.menu-locked #container{overflow:hidden}
 
               <!-- PILAR 3 -->
               <div class="arch-branch" data-branch="3">
-                <button type="button" class="arch-pillar-btn" aria-expanded="false" aria-controls="arch-sub-3">
+                <button type="button" class="arch-pillar-btn" aria-expanded="true" aria-controls="arch-sub-3">
                   <div class="arch-pillar-top">
                     <span class="arch-kicker">Jejak Terbuka</span>
                     <span class="arch-toggle-pill">
-                      <span class="arch-toggle-text">Buka 2 Bagian</span>
+                      <span class="arch-toggle-text">2 Ruang Arsip</span>
                       <span class="arch-chevron" aria-hidden="true">▾</span>
                     </span>
                   </div>
@@ -797,8 +811,10 @@ body.menu-locked #container{overflow:hidden}
                 </button>
                 <div class="arch-children-wrap" id="arch-sub-3">
                   <div class="arch-children-inner">
-                    <svg class="arch-fork-svg" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true">
-                      <path class="arch-fork-path" d="M 180 0 L 180 15 L 87 15 L 87 34 M 180 15 L 273 15 L 273 34"/>
+                    <svg class="arch-fork-svg" viewBox="0 0 360 38" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="arch-fork-glow" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <path class="arch-fork-path" d="M 180 0 L 180 18 L 87 18 L 87 38 M 180 18 L 273 18 L 273 38"/>
+                      <circle cx="180" cy="18" r="3.5" fill="#0B3B3A"/>
                     </svg>
                     <div class="arch-pair">
                       <div class="arch-subcard">
@@ -818,9 +834,9 @@ body.menu-locked #container{overflow:hidden}
 
             </div>
 
-            <!-- Konektor Penutup Menuju Muara -->
+            <!-- Konektor Penutup Menuju Muara (Presisi 3 Kolom -> Pusat) -->
             <div class="arch-bus-base" aria-hidden="true">
-              <svg viewBox="0 0 1168 46" preserveAspectRatio="none">
+              <svg viewBox="0 0 1168 52" preserveAspectRatio="none">
                 <defs>
                   <linearGradient id="archBaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#0B6E6A"/>
@@ -828,7 +844,11 @@ body.menu-locked #container{overflow:hidden}
                     <stop offset="100%" stop-color="#0B3B3A"/>
                   </linearGradient>
                 </defs>
-                <path class="arch-base-line" d="M 188 0 L 188 24 L 980 24 L 980 0 M 584 0 L 584 46 M 188 24 L 584 24 M 980 24 L 584 24"/>
+                <path class="arch-base-glow" d="M 194.67 0 L 194.67 26 L 973.33 26 L 973.33 0 M 584 0 L 584 52"/>
+                <path class="arch-base-line" d="M 194.67 0 L 194.67 26 L 973.33 26 L 973.33 0 M 584 0 L 584 52"/>
+                <circle class="arch-bus-node" cx="194.67" cy="26" r="4"/>
+                <circle class="arch-bus-node arch-bus-node--gold" cx="584" cy="26" r="4.5"/>
+                <circle class="arch-bus-node arch-bus-node--deep" cx="973.33" cy="26" r="4"/>
               </svg>
             </div>
 
@@ -1233,22 +1253,35 @@ function renderFlowStages(){
   host.insertAdjacentHTML("beforeend", html);
 }
 
-/* Interaksi Klik 3 Pilar -> Buka / Tutup 2 Bagian di Bawahnya */
+/* Interaksi Klik 3 Pilar -> KHUSUS HP (<= 768px). Di PC/Laptop selalu terbuka penuh. */
 function setupArchBranches(){
   $$(".arch-branch").forEach(function(branch){
     var btn = $(".arch-pillar-btn", branch);
     var label = $(".arch-toggle-text", branch);
     if(!btn) return;
     btn.addEventListener("click", function(){
+      if(window.innerWidth > 768) return;
       var isOpen = branch.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
       if(label) label.textContent = isOpen ? "Tutup Bagian" : "Buka 2 Bagian";
-      requestAnimationFrame(function(){
-        if(window.innerWidth > 768){
-          measureContentHeight();
-        }
-      });
     });
+  });
+}
+
+function syncArchStateForViewport(){
+  var isMobile = window.innerWidth <= 768;
+  $$(".arch-branch").forEach(function(branch){
+    var btn = $(".arch-pillar-btn", branch);
+    var label = $(".arch-toggle-text", branch);
+    if(!isMobile){
+      branch.classList.add("is-open");
+      if(btn) btn.setAttribute("aria-expanded", "true");
+      if(label) label.textContent = "2 Ruang Arsip";
+    } else {
+      var open = branch.classList.contains("is-open");
+      if(btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if(label) label.textContent = open ? "Tutup Bagian" : "Buka 2 Bagian";
+    }
   });
 }
 
@@ -1386,6 +1419,7 @@ function onKeydown(e){
   if(e.key === "Escape"){ closeMenu(); closeMobDrawer(); }
 }
 function onResize(){
+  syncArchStateForViewport();
   if(window.innerWidth <= 768){
     var c = $("#content"); if(c){ c.style.zoom = ""; c.style.transform = ""; }
     var w = $("#wrapper"); if(w){ w.style.height = ""; }
@@ -1404,6 +1438,7 @@ function init(){
   renderMobileMenuGrid();
   renderFlowStages();
   setupArchBranches();
+  syncArchStateForViewport();
   if(window.innerWidth > 768){
     updateScale(); applyZoom();
     requestAnimationFrame(function(){ measureContentHeight(); measureNavPositions(); });
