@@ -444,115 +444,135 @@ body.menu-locked #container{overflow:hidden}
 .dom-point strong{display:block;font-size:12.5px;font-weight:800;color:var(--teal-deep);margin-bottom:5px;letter-spacing:.2px}
 .dom-point span{display:block;font-size:12.5px;line-height:1.62;color:#466663;text-align:justify;text-justify:inter-word}
 
-/* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART — DIPERBAIKI) ============ */
-.sec-showcase{position:relative;padding:64px 80px 72px;background:linear-gradient(180deg,#FFFFFF 0%,#F5FCFA 100%);border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
-.showcase-header{width:100%;margin-bottom:36px;padding-bottom:22px;border-bottom:1.5px solid rgba(11,110,106,.14)}
+/* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART — SEJAJAR & GAMBAR PENUH) ============ */
+.sec-showcase{position:relative;padding:64px 80px 72px;background:#fff;border-top:1px solid rgba(11,110,106,.12);border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
+.showcase-header{width:100%;margin-bottom:44px;padding-bottom:24px;border-bottom:1.5px solid rgba(11,110,106,.14)}
 .showcase-header h2{font-size:28px;font-weight:800;color:var(--teal-deep);margin:0 0 12px;letter-spacing:.4px;line-height:1.3;text-transform:uppercase}
 .showcase-header .lede{font-size:15.5px;line-height:1.78;color:#325855;margin:0;text-align:justify;text-justify:inter-word}
 
-.showcase-slides-wrap{position:relative;overflow:hidden;touch-action:pan-y;border-radius:26px}
-.showcase-slide{
-  display:none;
-  grid-template-columns:minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap:36px;
-  align-items:stretch;
-  min-height:510px;
-  animation:fadeInShowcase .35s ease forwards;
-}
+.showcase-slides-wrap{position:relative;overflow:hidden;touch-action:pan-y}
+.showcase-slide{display:none;grid-template-columns:1fr 480px;gap:48px;align-items:stretch;animation:fadeInShowcase .4s ease forwards}
 .showcase-slide.active{display:grid}
-.showcase-slide--flip{grid-template-columns:minmax(0, 0.95fr) minmax(0, 1.05fr)}
-.showcase-slide--flip .showcase-text-col{order:2}
-.showcase-slide--flip .showcase-visual-col{order:1}
 
-@keyframes fadeInShowcase{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInShowcase{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 
 .showcase-text-col{
   display:flex;
   flex-direction:column;
   justify-content:space-between;
-  height:100%;
-  background:#fff;
+  gap:20px;
+  background:linear-gradient(160deg,#F7FCFB 0%,#FFFFFF 55%,#EEF8F5 100%);
   border:1.5px solid rgba(11,110,106,.18);
-  border-top:5px solid var(--teal);
+  border-left:5px solid var(--teal);
   border-radius:22px;
   padding:32px 34px;
-  box-shadow:0 12px 30px rgba(11,59,58,.08);
+  box-shadow:0 12px 32px rgba(11,59,58,.08);
+  min-height:100%;
 }
-.showcase-text-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-.showcase-step{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(11,110,106,.11);color:var(--teal-deep);font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
-.showcase-mini-tag{font-size:12px;font-weight:700;color:var(--teal)}
-.showcase-text-col h3{font-size:22px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;line-height:1.3;text-transform:uppercase}
-.showcase-text-col p{font-size:15.5px;line-height:1.85;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
-.showcase-bullets{list-style:none;padding:18px 0 0;margin:20px 0 0;border-top:1px dashed rgba(11,110,106,.22);display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.showcase-bullets li{background:#F3FAF8;border:1px solid rgba(11,110,106,.14);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.55;color:#2E4E4C}
-.showcase-bullets strong{display:block;color:var(--teal-deep);font-size:13px;margin-bottom:3px}
+.showcase-text-col p{
+  font-size:16px;
+  line-height:1.92;
+  color:var(--ink);
+  margin:0;
+  text-align:justify;
+  text-justify:inter-word;
+}
+.showcase-text-col p + p{margin-top:14px}
 
 .showcase-visual-col{
   position:relative;
   display:flex;
   flex-direction:column;
-  justify-content:space-between;
-  height:100%;
-  background:linear-gradient(155deg,#0B3B3A 0%,#0E5E5A 100%);
-  border:2px solid rgba(11,110,106,.25);
+  justify-content:stretch;
+  background:#0B3B3A;
   border-radius:22px;
   overflow:hidden;
-  box-shadow:0 16px 38px rgba(11,59,58,.16);
+  box-shadow:0 14px 38px rgba(11,59,58,.20);
+  border:4px solid #fff;
+  outline:1.5px solid rgba(11,110,106,.22);
+  min-height:100%;
 }
+.showcase-visual-col::before{content:none}
 
 .showcase-img-frame{
   position:relative;
-  flex:1 1 auto;
   width:100%;
-  min-height:330px;
+  flex:1 1 auto;
+  min-height:360px;
   overflow:hidden;
-  background:linear-gradient(145deg,#0E4F4C 0%,#093332 100%);
+  background-color:#0B3B3A;
+  background-image:linear-gradient(155deg,#0B3B3A 0%,#0E635F 55%,#134846 100%);
+  border:none;
+  border-radius:0;
+  box-shadow:none;
+  z-index:1;
 }
+.showcase-slide[data-showcase-slide="1"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_4_narasumber.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
+.showcase-slide[data-showcase-slide="2"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_pembangunan.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
+.showcase-slide[data-showcase-slide="3"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("1000007538.png"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
+.showcase-slide[data-showcase-slide="4"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("slide/hero_berbagi_sesama.jpg"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
+.showcase-slide[data-showcase-slide="5"] .showcase-img-frame{background-image:linear-gradient(180deg,rgba(11,59,58,.15),rgba(11,59,58,.38)),url("1000007373.png"),linear-gradient(155deg,#0B3B3A,#0E635F);background-size:cover;background-position:center}
 .showcase-img-frame img{
-  position:relative;
-  z-index:2;
+  position:absolute;
+  inset:0;
   width:100%;
   height:100%;
   object-fit:cover;
   object-position:center;
   display:block;
+  color:transparent;
 }
-.showcase-img-fallback{
-  position:absolute;
-  inset:0;
-  z-index:1;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  padding:28px;
-  text-align:center;
-  color:#fff;
-  background:
-    radial-gradient(circle at 20% 20%,rgba(129,246,239,.24),transparent 52%),
-    linear-gradient(145deg,#0B3B3A 0%,#0F6B66 100%);
-}
-.showcase-img-fallback svg{width:76px;height:76px;margin-bottom:14px;color:var(--cyan);opacity:.92}
-.showcase-img-fallback span{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--cyan)}
-.showcase-img-fallback small{margin-top:6px;font-size:12.5px;color:rgba(255,255,255,.82);max-width:300px;line-height:1.5}
 
 .showcase-content-box{
   position:relative;
-  z-index:3;
-  flex-shrink:0;
+  z-index:2;
   display:flex;
   flex-direction:column;
   gap:10px;
-  padding:22px 26px 24px;
-  background:linear-gradient(180deg,#082D2C 0%,#0B3B3A 100%);
+  padding:22px 24px 24px;
+  background:linear-gradient(180deg,#0C4341 0%,#082E2D 100%);
   border-top:3px solid var(--cyan);
+  margin-top:0;
+  border-radius:0;
+  box-shadow:none;
 }
-.showcase-item-title{font-size:19px;font-weight:800;color:#fff;margin:0;line-height:1.3;text-transform:uppercase;letter-spacing:.3px}
-.showcase-item-sub{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.84);margin:0}
-.showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;background:rgba(129,246,239,.16);border:1px solid rgba(129,246,239,.45);color:var(--cyan);border-radius:999px;font-size:12.5px;font-weight:700;text-decoration:none;width:fit-content;cursor:default;user-select:none;margin-top:4px}
+.showcase-item-title{
+  font-size:19.5px;
+  font-weight:800;
+  color:#fff;
+  margin:0;
+  text-transform:uppercase;
+  letter-spacing:.35px;
+  line-height:1.32;
+}
+.showcase-box-sub{
+  font-size:13.5px;
+  line-height:1.62;
+  color:rgba(255,255,255,.85);
+  margin:0;
+  text-align:justify;
+  text-justify:inter-word;
+}
+.showcase-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 22px;
+  background:rgba(129,246,239,.14);
+  border:1px solid rgba(129,246,239,.45);
+  color:var(--cyan);
+  border-radius:999px;
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+  width:fit-content;
+  cursor:default;
+  user-select:none;
+  margin-top:4px;
+}
 
-.showcase-nav-dots{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:34px}
-.showcase-dot{width:42px;height:42px;border-radius:50%;background:#F0FAF8;border:2px solid var(--teal);color:var(--teal);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s ease;box-shadow:0 4px 10px rgba(11,59,58,.08)}
+.showcase-nav-dots{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:45px}
+.showcase-dot{width:40px;height:40px;border-radius:50%;background:#F0FAF8;border:2px solid var(--teal);color:var(--teal);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s ease;box-shadow:0 4px 10px rgba(11,59,58,.08)}
 .showcase-dot:hover{background:rgba(11,110,106,.15);transform:scale(1.08)}
 .showcase-dot.active{background:var(--teal-deep);color:#fff;border-color:var(--teal-deep);box-shadow:0 6px 16px rgba(11,59,58,.2)}
 
@@ -1121,23 +1141,20 @@ body.menu-locked #container{overflow:hidden}
   .dom-point span { text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
   .sec-showcase { padding: 36px 16px !important; }
-  .showcase-header { margin-bottom: 22px; padding-bottom: 16px; }
+  .showcase-header { margin-bottom: 24px; padding-bottom: 16px; }
   .showcase-header h2 { font-size: 20px !important; }
   .showcase-header .lede { font-size: 13.5px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .showcase-slides-wrap { min-height: auto !important; border-radius: 18px; }
-  .showcase-slide, .showcase-slide--flip { display: none !important; flex-direction: column !important; gap: 16px !important; min-height: auto !important; }
-  .showcase-slide.active, .showcase-slide--flip.active { display: flex !important; }
-  .showcase-slide--flip .showcase-visual-col { order: 0; }
-  .showcase-slide--flip .showcase-text-col { order: 1; }
-  .showcase-text-col { padding: 20px 16px !important; border-radius: 16px; height: auto !important; }
-  .showcase-text-col h3 { font-size: 17px !important; }
-  .showcase-text-col p { font-size: 13.5px !important; line-height: 1.78 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .showcase-bullets { grid-template-columns: 1fr !important; gap: 8px; }
-  .showcase-visual-col { width: 100% !important; height: auto !important; border-radius: 16px; }
+  .showcase-slides-wrap { min-height: auto !important; }
+  .showcase-slide { display: none !important; flex-direction: column !important; gap: 18px !important; }
+  .showcase-slide.active { display: flex !important; }
+  .showcase-text-col { padding: 20px 16px !important; border-radius: 16px; }
+  .showcase-text-col p { font-size: 14px !important; line-height: 1.8 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
+  .showcase-visual-col { width: 100% !important; border-radius: 16px; }
   .showcase-img-frame { width: 100% !important; height: auto !important; min-height: 0 !important; aspect-ratio: 16/10 !important; }
   .showcase-content-box { padding: 16px !important; }
   .showcase-item-title { font-size: 16px !important; }
-  .showcase-nav-dots { gap: 8px; margin-top: 22px; flex-wrap: wrap; }
+  .showcase-box-sub { font-size: 12.5px !important; text-align: left !important; }
+  .showcase-nav-dots { gap: 8px; margin-top: 24px; flex-wrap: wrap; }
   .showcase-dot { width: 34px; height: 34px; font-size: 13px; }
 
   .sec-quote .body { padding: 32px 16px !important; }
@@ -1461,7 +1478,7 @@ body.menu-locked #container{overflow:hidden}
           <div class="showcase-header">
             <div class="pill-badge">SOROTAN ARSIP</div>
             <h2>Lima Cuplikan Rujukan Utama <span translate="no">INFOTRINK</span></h2>
-            <p class="lede">Klik angka 1–5 atau geser kartu ke kiri/kanan untuk membaca ringkasan yang lebih sederhana. Tinggi panel kiri dan kanan dibuat sejajar dari atas ke bawah, dan gambar di dalam kotak dipasangkan penuh tanpa sisa ruang kosong.</p>
+            <p class="lede">Klik angka 1–5 atau geser panel untuk menelusuri lima sorotan arsip yang selaras dengan arah <span translate="no">INFOTRINK</span>. Tinggi panel kiri dan kanan dibuat sejajar dari atas ke bawah, tanpa judul ganda di pojok, dengan gambar penuh di bagian atas kotak dan judul di bawah gambar.</p>
           </div>
 
           <div class="showcase-slides-wrap" id="showcaseWrap">
@@ -1469,63 +1486,37 @@ body.menu-locked #container{overflow:hidden}
             <div class="showcase-slide active" data-showcase-slide="1">
               <div class="showcase-text-col">
                 <div>
-                  <div class="showcase-text-top">
-                    <span class="showcase-step">Sorotan 01 / 05</span>
-                    <span class="showcase-mini-tag">Sumber &amp; Bukti</span>
-                  </div>
-                  <h3>Asal-Usul Catatan Harus Bisa Dicek Ulang</h3>
-                  <p>Bayangkan membaca sebuah kesimpulan tanpa tahu dari mana asalnya. Di sorotan pertama ini, <span translate="no">INFOTRINK</span> menyimpan sumber awal, anggapan yang dipakai saat menulis, serta catatan perubahan ketika ada fakta baru. Jadi pembaca tidak perlu menebak apakah sebuah tulisan masih berupa dugaan atau sudah teruji.</p>
+                  <p>Sorotan pertama mengulas secara menyeluruh bagaimana sebuah catatan rujukan di <span translate="no">INFOTRINK</span> disusun agar tetap dapat diuji ulang di kemudian hari tanpa kehilangan konteks aslinya. Dalam praktik dokumentasi sehari-hari, kesimpulan akhir sering kali terasa meyakinkan di permukaan, tetapi rapuh ketika ditanya dari mana angka, kutipan, atau keputusan tersebut berasal. Karena itu, arsip ini mendokumentasikan sumber pemicu sejak awal, asumsi kerja yang dipakai saat menyusun analisis, batasan data yang diketahui pada saat pencatatan, serta jejak perubahan sudut pandang ketika bukti baru atau klarifikasi narasumber ditemukan.</p>
+                  <p>Pendekatan berlapis tersebut membantu pembaca melihat ketahanan sebuah gagasan sekaligus mengenali bagian mana yang sudah terverifikasi dan bagian mana yang masih memerlukan pembuktian lapangan lanjutan. Setiap revisi dicatat berdampingan dengan alasannya agar tidak terjadi penghapusan sejarah secara diam-diam, sehingga <span translate="no">INFOTRINK</span> tetap berdiri sebagai rujukan yang jujur, tertib, dan dapat dipertanggungjawabkan lintas waktu.</p>
                 </div>
-                <ul class="showcase-bullets">
-                  <li><strong>Jejak Sumber</strong>Menyimpan titik rujukan agar mudah ditelusuri kembali.</li>
-                  <li><strong>Catatan Revisi</strong>Menjelaskan alasan bila sudut pandang berubah.</li>
-                </ul>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_4_narasumber.jpg" alt="Dokumentasi Penelusuran Sumber dan Wawancara" loading="eager" decoding="sync" onerror="this.remove()">
-                  <div class="showcase-img-fallback">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/><circle cx="7" cy="7" r="2"/></svg>
-                    <span>Arsip Validasi Sumber</span>
-                    <small>Sesi tanya-jawab, verifikasi narasumber, dan pencatatan konteks awal.</small>
-                  </div>
+                  <img src="slide/hero_4_narasumber.jpg" alt="Dokumentasi Penelusuran Sumber dan Wawancara" width="480" height="360" loading="eager" decoding="sync">
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Penelusuran Sumber &amp; Validasi Konteks</h3>
-                  <p class="showcase-item-sub">Memisahkan fakta awal, asumsi kerja, dan hasil pemeriksaan ulang.</p>
+                  <p class="showcase-box-sub">Memisahkan fakta awal, asumsi kerja, catatan wawancara, serta jejak revisi agar pembaca tidak terjebak pada kesimpulan terpisah dari waktunya.</p>
                   <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
 
             <!-- SLIDE 2 -->
-            <div class="showcase-slide showcase-slide--flip" data-showcase-slide="2">
+            <div class="showcase-slide" data-showcase-slide="2">
               <div class="showcase-text-col">
                 <div>
-                  <div class="showcase-text-top">
-                    <span class="showcase-step">Sorotan 02 / 05</span>
-                    <span class="showcase-mini-tag">Rencana vs Lapangan</span>
-                  </div>
-                  <h3>Rencana di Kertas Sering Berbeda di Lapangan</h3>
-                  <p>Saat sebuah program berjalan, jadwal bisa mundur, bahan bisa berubah, atau aturan di lokasi menuntut penyesuaian. Sorotan kedua menaruh rencana awal tepat di samping kenyataan di lapangan beserta alasannya, sehingga evaluasi terasa adil dan tidak saling menyalahkan.</p>
+                  <p>Sorotan kedua memusatkan perhatian pada cara membedakan rancangan awal di atas kertas dengan realisasi aktual di lokasi kerja. Dalam banyak inisiatif, perubahan teknis, penyesuaian jadwal, ketersediaan material, dinamika perizinan, serta kondisi cuaca atau medan sering luput dicatat secara proporsional setelah kegiatan berjalan. Akibatnya, selisih antara rencana dan hasil kerap dibaca secara keliru—baik sebagai kegagalan mutlak maupun sebagai keberhasilan yang dilebih-lebihkan.</p>
+                  <p>Melalui kerangka arsip <span translate="no">INFOTRINK</span>, setiap penyimpangan dicantumkan berdampingan dengan latar belakang keputusan dan batas sumber daya yang tersedia saat itu. Dengan cara ini, evaluasi berikutnya memiliki pijakan yang adil dan terukur, memudahkan tim maupun pembaca memahami pelajaran operasional yang benar-benar terjadi di lapangan.</p>
                 </div>
-                <ul class="showcase-bullets">
-                  <li><strong>Selisih Terbuka</strong>Mencatat perubahan teknis tanpa disembunyikan.</li>
-                  <li><strong>Bahan Evaluasi</strong>Memudahkan perbaikan pada putaran berikutnya.</li>
-                </ul>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_pembangunan.jpg" alt="Dokumentasi Penyelarasan Rencana dan Lapangan" loading="eager" decoding="sync" onerror="this.remove()">
-                  <div class="showcase-img-fallback">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-                    <span>Sinkronisasi Lapangan</span>
-                    <small>Perbandingan denah awal, penyesuaian jadwal, dan kondisi aktual.</small>
-                  </div>
+                  <img src="slide/hero_pembangunan.jpg" alt="Dokumentasi Penyelarasan Rencana dan Lapangan" width="480" height="360" loading="eager" decoding="sync">
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Sinkronisasi Rencana &amp; Realitas Lapangan</h3>
-                  <p class="showcase-item-sub">Menyandingkan target desain dengan kendala nyata di lokasi.</p>
+                  <p class="showcase-box-sub">Menyandingkan denah awal, penyesuaian jadwal, serta kendala nyata di lokasi agar proses evaluasi tetap objektif dan konstruktif.</p>
                   <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
@@ -1535,63 +1526,37 @@ body.menu-locked #container{overflow:hidden}
             <div class="showcase-slide" data-showcase-slide="3">
               <div class="showcase-text-col">
                 <div>
-                  <div class="showcase-text-top">
-                    <span class="showcase-step">Sorotan 03 / 05</span>
-                    <span class="showcase-mini-tag">Jejak Tautan</span>
-                  </div>
-                  <h3>Arsip Harus Tetap Terhubung Meski Pindah Rumah</h3>
-                  <p>Tautan mati dan folder yang berganti nama sering membuat informasi lama hilang begitu saja. Sorotan ketiga mengatur cara memberi label status halaman, merapikan daftar isi, dan menjaga agar pembaca tetap mengerti kaitan antara catatan lama dan catatan baru.</p>
+                  <p>Sorotan ketiga membahas keberlanjutan akses informasi, keterhubungan tautan, dan kerapian direktori setelah sebuah halaman, dokumen, atau kanal dipublikasikan. Tautan yang terputus, perubahan struktur folder, migrasi domain, serta arsip lama yang dibiarkan tanpa keterangan sering membuat penelusuran kehilangan jejak padahal materi dasarnya masih relevan untuk dipelajari.</p>
+                  <p>Di jalur ini dirangkum tata cara menjaga kesinambungan rujukan melalui penanda status halaman yang jelas, pemetaan ulang jalur navigasi, serta catatan transisi antara edisi lama dan edisi terbaru. Tujuannya sederhana: memastikan pembaca tetap memperoleh konteks yang utuh meski wadah atau format penyajiannya mengalami penyesuaian.</p>
                 </div>
-                <ul class="showcase-bullets">
-                  <li><strong>Label Status</strong>Menandai halaman aktif, revisi, atau arsip.</li>
-                  <li><strong>Peta Direktori</strong>Menjaga alur navigasi tetap nyambung.</li>
-                </ul>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="1000007538.png" alt="Dokumentasi Keberlanjutan Akses dan Direktori" loading="eager" decoding="sync" onerror="this.remove()">
-                  <div class="showcase-img-fallback">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-                    <span>Indeks &amp; Direktori</span>
-                    <small>Menjaga kesinambungan tautan dan urutan katalog lintas waktu.</small>
-                  </div>
+                  <img src="1000007538.png" alt="Dokumentasi Keberlanjutan Akses dan Direktori" width="480" height="360" loading="eager" decoding="sync">
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Keberlanjutan Direktori &amp; Jejak Tautan</h3>
-                  <p class="showcase-item-sub">Mencegah terputusnya rujukan saat struktur arsip diperbarui.</p>
+                  <p class="showcase-box-sub">Mencegah terputusnya rujukan saat struktur arsip diperbarui, dengan label status dan urutan katalog yang konsisten lintas waktu.</p>
                   <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
             </div>
 
             <!-- SLIDE 4 -->
-            <div class="showcase-slide showcase-slide--flip" data-showcase-slide="4">
+            <div class="showcase-slide" data-showcase-slide="4">
               <div class="showcase-text-col">
                 <div>
-                  <div class="showcase-text-top">
-                    <span class="showcase-step">Sorotan 04 / 05</span>
-                    <span class="showcase-mini-tag">Dampak Sosial</span>
-                  </div>
-                  <h3>Mencatat Kegiatan Bersama dengan Hormat</h3>
-                  <p>Dokumentasi kegiatan sosial tidak cukup hanya memuat foto dan tanggal. Sorotan keempat menekankan ketepatan keterangan, izin atau batasan pihak yang terlibat, serta manfaat nyata yang diterima—supaya arsip tetap jujur dan beretika.</p>
+                  <p>Sorotan keempat menyoroti peran dokumentasi sosial, kegiatan bersama, dan kerja kolaboratif dalam memperkaya perspektif arsip <span translate="no">INFOTRINK</span>. Mencatat kegiatan kemasyarakatan tidak cukup hanya menampilkan foto dokumentasi dan tanggal pelaksanaan; ketepatan keterangan, batas peran tiap pihak, persetujuan atau penghormatan terhadap subjek, serta manfaat nyata yang diterima jauh lebih menentukan kualitas catatan.</p>
+                  <p>Dengan standar pencatatan yang berimbang, arsip menghindari klaim berlebihan atas kontribusi pihak lain sekaligus menjaga martabat pihak yang terlibat dalam proses. Hasilnya adalah dokumentasi yang membumi, beretika, dan selaras dengan nilai keterbukaan jangka panjang.</p>
                 </div>
-                <ul class="showcase-bullets">
-                  <li><strong>Keterangan Pas</strong>Menghindari klaim berlebihan atas peran pihak lain.</li>
-                  <li><strong>Nilai Manfaat</strong>Menyoroti hasil yang benar-benar dirasakan.</li>
-                </ul>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="slide/hero_berbagi_sesama.jpg" alt="Dokumentasi Catatan Kegiatan Bersama dan Dampak" loading="eager" decoding="sync" onerror="this.remove()">
-                  <div class="showcase-img-fallback">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    <span>Etika Dokumentasi</span>
-                    <small>Catatan kolaborasi, penghormatan subjek, dan ringkasan manfaat.</small>
-                  </div>
+                  <img src="slide/hero_berbagi_sesama.jpg" alt="Dokumentasi Catatan Kegiatan Bersama dan Dampak" width="480" height="360" loading="eager" decoding="sync">
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Catatan Dampak &amp; Etika Dokumentasi</h3>
-                  <p class="showcase-item-sub">Menjaga ketepatan konteks pada arsip kegiatan bersama.</p>
+                  <p class="showcase-box-sub">Menjaga ketepatan konteks, penghormatan subjek, dan ringkasan manfaat pada arsip kegiatan bersama maupun kolaborasi lapangan.</p>
                   <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
@@ -1601,30 +1566,17 @@ body.menu-locked #container{overflow:hidden}
             <div class="showcase-slide" data-showcase-slide="5">
               <div class="showcase-text-col">
                 <div>
-                  <div class="showcase-text-top">
-                    <span class="showcase-step">Sorotan 05 / 05</span>
-                    <span class="showcase-mini-tag">Keputusan Akhir</span>
-                  </div>
-                  <h3>Berani Menutup Topik yang Sudah Selesai</h3>
-                  <p>Tidak semua gagasan harus dipaksakan jalan terus. Sorotan kelima memberi patokan kapan sebuah arsip naik menjadi rujukan tetap, kapan perlu diperbaiki, dan kapan wajar ditutup sebagai pelajaran selesai agar fokus tidak pecah.</p>
+                  <p>Sorotan kelima merumuskan disiplin penutupan, pengarsipan, dan peninjauan ulang berkala pada setiap inisiatif yang masuk ke dalam indeks. Tidak semua gagasan atau topik harus terus diperpanjang tanpa batas; sebagian justru perlu dihentikan atau ditetapkan statusnya secara terukur agar perhatian, waktu, dan sumber daya tidak terpecah pada antrean yang menumpuk.</p>
+                  <p>Kerangka penetapan status ini membantu menentukan kapan sebuah topik naik kelas menjadi rujukan tetap, kapan perlu revisi terarah, dan kapan wajar ditutup sebagai arsip selesai yang tetap bernilai baca. Dengan batas akhir yang jelas, arsip tetap hidup, rapi, dan mudah ditelusuri.</p>
                 </div>
-                <ul class="showcase-bullets">
-                  <li><strong>Naik Kelas</strong>Ditetapkan bila bukti dan alurnya sudah matang.</li>
-                  <li><strong>Arsip Selesai</strong>Disimpan rapi tanpa membebani antrean baru.</li>
-                </ul>
               </div>
               <div class="showcase-visual-col">
                 <div class="showcase-img-frame">
-                  <img src="1000007373.png" alt="Dokumentasi Evaluasi Berkala dan Arah Lanjutan" loading="eager" decoding="sync" onerror="this.remove()">
-                  <div class="showcase-img-fallback">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-                    <span>Penetapan Status</span>
-                    <small>Tinjauan berkala untuk memisahkan arsip aktif, revisi, dan tutup.</small>
-                  </div>
+                  <img src="1000007373.png" alt="Dokumentasi Evaluasi Berkala dan Arah Lanjutan" width="480" height="360" loading="eager" decoding="sync">
                 </div>
                 <div class="showcase-content-box">
                   <h3 class="showcase-item-title">Evaluasi Berkala &amp; Penetapan Status Arsip</h3>
-                  <p class="showcase-item-sub">Menentukan arah lanjutan secara terukur dan tertib.</p>
+                  <p class="showcase-box-sub">Memisahkan rujukan aktif, catatan dalam revisi, dan arsip selesai agar arah lanjutan tetap terukur dan tertib.</p>
                   <span class="showcase-btn" aria-disabled="true">Sorotan Terkunci</span>
                 </div>
               </div>
@@ -2159,7 +2111,7 @@ function initShowcaseSlider(){
       }
     });
 
-    setTimeout(function(){ if(window.innerWidth > 768){ measureContentHeight(); } }, 60);
+    setTimeout(function(){ if(window.innerWidth > 768){ measureContentHeight(); } }, 100);
   }
 
   dots.forEach(function(dot){
