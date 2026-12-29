@@ -176,31 +176,46 @@ body.menu-locked #container{overflow:hidden}
 
 .mobile-flow-list{display:none !important}
 
-/* ============ SECTION 2B: ARAH & DASAR PENGETAHUAN ============ */
-.sec-arah{position:relative;padding:66px 80px 74px;background:#FFFFFF;background-image:radial-gradient(rgba(11,110,106,.08) 1.1px,transparent 1.1px);background-size:26px 26px;overflow:hidden;border-bottom:1px solid rgba(11,110,106,.12)}
+/* ============ SECTION 2B: PETA ARAH (STRUKTUR) ============ */
+.sec-arah{position:relative;padding:66px 80px 74px;background:#FFFFFF;background-image:linear-gradient(rgba(11,110,106,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(11,110,106,.045) 1px,transparent 1px);background-size:34px 34px;overflow:hidden;border-bottom:1px solid rgba(11,110,106,.12)}
 .sec-arah::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal-deep),var(--teal) 26%,var(--cyan) 50%,var(--teal) 74%,var(--teal-deep))}
-.sec-arah .arah-head{position:relative;max-width:1000px;margin:0 auto;text-align:center}
+.sec-arah .arah-head{position:relative;max-width:960px;margin:0 auto;text-align:center}
 .sec-arah .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
 .sec-arah h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;text-transform:uppercase}
 .sec-arah .lede{font-size:15px;line-height:1.78;color:#37605D;margin:0;text-align:justify;text-justify:inter-word}
-.arah-frame{position:relative;max-width:1120px;margin:32px auto 0;border:1px solid rgba(11,110,106,.20);border-radius:18px;background:rgba(255,255,255,.92);box-shadow:0 16px 40px rgba(11,59,58,.10);overflow:hidden}
-.arah-item{display:grid;grid-template-columns:320px minmax(0,1fr)}
-.arah-item + .arah-item{border-top:1px solid rgba(11,110,106,.14)}
-.arah-side{position:relative;padding:24px 26px;background:linear-gradient(150deg,var(--teal-deep) 0%,#0E5E5A 100%);color:#fff;display:flex;flex-direction:column;gap:8px}
-.arah-side::after{content:"";position:absolute;top:0;right:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--cyan),rgba(129,246,239,.15))}
-.arah-num{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--cyan);opacity:.9}
-.arah-ico{width:34px;height:34px;border-radius:10px;background:rgba(129,246,239,.14);border:1px solid rgba(129,246,239,.35);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.arah-title{font-size:15.5px;font-weight:800;line-height:1.35;letter-spacing:.2px;text-transform:uppercase}
-.arah-sub{font-size:12px;line-height:1.5;color:rgba(255,255,255,.72);font-weight:500}
-.arah-body{padding:24px 30px;background:rgba(255,255,255,.6);display:flex;align-items:center}
-.arah-body p{font-size:14.8px;line-height:1.8;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
-.arah-core{position:relative;max-width:1120px;margin:30px auto 0;padding:32px 40px 34px;background:linear-gradient(180deg,#EAFBF8,#D7F4EF);border:1px solid rgba(11,110,106,.30);border-radius:18px;overflow:hidden}
-.arah-core::before{content:"";position:absolute;top:14px;left:14px;width:30px;height:30px;border-top:2px solid rgba(11,110,106,.5);border-left:2px solid rgba(11,110,106,.5);border-radius:6px 0 0 0;pointer-events:none}
-.arah-core::after{content:"";position:absolute;bottom:14px;right:14px;width:30px;height:30px;border-bottom:2px solid rgba(11,110,106,.5);border-right:2px solid rgba(11,110,106,.5);border-radius:0 0 6px 0;pointer-events:none}
-.arah-core .core-tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(255,255,255,.85);border:1px solid rgba(11,110,106,.35);padding:7px 18px;border-radius:999px;letter-spacing:2.5px;box-shadow:0 3px 10px rgba(11,59,58,.08)}
-.arah-core .core-tag i{width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block;font-style:normal}
-.arah-core h3{font-size:21px;font-weight:800;color:var(--teal-deep);margin:16px 0 12px;letter-spacing:.3px;line-height:1.35;text-transform:uppercase}
-.arah-core p{font-size:15px;line-height:1.85;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
+.org-chart{position:relative;max-width:1080px;margin:40px auto 0}
+.org-line{width:2px;background:linear-gradient(180deg,rgba(11,110,106,.2),var(--teal));margin:0 auto}
+.org-line--a{height:16px}
+.org-line--b{height:26px}
+.org-branch{position:relative}
+.org-bar{height:2px;background:linear-gradient(90deg,rgba(11,110,106,.15),var(--teal) 50%,rgba(11,110,106,.15))}
+.org-branch--3 .org-bar{margin:0 16.6%}
+.org-branch--2c{max-width:760px;margin:0 auto}
+.org-branch--2c .org-bar{margin:0 25%}
+.org-branch--2f .org-bar{margin:0 25%}
+.org-level{display:grid;gap:16px;margin-top:14px}
+.org-branch--3 .org-level{grid-template-columns:repeat(3,minmax(0,1fr))}
+.org-branch--2c .org-level{grid-template-columns:repeat(2,minmax(0,1fr))}
+.org-branch--2f .org-level{grid-template-columns:repeat(2,minmax(0,1fr))}
+.org-root{position:relative;z-index:2;width:500px;max-width:100%;margin:0 auto;padding:20px 28px;background:linear-gradient(150deg,var(--teal-deep) 0%,#0E5E5A 100%);border-radius:16px;color:#fff;text-align:center;box-shadow:0 14px 32px rgba(11,59,58,.25);border:1px solid rgba(129,246,239,.35)}
+.org-root .org-r-tag{display:block;font-size:10.5px;font-weight:800;letter-spacing:2.5px;color:var(--cyan)}
+.org-root h3{font-size:19px;font-weight:800;margin:7px 0 5px;letter-spacing:.3px;text-transform:uppercase;line-height:1.3}
+.org-root p{font-size:12.5px;color:rgba(255,255,255,.8);margin:0;line-height:1.55}
+.org-node{position:relative;background:#fff;border:1px solid rgba(11,110,106,.22);border-top:3px solid var(--teal);border-radius:14px;padding:18px 20px 17px;box-shadow:0 8px 20px rgba(11,59,58,.07);text-align:center;transition:transform .2s ease,box-shadow .2s ease}
+.org-node:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(11,59,58,.13)}
+.org-node::before{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:2px;height:14px;background:var(--teal)}
+.org-node::after{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%) rotate(45deg);width:8px;height:8px;background:var(--teal);border-radius:2px;box-shadow:0 0 0 3px rgba(11,110,106,.12)}
+.org-branch--2c .org-node{border-top-color:#B68F34}
+.org-branch--2c .org-node::before{background:#B68F34}
+.org-branch--2c .org-node::after{background:#B68F34;box-shadow:0 0 0 3px rgba(182,143,52,.16)}
+.org-branch--2f .org-node{border-top-color:var(--teal-deep)}
+.org-branch--2f .org-node::before{background:var(--teal-deep)}
+.org-branch--2f .org-node::after{background:var(--teal-deep);box-shadow:0 0 0 3px rgba(11,59,58,.14)}
+.org-name{font-size:15px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.2px;line-height:1.35;margin-bottom:7px}
+.org-desc{font-size:12.6px;line-height:1.65;color:#4A6A67;margin:0}
+.org-base{position:relative;z-index:2;margin-top:14px;padding:20px 34px;background:linear-gradient(180deg,#EAFBF8,#D7F4EF);border:1px solid rgba(11,110,106,.3);border-radius:14px;text-align:center;box-shadow:0 10px 24px rgba(11,59,58,.08)}
+.org-base .org-b-tag{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 18px;border-radius:999px;letter-spacing:2px;margin-bottom:8px}
+.org-base p{font-size:13.8px;line-height:1.72;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -460,19 +475,24 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; letter-spacing: .2px; }
   .mob-flow-desc { font-size: 12.8px; line-height: 1.55; color: #4A6A67; margin: 0; }
 
-  /* Arah & Dasar Pengetahuan (HP) */
+  /* Peta Arah - Struktur (HP) */
   .sec-arah { padding: 42px 18px 46px !important; }
   .sec-arah h2 { font-size: 20px !important; }
   .sec-arah .lede { font-size: 13.5px !important; line-height: 1.72 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .arah-frame { border-radius: 16px !important; }
-  .arah-item { grid-template-columns: 1fr !important; }
-  .arah-side { padding: 18px 16px !important; gap: 7px; }
-  .arah-title { font-size: 14px !important; }
-  .arah-body { padding: 18px 16px !important; }
-  .arah-body p { font-size: 13.5px !important; line-height: 1.75 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .arah-core { padding: 26px 18px !important; margin-top: 22px !important; }
-  .arah-core h3 { font-size: 17px !important; }
-  .arah-core p { font-size: 13.5px !important; line-height: 1.78 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
+  .org-line { display: none !important; }
+  .org-bar { display: none !important; }
+  .org-branch--2c { max-width: 100% !important; }
+  .org-level { margin-top: 12px !important; gap: 12px !important; }
+  .org-branch--3 .org-level, .org-branch--2c .org-level, .org-branch--2f .org-level { grid-template-columns: 1fr !important; }
+  .org-node { text-align: left !important; padding: 15px 16px !important; }
+  .org-node::before, .org-node::after { display: none !important; }
+  .org-name { font-size: 13.5px !important; }
+  .org-desc { font-size: 13px !important; line-height: 1.65 !important; }
+  .org-root { width: 100% !important; padding: 16px 16px !important; }
+  .org-root h3 { font-size: 15px !important; }
+  .org-root p { font-size: 12.5px !important; }
+  .org-base { padding: 18px 16px !important; margin-top: 12px !important; }
+  .org-base p { font-size: 13px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
 
   .sec-quote .body { padding: 44px 18px !important; }
   .sec-quote h2 { font-size: 20px !important; white-space: normal !important; }
@@ -606,98 +626,71 @@ body.menu-locked #container{overflow:hidden}
           </div>
         </section>
 
-        <!-- SECTION 2B: ARAH & DASAR PENGETAHUAN -->
+        <!-- SECTION 2B: PETA ARAH (STRUKTUR) -->
         <section class="sec-arah">
           <div class="arah-head">
-            <div class="pill-badge">ARAH &amp; DASAR PENGETAHUAN</div>
-            <h2>Membangun Arah Melalui Pengetahuan dan Proses</h2>
-            <p class="lede"><span translate="no">INFOTRINK</span> meyakini bahwa pengetahuan merupakan salah satu dasar terpenting dalam membangun dan mengembangkan sesuatu. Pengetahuan memberikan kesempatan untuk memahami keadaan secara lebih luas, mengenali berbagai persoalan, serta memperoleh gambaran mengenai kemungkinan yang dapat dilakukan. Tanpa pemahaman yang cukup, suatu gagasan berisiko dikembangkan hanya berdasarkan perkiraan, keinginan sesaat, atau keputusan yang belum dipertimbangkan secara matang. Karena itu, arah pengembangan <span translate="no">INFOTRINK</span> tidak dirumuskan secara sekali jadi, melainkan dibangun melalui kerangka pemikiran yang saling menopang — dari pengetahuan, kreativitas, pemanfaatan teknologi, hubungan antara pemikiran dan tindakan, hingga tanggung jawab dan keberlanjutan. Kerangka di bawah ini menguraikan arah itulah yang menjadi landasan bagi setiap langkah pengembangannya.</p>
+            <div class="pill-badge">PETA ARAH PENGGEMBANGAN</div>
+            <h2>Menumbuhkan Arah dari Dasar yang Kokoh</h2>
+            <p class="lede">Arah pengembangan <span translate="no">INFOTRINK</span> tidak dirumuskan secara sekali jadi, melainkan ditumbuhkan dari dasar-dasar yang saling menopang. Bagan berikut memperlihatkan tingkatan itulah: dimulai dari landasan yang dipegang, dilanjutkan dengan cara berpikir dan bekerja, hingga sikap yang menjaga perjalanan tetap berkelanjutan.</p>
           </div>
 
-          <div class="arah-frame">
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">01</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
-                <span class="arah-title">Pengetahuan sebagai Fondasi</span>
-                <span class="arah-sub">Memahami keadaan secara luas sebelum menentukan langkah.</span>
-              </div>
-              <div class="arah-body">
-                <p>Pengetahuan tidak ditempatkan hanya sebagai sesuatu yang perlu dikumpulkan, tetapi juga sebagai sesuatu yang perlu dipahami, diolah, dan digunakan sebagai dasar untuk menghasilkan pemikiran serta perkembangan yang mempunyai nilai. Pengetahuan tidak selalu diperoleh melalui satu cara; ada yang berasal dari proses pembelajaran, pengamatan terhadap keadaan, pengalaman dalam menghadapi berbagai persoalan, pembahasan bersama orang lain, maupun kegiatan mencari dan memahami informasi. Melalui pengetahuan, suatu persoalan dapat dilihat dari berbagai sudut pandang sehingga pendekatan yang dipilih lebih sesuai dengan kebutuhan. Dengan menjadikan pengetahuan sebagai fondasi, setiap langkah pengembangan berupaya tidak dibangun di atas perkiraan semata, melainkan di atas pemahaman yang terus diperdalam dari waktu ke waktu.</p>
+          <div class="org-chart">
+            <div class="org-root">
+              <span class="org-r-tag">ARAH YANG DIPEGANG</span>
+              <h3>Perjalanan yang Terarah</h3>
+              <p>Ditumbuhkan dari landasan yang kuat, dijalankan dengan cara yang tepat, dan dijaga agar terus berkembang.</p>
+            </div>
+            <div class="org-line org-line--a"></div>
+            <div class="org-branch org-branch--3">
+              <div class="org-bar"></div>
+              <div class="org-level">
+                <div class="org-node">
+                  <div class="org-name">Memahami Sebelum Melangkah</div>
+                  <p class="org-desc">Setiap keputusan berangkat dari pemahaman yang dirintis lewat belajar, mengamati, dan menggali informasi.</p>
+                </div>
+                <div class="org-node">
+                  <div class="org-name">Menemukan Jalan yang Berbeda</div>
+                  <p class="org-desc">Keterbatasan dipandang sebagai ruang untuk mencari pendekatan baru yang mempunyai tujuan dan kegunaan jelas.</p>
+                </div>
+                <div class="org-node">
+                  <div class="org-name">Bijak Menimbang yang Baru</div>
+                  <p class="org-desc">Perkembangan zaman diterima berdasarkan manfaat dan kesesuaian kebutuhan, bukan sekadar mengikuti arus.</p>
+                </div>
               </div>
             </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">02</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>
-                <span class="arah-title">Kreativitas yang Disertai Pertimbangan</span>
-                <span class="arah-sub">Menemukan kemungkinan baru dengan tujuan yang jelas.</span>
-              </div>
-              <div class="arah-body">
-                <p>Kreativitas dipahami bukan hanya sebagai kemampuan untuk membuat sesuatu yang terlihat berbeda, melainkan kemampuan untuk menemukan kemungkinan baru, menghubungkan berbagai pemikiran, dan mencari pendekatan yang belum tentu terpikirkan sebelumnya. Kreativitas dapat membantu melihat peluang di tengah keterbatasan: ketika suatu cara tidak memberikan hasil sebagaimana yang diharapkan, ia mendorong munculnya pendekatan lain; ketika suatu persoalan terlihat sulit diselesaikan, ia membantu menemukan sudut pandang yang berbeda untuk memahaminya. Namun, kreativitas juga perlu berjalan bersama pemahaman dan pertimbangan yang baik, agar sesuatu yang diciptakan tidak hanya terlihat menarik, tetapi juga mempunyai tujuan serta kegunaan yang jelas.</p>
-              </div>
-            </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">03</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M1 9h3"/><path d="M1 15h3"/><path d="M20 9h3"/><path d="M20 15h3"/></svg></span>
-                <span class="arah-title">Teknologi Sesuai Kebutuhan dan Tujuan</span>
-                <span class="arah-sub">Mengikuti perkembangan zaman tanpa kehilangan dasar pemikiran.</span>
-              </div>
-              <div class="arah-body">
-                <p>Perkembangan teknologi telah mengubah banyak cara manusia memahami keadaan, menyelesaikan pekerjaan, mengelola informasi, berkomunikasi, dan mengembangkan berbagai kebutuhan. Meskipun demikian, teknologi tidak dipandang sebagai sesuatu yang harus diikuti tanpa memahami tujuan penggunaannya. Setiap perkembangan teknologi dilihat berdasarkan kebutuhan, manfaat, kemampuan penerapan, serta kemungkinan dampak yang dapat ditimbulkan. Dalam pemikiran <span translate="no">INFOTRINK</span>, teknologi merupakan salah satu bagian yang mendukung proses pengembangan, tetapi bukan satu-satunya dasar yang menentukan seluruh arah keberadaannya. Yang lebih penting bukan sekadar menggunakan sesuatu yang baru, melainkan memahami bagaimana sesuatu tersebut dapat memberikan nilai dan mendukung tujuan yang ingin diwujudkan, sehingga <span translate="no">INFOTRINK</span> dapat mengikuti perkembangan zaman tanpa harus kehilangan dasar pemikiran yang menjadi identitasnya.</p>
+            <div class="org-line org-line--b"></div>
+            <div class="org-branch org-branch--2c">
+              <div class="org-bar"></div>
+              <div class="org-level">
+                <div class="org-node">
+                  <div class="org-name">Merencanakan, Lalu Mewujudkan</div>
+                  <p class="org-desc">Arah yang dipikirkan matang diuji melalui langkah nyata; hasil pelaksanaan menjadi bahan penyempurnaan berikutnya.</p>
+                </div>
+                <div class="org-node">
+                  <div class="org-name">Membangun dengan Kesadaran</div>
+                  <p class="org-desc">Setiap langkah mempertimbangkan kesesuaian, kemampuan, dan dampaknya agar dapat dipertanggungjawabkan.</p>
+                </div>
               </div>
             </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">04</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
-                <span class="arah-title">Keseimbangan Pemikiran, Perencanaan, dan Tindakan</span>
-                <span class="arah-sub">Menghubungkan arah yang dirumuskan dengan langkah yang nyata.</span>
-              </div>
-              <div class="arah-body">
-                <p>Sebuah pemikiran dapat memberikan gambaran mengenai sesuatu yang ingin dicapai, tetapi tindakanlah yang membawa pemikiran tersebut menuju kenyataan. Tanpa adanya tindakan, banyak gagasan hanya berhenti sebagai rencana yang terus dibicarakan; sebaliknya, tindakan yang dilakukan tanpa pemikiran yang cukup dapat menyebabkan proses berjalan tanpa arah. Oleh karena itu, keduanya perlu berjalan dalam hubungan yang seimbang. Perencanaan membantu memberikan gambaran mengenai arah, sumber daya, tahapan, serta kemungkinan yang perlu dipertimbangkan, sedangkan pelaksanaan memperlihatkan bagaimana rencana tersebut berjalan dalam keadaan yang sebenarnya. Keduanya bukan sesuatu yang saling bertentangan, melainkan saling melengkapi: pelaksanaan memberikan informasi baru yang berguna untuk memperbaiki perencanaan, sehingga setiap perkembangan tidak hanya didasarkan pada keinginan, tetapi juga mempertimbangkan kemampuan, keadaan, dan langkah yang benar-benar dapat dilakukan.</p>
-              </div>
-            </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">05</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V6l8-3 8 3z"/><path d="m9 12 2 2 4-4"/></svg></span>
-                <span class="arah-title">Tanggung Jawab dalam Setiap Perkembangan</span>
-                <span class="arah-sub">Pertimbangan kesesuaian, manfaat, kemampuan, dan dampak.</span>
-              </div>
-              <div class="arah-body">
-                <p>Membangun sesuatu tidak hanya berkaitan dengan keinginan untuk menciptakan atau memperluas keberadaan, tetapi juga dengan tanggung jawab terhadap apa yang dibangun. Setiap keputusan mempunyai kemungkinan untuk memberikan pengaruh, setiap tindakan mempunyai konsekuensi, dan setiap bentuk perkembangan mempunyai kebutuhan yang harus diperhatikan. Suatu gagasan karenanya dikembangkan dengan mempertimbangkan kesesuaian, manfaat, kemampuan, serta dampaknya terhadap keadaan di sekitarnya. Perkembangan yang baik bukan hanya perkembangan yang terlihat besar, melainkan perkembangan yang dilakukan dengan pertimbangan dan kesadaran terhadap tanggung jawabnya, sehingga setiap langkah tidak hanya mengejar pencapaian, tetapi juga memperhatikan bagaimana sesuatu tersebut dapat dijalankan secara tepat dan memberikan nilai yang dapat dipertanggungjawabkan.</p>
+            <div class="org-line org-line--b"></div>
+            <div class="org-branch org-branch--2f">
+              <div class="org-bar"></div>
+              <div class="org-level">
+                <div class="org-node">
+                  <div class="org-name">Teguh pada Tujuan, Luwes pada Cara</div>
+                  <p class="org-desc">Tujuan dan prinsip dijaga konsisten, sementara pendekatan terus disesuaikan dan dipelihara dari waktu ke waktu.</p>
+                </div>
+                <div class="org-node">
+                  <div class="org-name">Menyambut Kemungkinan yang Terbuka</div>
+                  <p class="org-desc">Masa depan dilihat sebagai ruang bagi perkembangan baru, tanpa kehilangan dasar identitas awalnya.</p>
+                </div>
               </div>
             </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">06</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></svg></span>
-                <span class="arah-title">Kesabaran, Konsistensi, dan Keberlanjutan</span>
-                <span class="arah-sub">Menjaga tujuan dan prinsip sambil menyesuaikan pendekatan.</span>
-              </div>
-              <div class="arah-body">
-                <p>Sesuatu yang mempunyai tujuan jangka panjang tidak selalu dapat diwujudkan dalam waktu singkat. Ada hal yang membutuhkan persiapan matang, pembelajaran secara berulang, atau baru dapat dikembangkan ketika keadaan sudah memungkinkan. Dalam situasi seperti itu, konsistensi berperan menjaga agar proses tidak kehilangan arah hanya karena hasil belum terlihat. Konsistensi tidak berarti mempertahankan cara yang sama meskipun cara tersebut sudah tidak sesuai; ia lebih tepat dipahami sebagai kemampuan untuk tetap menjaga tujuan dan prinsip sambil memberikan kesempatan bagi pendekatan untuk mengalami perubahan. Pemahaman ini berkaitan erat dengan keberlanjutan: sesuatu tidak cukup hanya dibangun, tetapi juga harus dapat dipelihara, diperbaiki, dan dikembangkan sesuai dengan perubahan yang terjadi, sehingga keberlanjutan diperhatikan sejak awal — bukan hanya proses pembentukan, tetapi juga pemeliharaan dan pengelolaan setelah terbentuk.</p>
-              </div>
+            <div class="org-line org-line--b"></div>
+            <div class="org-base">
+              <span class="org-b-tag">INTI PERJALANAN <span translate="no">INFOTRINK</span></span>
+              <p><span translate="no">INFOTRINK</span> bukan sekadar sesuatu yang sudah terbentuk, melainkan sebuah identitas yang terus bertumbuh — memperluas cakupan dan mengembangkan berbagai kemungkinan tanpa kehilangan akar pemikiran yang menjadi awal keberadaannya.</p>
             </div>
-            <div class="arah-item">
-              <div class="arah-side">
-                <span class="arah-num">07</span>
-                <span class="arah-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#81F6EF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
-                <span class="arah-title">Keterbukaan terhadap Masa Depan</span>
-                <span class="arah-sub">Terbuka terhadap kemungkinan yang belum terpikirkan.</span>
-              </div>
-              <div class="arah-body">
-                <p>Masa depan tidak selalu dapat diketahui secara pasti karena perkembangan zaman dapat membawa perubahan yang tidak seluruhnya dapat diperkirakan sejak awal. Sesuatu yang saat ini belum menjadi kebutuhan mungkin mempunyai peran penting pada masa mendatang, sedangkan sesuatu yang saat ini terlihat sangat dibutuhkan mungkin mengalami perubahan seiring munculnya pendekatan baru. Oleh karena itu, arah pengembangan tidak dibangun dengan pemikiran yang terlalu sempit sehingga seluruhnya hanya bergantung pada keadaan saat ini. Keterbukaan terhadap masa depan memberikan kesempatan untuk terus menyesuaikan diri, memperluas pemikiran, dan menemukan bentuk perkembangan baru — termasuk memandang hambatan sebagai kesempatan untuk mengevaluasi pemikiran dan memperbaiki pendekatan — tanpa harus kehilangan dasar identitas yang menjadi landasannya.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="arah-core">
-            <div class="core-tag"><i></i>INTI ARAH <span translate="no">INFOTRINK</span><i></i></div>
-            <h3>Identitas yang Terus Bertumbuh dan Terbuka Berkembang</h3>
-            <p>Dengan seluruh dasar pemikiran tersebut, <span translate="no">INFOTRINK</span> dipahami sebagai suatu identitas yang mempunyai cakupan pengembangan luas, dibangun melalui gagasan, pengetahuan, kreativitas, pemikiran, dan proses yang berkelanjutan. <span translate="no">INFOTRINK</span> bukan sekadar sesuatu yang sudah terbentuk, melainkan sebuah identitas dengan gagasan dan arah pengembangan yang terus berjalan: mempunyai ruang untuk bertumbuh, berubah, memperluas cakupan, dan mengembangkan berbagai kemungkinan tanpa kehilangan dasar pemikiran yang menjadi awal keberadaannya. Setiap proses mempunyai nilai pembelajaran, setiap perubahan mempunyai kemungkinan untuk membuka arah baru, dan setiap perkembangan dapat menjadi dasar bagi sesuatu yang lebih luas — karena pada akhirnya, <span translate="no">INFOTRINK</span> adalah sebuah perjalanan untuk membangun sesuatu yang mempunyai arti, bukan sekadar membentuk sesuatu agar terlihat ada.</p>
           </div>
         </section>
 
