@@ -30,6 +30,7 @@
   --cyan:#81F6EF;
   --gold:#D9B45B;
   --gold-dark:#9C7722;
+  --slate-blue:#1E5F74;
   --ink:#1F2937;
   --font:'Open Sans','Segoe UI',Tahoma,sans-serif;
   --bg-grad:linear-gradient(180deg,#81F6EF 0%,#9CF4ED 22%,#B2FBF6 45%,#CFFCF6 68%,#E1FFFD 88%,#E8FEFC 100%);
@@ -176,37 +177,120 @@ body.menu-locked #container{overflow:hidden}
 .mobile-flow-list{display:none !important}
 
 /* ============ SECTION 2B: ARSITEKTUR PORTOFOLIO & DOKUMENTASI INFOTRINK ============ */
-.sec-arah{position:relative;padding:66px 56px 76px;background:radial-gradient(circle at 50% 0%,rgba(129,246,239,.20) 0%,transparent 52%),linear-gradient(180deg,#FFFFFF 0%,#F4FBF9 55%,#EAF7F4 100%);overflow:hidden;border-bottom:1px solid rgba(11,110,106,.14)}
-.sec-arah::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--teal-deep),var(--teal) 26%,var(--cyan) 50%,var(--gold) 74%,var(--teal-deep))}
+.sec-arah{
+  position:relative;
+  padding:66px 56px 76px;
+  background:
+    radial-gradient(ellipse 85% 42% at 50% 0%,rgba(129,246,239,.24) 0%,transparent 65%),
+    linear-gradient(180deg,#FFFFFF 0%,#F3FAF8 52%,#E6F5F2 100%);
+  overflow:hidden;
+  border-bottom:1px solid rgba(11,110,106,.14);
+}
+.sec-arah::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--teal-deep),var(--teal) 26%,var(--cyan) 50%,var(--gold) 74%,var(--slate-blue));
+}
 .sec-arah .arah-head{position:relative;width:100%;margin:0;text-align:center}
 .sec-arah .pill-badge{font-size:12.5px;letter-spacing:1.5px;margin-bottom:16px}
 .sec-arah h2{font-size:27px;font-weight:800;color:var(--teal-deep);margin:0 0 14px;letter-spacing:.5px;line-height:1.3;text-transform:uppercase}
-.sec-arah .lede{font-size:15px;line-height:1.78;color:#37605D;margin:0;text-align:justify;text-justify:inter-word}
+.sec-arah .lede{font-size:15px;line-height:1.78;color:#37605D;margin:0;text-align:left}
 
-.arch-board{position:relative;width:100%;margin:38px 0 0}
+.arch-board{position:relative;width:100%;margin:36px 0 0}
 
 /* Pusat Utama */
-.arch-root{position:relative;z-index:2;width:100%;padding:26px 34px;background:linear-gradient(125deg,#062625 0%,var(--teal-deep) 48%,#0B6E6A 100%);border-radius:24px;color:#fff;text-align:center;box-shadow:0 18px 40px rgba(11,59,58,.24);border:1px solid rgba(129,246,239,.36);overflow:hidden}
-.arch-root::after{content:"";position:absolute;right:-65px;top:-65px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(129,246,239,.24),transparent 70%);pointer-events:none}
+.arch-root{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:26px 34px;
+  background:linear-gradient(125deg,#052221 0%,var(--teal-deep) 46%,var(--teal) 100%);
+  border-radius:24px;
+  color:#fff;
+  text-align:center;
+  box-shadow:0 18px 40px rgba(11,59,58,.24),inset 0 1px 0 rgba(255,255,255,.16);
+  border:1px solid rgba(129,246,239,.36);
+  overflow:hidden;
+}
+.arch-root::after{
+  content:"";
+  position:absolute;
+  right:-65px;top:-65px;
+  width:220px;height:220px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(129,246,239,.24),transparent 70%);
+  pointer-events:none;
+}
 .arch-root-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:2.4px;color:var(--cyan);background:rgba(255,255,255,.11);padding:5px 16px;border-radius:999px;border:1px solid rgba(129,246,239,.26)}
 .arch-root h3{font-size:21.5px;font-weight:800;margin:11px 0 7px;letter-spacing:.4px;text-transform:uppercase;line-height:1.3;position:relative;z-index:1}
-.arch-root p{font-size:13.5px;color:rgba(255,255,255,.9);margin:0;line-height:1.68;text-align:center;position:relative;z-index:1}
+.arch-root p{font-size:13.5px;color:rgba(255,255,255,.92);margin:0;line-height:1.68;text-align:center;position:relative;z-index:1}
 
-/* Bus Konektor Desktop (CSS Grid/Flex Presisi - Tanpa Distorsi SVG) */
-.arch-bus-top{position:relative;height:44px;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+/* ----- KONEKTOR ATAS DESKTOP: 1 GARIS TURUN -> TERBAGI 3 ----- */
+.arch-bus-top{
+  position:relative;
+  height:48px;
+  width:100%;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+}
+/* Garis tunggal dari pusat Root turun ke palang */
+.arch-bus-top::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:2.5px;
+  height:20px;
+  background:linear-gradient(180deg,var(--teal-deep),var(--teal));
+  border-radius:999px;
+  z-index:2;
+}
+/* Palang horizontal menyambung dari tengah pilar 1 ke tengah pilar 3 */
+.arch-bus-top::after{
+  content:"";
+  position:absolute;
+  top:19px;
+  left:calc(100% / 6);
+  right:calc(100% / 6);
+  height:2.5px;
+  background:linear-gradient(90deg,var(--teal) 0%,var(--gold-dark) 50%,var(--slate-blue) 100%);
+  border-radius:999px;
+  z-index:1;
+}
 .arch-bus-top .bus-cell{position:relative;height:100%}
-.arch-bus-top .bus-cell::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:2.5px;height:100%;background:var(--teal);border-radius:999px}
+.arch-bus-top .bus-cell::before{
+  content:"";
+  position:absolute;
+  top:19px;
+  left:50%;
+  transform:translateX(-50%);
+  width:2.5px;
+  height:calc(100% - 19px);
+  background:var(--teal);
+  border-radius:999px;
+  z-index:2;
+}
 .arch-bus-top .bus-cell--gold::before{background:var(--gold-dark)}
-.arch-bus-top .bus-cell--deep::before{background:var(--teal-deep)}
-.arch-bus-top .bus-cell::after{content:"";position:absolute;top:18px;height:2.5px;background:linear-gradient(90deg,var(--teal),var(--gold-dark),var(--teal-deep));border-radius:999px}
-.arch-bus-top .bus-cell--left::after{left:50%;right:-20px}
-.arch-bus-top .bus-cell--mid::after{left:-20px;right:-20px}
-.arch-bus-top .bus-cell--right::after{left:-20px;right:50%}
-.arch-bus-top .bus-node{position:absolute;top:19.25px;left:50%;transform:translate(-50%,-50%);width:10px;height:10px;border-radius:50%;background:#fff;border:2.5px solid var(--teal);box-shadow:0 0 0 3px rgba(11,110,106,.12);z-index:2}
-.arch-bus-top .bus-cell--gold .bus-node{border-color:var(--gold-dark);box-shadow:0 0 0 3px rgba(156,119,34,.14)}
-.arch-bus-top .bus-cell--deep .bus-node{border-color:var(--teal-deep);box-shadow:0 0 0 3px rgba(11,59,58,.14)}
+.arch-bus-top .bus-cell--deep::before{background:var(--slate-blue)}
+.arch-bus-top .bus-node{
+  position:absolute;
+  top:20.25px;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:11px;height:11px;
+  border-radius:50%;
+  background:#fff;
+  border:2.5px solid var(--teal);
+  box-shadow:0 0 0 3px rgba(11,110,106,.14);
+  z-index:3;
+}
+.arch-bus-top .bus-cell--gold .bus-node{border-color:var(--gold-dark);box-shadow:0 0 0 3px rgba(156,119,34,.15)}
+.arch-bus-top .bus-cell--deep .bus-node{border-color:var(--slate-blue);box-shadow:0 0 0 3px rgba(30,95,116,.15)}
 
-/* 3 Kolom Pilar Statis Terbuka Penuh (Desktop) */
+/* 3 Kolom Pilar Bervariasi (Desktop) */
 .arch-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;width:100%}
 .arch-branch{position:relative;display:flex;flex-direction:column}
 
@@ -222,18 +306,32 @@ body.menu-locked #container{overflow:hidden}
   overflow:hidden;
   cursor:default;
 }
-.arch-branch[data-branch="1"] .arch-pillar-btn{border-radius:24px 8px 24px 14px;background:linear-gradient(160deg,#FFFFFF 0%,#F2FAF8 100%)}
-.arch-branch[data-branch="2"] .arch-pillar-btn{border-radius:16px 16px 24px 24px;border-color:rgba(182,143,52,.42);background:linear-gradient(160deg,#FFFFFF 0%,#FCF9F0 100%)}
-.arch-branch[data-branch="3"] .arch-pillar-btn{border-radius:8px 24px 14px 24px;background:linear-gradient(160deg,#FFFFFF 0%,#EEF7F6 100%)}
+/* Variasi bentuk sudut & permukaan per pilar */
+.arch-branch[data-branch="1"] .arch-pillar-btn{
+  border-radius:22px 10px 22px 14px;
+  background:linear-gradient(165deg,#FFFFFF 0%,#EFFAF7 100%);
+  border-color:rgba(11,110,106,.28);
+}
+.arch-branch[data-branch="2"] .arch-pillar-btn{
+  border-radius:16px 16px 24px 24px;
+  background:linear-gradient(165deg,#FFFFFF 0%,#FDF8EA 100%);
+  border-color:rgba(182,143,52,.44);
+}
+.arch-branch[data-branch="3"] .arch-pillar-btn{
+  border-radius:10px 22px 14px 22px;
+  background:linear-gradient(165deg,#FFFFFF 0%,#EEF6F9 100%);
+  border-color:rgba(30,95,116,.32);
+}
 
 .arch-pillar-btn::before{content:"";position:absolute;inset:0 0 auto 0;height:5px}
-.arch-branch[data-branch="1"] .arch-pillar-btn::before{background:linear-gradient(90deg,#062625,var(--teal),var(--cyan))}
-.arch-branch[data-branch="2"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--teal))}
-.arch-branch[data-branch="3"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--teal),#0F766E,#062625)}
+.arch-branch[data-branch="1"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--teal-deep),var(--teal),var(--cyan))}
+.arch-branch[data-branch="2"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--gold-dark),var(--gold),#F3DE9C)}
+.arch-branch[data-branch="3"] .arch-pillar-btn::before{background:linear-gradient(90deg,var(--slate-blue),var(--teal),var(--cyan))}
 
 .arch-pillar-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.arch-kicker{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:4px 11px;border-radius:999px}
+.arch-kicker{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.11);padding:4px 11px;border-radius:999px}
 .arch-branch[data-branch="2"] .arch-kicker{color:var(--gold-dark);background:rgba(217,180,91,.22)}
+.arch-branch[data-branch="3"] .arch-kicker{color:var(--slate-blue);background:rgba(30,95,116,.12)}
 
 .arch-toggle-pill{
   display:inline-flex;align-items:center;gap:6px;
@@ -242,13 +340,15 @@ body.menu-locked #container{overflow:hidden}
   padding:5px 11px;border-radius:999px;flex-shrink:0;
 }
 .arch-branch[data-branch="2"] .arch-toggle-pill{color:#7A5A14;background:rgba(217,180,91,.22)}
+.arch-branch[data-branch="3"] .arch-toggle-pill{color:var(--slate-blue);background:rgba(30,95,116,.12)}
 .arch-chevron{display:none;transition:transform .28s ease}
 .arch-branch.is-open .arch-chevron{transform:rotate(180deg)}
 
 .arch-name{font-size:15.5px;font-weight:800;color:var(--teal-deep);text-transform:uppercase;letter-spacing:.25px;line-height:1.35;margin:0 0 8px}
-.arch-desc{font-size:13px;line-height:1.68;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
+.arch-desc{font-size:13px;line-height:1.68;color:#4A6A67;margin:0;text-align:left}
 .arch-hint{display:none;align-items:center;gap:6px;margin-top:10px;font-size:11px;font-weight:700;color:var(--teal)}
 .arch-branch[data-branch="2"] .arch-hint{color:var(--gold-dark)}
+.arch-branch[data-branch="3"] .arch-hint{color:var(--slate-blue)}
 
 /* Cabang 2 Sub-Card (Desktop) */
 .arch-children-wrap{display:flex;flex-direction:column;flex:1;opacity:1}
@@ -260,7 +360,7 @@ body.menu-locked #container{overflow:hidden}
 .arch-branch[data-branch="2"] .arch-fork-desktop::before,
 .arch-branch[data-branch="2"] .arch-fork-desktop::after{background:var(--gold-dark)}
 .arch-branch[data-branch="3"] .arch-fork-desktop::before,
-.arch-branch[data-branch="3"] .arch-fork-desktop::after{background:var(--teal-deep)}
+.arch-branch[data-branch="3"] .arch-fork-desktop::after{background:var(--slate-blue)}
 
 .arch-pair{
   display:grid;
@@ -283,7 +383,7 @@ body.menu-locked #container{overflow:hidden}
   border-radius:999px;
 }
 .arch-branch[data-branch="2"] .arch-pair > .arch-subcard::before{background:var(--gold-dark)}
-.arch-branch[data-branch="3"] .arch-pair > .arch-subcard::before{background:var(--teal-deep)}
+.arch-branch[data-branch="3"] .arch-pair > .arch-subcard::before{background:var(--slate-blue)}
 
 .arch-subcard{
   position:relative;
@@ -298,32 +398,101 @@ body.menu-locked #container{overflow:hidden}
   flex-direction:column;
 }
 .arch-subcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.5px;border-radius:0 0 16px 16px;background:linear-gradient(90deg,var(--teal),var(--cyan))}
-.arch-branch[data-branch="2"] .arch-subcard{border-color:rgba(182,143,52,.36);background:linear-gradient(180deg,#FFFFFF 0%,#FCF9F0 100%)}
+.arch-branch[data-branch="2"] .arch-subcard{border-color:rgba(182,143,52,.36);background:linear-gradient(180deg,#FFFFFF 0%,#FDF8EA 100%)}
 .arch-branch[data-branch="2"] .arch-subcard::after{background:linear-gradient(90deg,var(--gold-dark),var(--gold))}
-.arch-branch[data-branch="3"] .arch-subcard{background:linear-gradient(180deg,#FFFFFF 0%,#F2FAF8 100%)}
-.arch-branch[data-branch="3"] .arch-subcard::after{background:linear-gradient(90deg,var(--teal-deep),#0F766E)}
+.arch-branch[data-branch="3"] .arch-subcard{border-color:rgba(30,95,116,.28);background:linear-gradient(180deg,#FFFFFF 0%,#EEF6F9 100%)}
+.arch-branch[data-branch="3"] .arch-subcard::after{background:linear-gradient(90deg,var(--slate-blue),var(--teal))}
 
 .arch-sub-tag{display:inline-block;width:fit-content;font-size:9.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);background:rgba(11,110,106,.10);padding:3px 9px;border-radius:999px;margin-bottom:8px}
 .arch-branch[data-branch="2"] .arch-sub-tag{color:var(--gold-dark);background:rgba(217,180,91,.22)}
+.arch-branch[data-branch="3"] .arch-sub-tag{color:var(--slate-blue);background:rgba(30,95,116,.12)}
 .arch-sub-title{font-size:13px;font-weight:800;color:var(--teal-deep);line-height:1.35;margin:0 0 6px;text-transform:uppercase}
-.arch-sub-desc{font-size:11.8px;line-height:1.6;color:#4A6A67;margin:0;text-align:justify;text-justify:inter-word}
+.arch-sub-desc{font-size:11.8px;line-height:1.6;color:#4A6A67;margin:0;text-align:left}
 
-/* Konektor Penutup Menuju Muara (Desktop - 1 Garis Bersih & Presisi) */
-.arch-bus-base{position:relative;height:46px;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:4px}
+/* ----- KONEKTOR BAWAH DESKTOP: 2 SUB-KOTAK JADI 1 GARIS -> 3 GARIS MENYATU KE MUARA ----- */
+.arch-bus-base{
+  position:relative;
+  height:56px;
+  width:100%;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+  margin-top:0;
+}
+/* Palang bawah 3 pilar menyatu ke tengah */
+.arch-bus-base::before{
+  content:"";
+  position:absolute;
+  top:30px;
+  left:calc(100% / 6);
+  right:calc(100% / 6);
+  height:2.5px;
+  background:linear-gradient(90deg,var(--teal) 0%,var(--gold-dark) 50%,var(--slate-blue) 100%);
+  border-radius:999px;
+  z-index:1;
+}
+/* Garis tunggal dari palang bawah turun ke Muara Identitas */
+.arch-bus-base::after{
+  content:"";
+  position:absolute;
+  top:30px;
+  left:50%;
+  transform:translateX(-50%);
+  width:2.5px;
+  height:calc(100% - 30px);
+  background:var(--teal-deep);
+  border-radius:999px;
+  z-index:2;
+}
 .arch-bus-base .bus-cell{position:relative;height:100%}
-.arch-bus-base .bus-cell::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:2.5px;height:24px;background:var(--teal);border-radius:999px}
-.arch-bus-base .bus-cell--gold::before{background:var(--gold-dark);height:100%}
-.arch-bus-base .bus-cell--deep::before{background:var(--teal-deep);height:24px}
-.arch-bus-base .bus-cell::after{content:"";position:absolute;top:22.75px;height:2.5px;background:linear-gradient(90deg,var(--teal),var(--gold-dark),var(--teal-deep));border-radius:999px}
-.arch-bus-base .bus-cell--left::after{left:50%;right:-20px}
-.arch-bus-base .bus-cell--mid::after{left:-20px;right:-20px}
-.arch-bus-base .bus-cell--right::after{left:-20px;right:50%}
-.arch-bus-base .bus-node{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:10px;height:10px;border-radius:50%;background:var(--teal-deep);border:2px solid #fff;box-shadow:0 0 0 2px var(--teal-deep);z-index:2}
+/* Garis dari tengah pasangan 2 sub-kotak turun ke palang bawah */
+.arch-bus-base .bus-cell::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:2.5px;
+  height:31px;
+  background:var(--teal);
+  border-radius:999px;
+  z-index:2;
+}
+.arch-bus-base .bus-cell--gold::before{background:var(--gold-dark)}
+.arch-bus-base .bus-cell--deep::before{background:var(--slate-blue)}
+/* Bracket kecil di atas tiap sel menandakan penyatuan 2 sub-kotak */
+.arch-bus-base .bus-cell::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:25%;
+  right:25%;
+  height:12px;
+  border-left:2px solid var(--teal);
+  border-right:2px solid var(--teal);
+  border-bottom:2px solid var(--teal);
+  border-radius:0 0 8px 8px;
+  opacity:.55;
+}
+.arch-bus-base .bus-cell--gold::after{border-color:var(--gold-dark)}
+.arch-bus-base .bus-cell--deep::after{border-color:var(--slate-blue)}
+.arch-bus-base .bus-node{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:11px;height:11px;
+  border-radius:50%;
+  background:var(--teal-deep);
+  border:2.5px solid #fff;
+  box-shadow:0 0 0 2px var(--teal-deep);
+  z-index:3;
+}
 
 /* Muara Penuh ke Tepi */
 .arch-base{position:relative;z-index:2;width:100%;padding:22px 34px;background:linear-gradient(135deg,#E3F8F4 0%,#D1F1EB 55%,#E6FAF7 100%);border:1.5px solid rgba(11,110,106,.28);border-radius:22px;text-align:center;box-shadow:0 12px 26px rgba(11,59,58,.09)}
 .arch-base-tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;color:#fff;background:var(--teal-deep);padding:5px 20px;border-radius:999px;letter-spacing:2.2px;margin-bottom:10px}
-.arch-base p{font-size:14px;line-height:1.76;color:#1F4E4B;font-weight:500;margin:0;text-align:justify;text-justify:inter-word}
+.arch-base p{font-size:14px;line-height:1.76;color:#1F4E4B;font-weight:500;margin:0;text-align:center}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -507,7 +676,7 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 4px; letter-spacing: .2px; }
   .mob-flow-desc { font-size: 12.8px; line-height: 1.55; color: #4A6A67; margin: 0; }
 
-  /* ============ ARSITEKTUR HP: BERWIBAWA, BERVARIASI & TERHUBUNG PENUH ============ */
+  /* ============ ARSITEKTUR HP: GARIS TENGAH-TENGAH ATAS & SIMETRIS ============ */
   .sec-arah { padding: 40px 16px 46px !important; }
   .sec-arah h2 { font-size: 20px !important; }
   .sec-arah .lede { font-size: 13.5px !important; line-height: 1.72 !important; text-align: left !important; }
@@ -516,76 +685,52 @@ body.menu-locked #container{overflow:hidden}
   .arch-root h3 { font-size: 16.5px !important; }
   .arch-root p { font-size: 12.5px !important; }
 
-  /* Sembunyikan bus desktop di HP */
   .arch-bus-top, .arch-bus-base, .arch-fork-desktop { display: none !important; }
 
-  /* Batang penghubung utama dari Root ke 3 Pilar */
+  /* Kolom vertikal tanpa garis samping kiri */
   .arch-columns {
     position: relative;
     display: flex !important;
     flex-direction: column !important;
-    gap: 16px !important;
-    padding-top: 22px;
-    padding-bottom: 22px;
-    padding-left: 22px;
+    gap: 0 !important;
+    padding: 0 !important;
   }
-  /* Garis batang utama menyambung dari Root hingga Muara */
-  .arch-columns::before {
-    content: "";
-    position: absolute;
-    left: 8px;
-    top: -12px;
-    bottom: -12px;
-    width: 3px;
-    border-radius: 999px;
-    background: linear-gradient(180deg,var(--teal-deep) 0%,var(--teal) 35%,var(--gold-dark) 70%,var(--teal-deep) 100%);
-    pointer-events: none;
-    z-index: 1;
-  }
-  /* Titik pangkal & muara pada batang utama */
-  .arch-columns::after {
-    content: "";
-    position: absolute;
-    left: 3.5px;
-    bottom: -16px;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: var(--teal-deep);
-    border: 2.5px solid #fff;
-    box-shadow: 0 0 0 2px var(--teal-deep);
-    z-index: 2;
-  }
+  .arch-columns::before, .arch-columns::after { display: none !important; }
 
-  .arch-branch { position: relative; margin-left: 0 !important; }
-  /* Cabang horizontal + node bervariasi per pilar */
+  /* Konektor tengah-tengah atas dari Root ke tiap Pilar */
+  .arch-branch { position: relative; margin: 0 !important; padding-top: 28px; }
   .arch-branch::before {
     content: "";
     position: absolute;
-    left: -14px;
-    top: 28px;
-    width: 14px;
-    height: 2.5px;
-    border-radius: 999px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2.5px;
+    height: 28px;
     background: var(--teal);
+    border-radius: 999px;
     z-index: 2;
   }
+  .arch-branch[data-branch="2"]::before { background: var(--gold-dark); }
+  .arch-branch[data-branch="3"]::before { background: var(--slate-blue); }
+
+  /* Titik simpul di tengah atas kartu pilar */
   .arch-branch::after {
     content: "";
     position: absolute;
-    left: -18px;
-    top: 24px;
+    top: 23px;
+    left: 50%;
+    transform: translateX(-50%);
     width: 10px;
     height: 10px;
     border-radius: 50%;
     background: #fff;
     border: 2.5px solid var(--teal);
+    box-shadow: 0 0 0 2px rgba(11,110,106,.16);
     z-index: 3;
   }
-  .arch-branch[data-branch="2"]::before { background: var(--gold-dark); }
-  .arch-branch[data-branch="2"]::after { border-color: var(--gold-dark); }
-  .arch-branch[data-branch="3"]::before { background: var(--teal-deep); }
-  .arch-branch[data-branch="3"]::after { border-color: var(--teal-deep); }
+  .arch-branch[data-branch="2"]::after { border-color: var(--gold-dark); box-shadow: 0 0 0 2px rgba(156,119,34,.18); }
+  .arch-branch[data-branch="3"]::after { border-color: var(--slate-blue); box-shadow: 0 0 0 2px rgba(30,95,116,.18); }
 
   .arch-pillar-btn {
     padding: 16px 16px 15px !important;
@@ -594,9 +739,7 @@ body.menu-locked #container{overflow:hidden}
     transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
   }
   .arch-pillar-btn:active { transform: scale(.99); }
-  .arch-branch.is-open .arch-pillar-btn {
-    box-shadow: 0 14px 30px rgba(11,59,58,.14);
-  }
+  .arch-branch.is-open .arch-pillar-btn { box-shadow: 0 14px 30px rgba(11,59,58,.14); }
   .arch-pillar-top { flex-wrap: wrap; gap: 8px; }
   .arch-toggle-pill { padding: 5px 10px; font-size: 10px; }
   .arch-chevron { display: inline-flex !important; font-size: 12px; line-height: 1; }
@@ -618,61 +761,93 @@ body.menu-locked #container{overflow:hidden}
   }
   .arch-children-inner { display: block !important; overflow: hidden; min-height: 0; }
 
-  /* Variasi cabang 2 sub-kartu di HP */
+  /* 2 Sub-kartu di HP: 1 garis tengah atas -> palang horizontal -> turun ke 2 kotak */
   .arch-pair {
     position: relative;
-    display: flex !important;
-    flex-direction: column !important;
+    display: grid !important;
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
     gap: 10px !important;
-    margin-top: 10px;
-    padding-left: 18px;
-    margin-left: 14px;
+    margin: 0 !important;
+    padding: 30px 0 6px !important;
     flex: none !important;
   }
+  /* Garis vertikal dari bawah pilar turun ke palang */
   .arch-pair::before {
     content: "";
     position: absolute;
-    left: 0;
     top: 0;
-    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
     width: 2.5px;
-    border-radius: 999px;
-    background: linear-gradient(180deg,var(--teal),rgba(11,110,106,.35));
-  }
-  .arch-branch[data-branch="2"] .arch-pair::before {
-    background: linear-gradient(180deg,var(--gold-dark),rgba(156,119,34,.35));
-  }
-  .arch-branch[data-branch="3"] .arch-pair::before {
-    background: linear-gradient(180deg,var(--teal-deep),rgba(11,59,58,.35));
-  }
-  .arch-pair > .arch-subcard::before { display: none !important; }
-
-  .arch-subcard {
-    position: relative;
-    padding: 13px 14px !important;
-    border-radius: 14px !important;
-    border-left: 3.5px solid var(--teal);
-    display: block !important;
-  }
-  .arch-subcard::before {
-    content: "";
-    position: absolute;
-    left: -18px;
-    top: 20px;
-    width: 15px;
-    height: 2px;
+    height: 16px;
     background: var(--teal);
     border-radius: 999px;
+    z-index: 2;
   }
-  .arch-branch[data-branch="2"] .arch-subcard { border-left-color: var(--gold-dark); }
-  .arch-branch[data-branch="2"] .arch-subcard::before { background: var(--gold-dark); }
-  .arch-branch[data-branch="3"] .arch-subcard { border-left-color: var(--teal-deep); }
-  .arch-branch[data-branch="3"] .arch-subcard::before { background: var(--teal-deep); }
-  .arch-subcard::after { display: none; }
-  .arch-sub-desc { text-align: left !important; }
+  .arch-branch[data-branch="2"] .arch-pair::before { background: var(--gold-dark); }
+  .arch-branch[data-branch="3"] .arch-pair::before { background: var(--slate-blue); }
 
-  .arch-base { padding: 18px 16px !important; border-radius: 18px !important; margin-top: 4px; }
-  .arch-base p { font-size: 13px !important; text-align: left !important; }
+  /* Palang horizontal penghubung 2 sub-kotak di tengah-tengah atas */
+  .arch-pair::after {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 25%;
+    right: 25%;
+    height: 2.5px;
+    background: var(--teal);
+    border-radius: 999px;
+    z-index: 1;
+  }
+  .arch-branch[data-branch="2"] .arch-pair::after { background: var(--gold-dark); }
+  .arch-branch[data-branch="3"] .arch-pair::after { background: var(--slate-blue); }
+
+  .arch-pair > .arch-subcard { position: relative; padding: 12px 11px 13px !important; border-radius: 14px !important; display: flex !important; }
+  /* Garis vertikal dari palang ke atas masing-masing 2 kotak */
+  .arch-pair > .arch-subcard::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2.5px;
+    height: 15px;
+    background: var(--teal);
+    border-radius: 999px;
+    z-index: 2;
+  }
+  .arch-branch[data-branch="2"] .arch-pair > .arch-subcard::before { background: var(--gold-dark); }
+  .arch-branch[data-branch="3"] .arch-pair > .arch-subcard::before { background: var(--slate-blue); }
+  .arch-subcard::after { height: 3px; }
+  .arch-sub-title { font-size: 11.5px !important; }
+  .arch-sub-desc { font-size: 11px !important; line-height: 1.5 !important; text-align: left !important; }
+
+  /* Konektor tengah ke Muara Identitas di HP */
+  .arch-base { position: relative; padding: 18px 16px !important; border-radius: 18px !important; margin-top: 28px; }
+  .arch-base::before {
+    content: "";
+    position: absolute;
+    top: -29px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2.5px;
+    height: 29px;
+    background: var(--teal-deep);
+    border-radius: 999px;
+  }
+  .arch-base::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--teal-deep);
+    border: 2px solid #fff;
+  }
+  .arch-base p { font-size: 13px !important; text-align: center !important; }
 
   .sec-quote .body { padding: 44px 16px !important; }
   .sec-quote h2 { font-size: 20px !important; white-space: normal !important; }
@@ -822,11 +997,11 @@ body.menu-locked #container{overflow:hidden}
               <p>Menghubungkan gagasan awal, proses perancangan, serta dokumentasi lintas bidang ke dalam satu rujukan yang terarah.</p>
             </div>
 
-            <!-- Konektor Bus Atas (Desktop) -->
+            <!-- Konektor Bus Atas (Desktop: 1 garis turun -> terbagi 3) -->
             <div class="arch-bus-top" aria-hidden="true">
-              <div class="bus-cell bus-cell--left"><span class="bus-node"></span></div>
-              <div class="bus-cell bus-cell--mid bus-cell--gold"><span class="bus-node"></span></div>
-              <div class="bus-cell bus-cell--right bus-cell--deep"><span class="bus-node"></span></div>
+              <div class="bus-cell"><span class="bus-node"></span></div>
+              <div class="bus-cell bus-cell--gold"><span class="bus-node"></span></div>
+              <div class="bus-cell bus-cell--deep"><span class="bus-node"></span></div>
             </div>
 
             <!-- 3 Pilar -->
@@ -933,11 +1108,12 @@ body.menu-locked #container{overflow:hidden}
 
             </div>
 
-            <!-- Konektor Penutup Menuju Muara (Desktop - 1 Garis Bersih & Presisi) -->
+            <!-- Konektor Penutup Menuju Muara (Desktop: 2 kotak -> 1 garis per pilar -> menyatu ke Muara) -->
             <div class="arch-bus-base" aria-hidden="true">
-              <div class="bus-cell bus-cell--left"></div>
-              <div class="bus-cell bus-cell--mid bus-cell--gold"><span class="bus-node"></span></div>
-              <div class="bus-cell bus-cell--right bus-cell--deep"></div>
+              <div class="bus-cell"></div>
+              <div class="bus-cell bus-cell--gold"></div>
+              <div class="bus-cell bus-cell--deep"></div>
+              <span class="bus-node"></span>
             </div>
 
             <!-- Muara Penuh ke Tepi -->
