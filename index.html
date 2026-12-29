@@ -230,7 +230,7 @@ body.menu-locked #container{overflow:hidden}
 }
 .ov-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
 .ov-num{display:inline-block;font-size:11.5px;font-weight:800;color:var(--teal);background:rgba(11,110,106,.11);padding:3px 9px;border-radius:6px;letter-spacing:.6px}
-.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;flex-wrap:wrap;gap:0.28em}
+.ov-title{font-size:15px;font-weight:700;color:var(--teal-deep);min-height:38px;line-height:1.35;margin-bottom:10px;display:flex;align-items:center;flex-wrap:wrap;gap:0.28em;word-spacing:0.22em}
 .ov-title [translate="no"]{margin-left:0.08em}
 .ov-status{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:var(--teal);color:#fff;border-radius:999px;font-family:var(--font);font-size:11.5px;font-weight:700;letter-spacing:.3px;width:fit-content;user-select:none}
 
@@ -314,62 +314,6 @@ body.menu-locked #container{overflow:hidden}
 .stage--7{left:986px;top:321px} .stage-label--7{left:925px;top:366px;width:170px}
 
 .mobile-flow-list { display: none !important; }
-
-/* ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ */
-.sec-showcase{position:relative;padding:64px 80px 72px;background:#fff;border-bottom:1px solid rgba(11,110,106,.12);user-select:none}
-.showcase-header{width:100%;margin-bottom:44px;padding-bottom:24px;border-bottom:1.5px solid rgba(11,110,106,.14)}
-.showcase-header h2{font-size:28px;font-weight:800;color:var(--teal-deep);margin:0 0 12px;letter-spacing:.4px;line-height:1.3;text-transform:uppercase}
-.showcase-header .lede{font-size:15.5px;line-height:1.78;color:#325855;margin:0;text-align:justify;text-justify:inter-word}
-
-.showcase-slides-wrap{position:relative;min-height:480px;overflow:hidden;touch-action:pan-y}
-.showcase-slide{display:none;grid-template-columns:1fr 480px;gap:60px;align-items:center;animation:fadeInShowcase .4s ease forwards}
-.showcase-slide.active{display:grid}
-
-@keyframes fadeInShowcase{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-
-.showcase-text-col{display:flex;flex-direction:column;justify-content:center;height:100%}
-.showcase-text-col p{font-size:16px;line-height:1.85;color:var(--ink);margin:0;text-align:justify;text-justify:inter-word}
-
-.showcase-visual-col{position:relative;display:flex;flex-direction:column;gap:18px}
-.showcase-visual-col::before{content:"";position:absolute;top:20px;left:-20px;width:100%;height:calc(100% - 40px);background:linear-gradient(135deg,#0B6E6A,#5B7A78);border-radius:24px;opacity:.25;z-index:0}
-
-.showcase-img-frame{position:relative;width:100%;height:310px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 12px 36px rgba(11,59,58,.16);border:5px solid #fff;z-index:1}
-.showcase-img-frame img{width:100%;height:100%;object-fit:cover;display:block}
-
-.showcase-content-box{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;overflow:hidden;background:transparent}
-.showcase-item-title{font-size:20px;font-weight:800;color:var(--teal-deep);margin:0;text-transform:uppercase;letter-spacing:.3px}
-.showcase-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;background:var(--teal);color:#fff;border-radius:999px;font-size:13.5px;font-weight:700;text-decoration:none;width:fit-content;transition:background .2s,transform .2s;box-shadow:0 4px 14px rgba(11,59,58,.15)}
-.showcase-btn:hover{background:var(--teal-deep);transform:translateX(4px)}
-
-.showcase-nav-dots{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:45px}
-.showcase-dot{width:40px;height:40px;border-radius:50%;background:#F0FAF8;border:2px solid var(--teal);color:var(--teal);font-size:14px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s ease;box-shadow:0 4px 10px rgba(11,59,58,.08)}
-.showcase-dot:hover{background:rgba(11,110,106,.15);transform:scale(1.08)}
-.showcase-dot.active{background:var(--teal-deep);color:#fff;border-color:var(--teal-deep);box-shadow:0 6px 16px rgba(11,59,58,.2)}
-
-@media (min-width: 769px){
-  .showcase-img-frame{background:linear-gradient(150deg,#F2FCFA 0%,#E2F6F0 52%,#D3EFE7 100%)}
-  .showcase-img-frame img{color:transparent}
-  .showcase-content-box{
-    background-color:#0B3B3A;
-    background-image:linear-gradient(180deg,rgba(11,59,58,.58) 0%,rgba(11,59,58,.86) 100%),var(--box-img);
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
-    border:2px solid rgba(129,246,239,.45);
-    border-left:5px solid var(--cyan);
-    border-radius:16px;
-    padding:18px 22px 20px;
-    box-shadow:0 12px 28px rgba(11,59,58,.18);
-    margin-top:-56px;
-  }
-  .showcase-slide[data-showcase-slide="1"] .showcase-content-box{--box-img:url("slide/hero_4_narasumber.jpg")}
-  .showcase-slide[data-showcase-slide="2"] .showcase-content-box{--box-img:url("slide/hero_pembangunan.jpg")}
-  .showcase-slide[data-showcase-slide="3"] .showcase-content-box{--box-img:url("1000007538.png")}
-  .showcase-slide[data-showcase-slide="4"] .showcase-content-box{--box-img:url("slide/hero_berbagi_sesama.jpg")}
-  .showcase-slide[data-showcase-slide="5"] .showcase-content-box{--box-img:url("1000007373.png")}
-  .showcase-item-title{font-size:19px;line-height:1.3;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.45);overflow-wrap:break-word}
-  .showcase-visual-col::before{top:20px;height:calc(100% - 20px)}
-}
 
 /* ============ SECTION 3: KUTIPAN SEMANGAT ============ */
 .sec-quote{position:relative;overflow:hidden;background:linear-gradient(180deg,#A5F4EC,#C4FAF3 45%,#E2FEFA)}
@@ -891,37 +835,6 @@ body.menu-locked #container{overflow:hidden}
   .mob-flow-title { font-size: 14px; font-weight: 800; color: var(--teal-deep); text-transform: uppercase; margin-bottom: 3px; }
   .mob-flow-desc { font-size: 12.5px; line-height: 1.5; color: #4A6A67; margin: 0; }
 
-  .sec-showcase { padding: 36px 16px !important; }
-  .showcase-header { margin-bottom: 24px; padding-bottom: 16px; }
-  .showcase-header h2 { font-size: 20px !important; }
-  .showcase-header .lede { font-size: 13.5px !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .showcase-slides-wrap { min-height: auto !important; }
-  .showcase-slide { display: none !important; flex-direction: column !important; gap: 18px !important; }
-  .showcase-slide.active { display: flex !important; }
-  .showcase-text-col p { font-size: 14px !important; line-height: 1.75 !important; text-align: justify !important; text-justify: inter-word !important; text-align-last: left !important; hyphens: auto !important; overflow-wrap: break-word !important; }
-  .showcase-visual-col { width: 100% !important; gap: 12px; }
-  .showcase-visual-col::before { display: none !important; }
-  .showcase-img-frame { width: 100% !important; height: auto !important; aspect-ratio: 16/10 !important; border-radius: 16px; border-width: 3px; }
-  .showcase-content-box {
-    margin-top: 0 !important;
-    padding: 16px;
-    border-radius: 14px;
-    background-color: #0B3B3A;
-    background-image: linear-gradient(180deg,rgba(11,59,58,.62) 0%,rgba(11,59,58,.88) 100%),var(--box-img);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    border: 1px solid rgba(129,246,239,.35);
-  }
-  .showcase-slide[data-showcase-slide="1"] .showcase-content-box{--box-img:url("slide/hero_4_narasumber.jpg")}
-  .showcase-slide[data-showcase-slide="2"] .showcase-content-box{--box-img:url("slide/hero_pembangunan.jpg")}
-  .showcase-slide[data-showcase-slide="3"] .showcase-content-box{--box-img:url("1000007538.png")}
-  .showcase-slide[data-showcase-slide="4"] .showcase-content-box{--box-img:url("slide/hero_berbagi_sesama.jpg")}
-  .showcase-slide[data-showcase-slide="5"] .showcase-content-box{--box-img:url("1000007373.png")}
-  .showcase-item-title { font-size: 16px !important; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.45); }
-  .showcase-nav-dots { gap: 8px; margin-top: 24px; flex-wrap: wrap; }
-  .showcase-dot { width: 34px; height: 34px; font-size: 13px; }
-
   .sec-quote .body { padding: 32px 16px !important; }
   .sec-quote h2 { font-size: 20px !important; white-space: normal !important; }
   .sec-quote .divider { width: 100% !important; margin: 16px auto !important; }
@@ -1052,100 +965,6 @@ body.menu-locked #container{overflow:hidden}
             <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">05. Pelaksanaan</div><p class="mob-flow-desc">Konsep dijalankan melalui kegiatan yang nyata.</p></div></div>
             <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">06. Pengelolaan</div><p class="mob-flow-desc">Yang berjalan dirawat dan dievaluasi secara teratur.</p></div></div>
             <div class="mob-flow-card"><div class="mob-flow-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><div class="mob-flow-content"><div class="mob-flow-title">07. Pengembangan</div><p class="mob-flow-desc">Kualitas ditingkatkan bertahap dan terukur.</p></div></div>
-          </div>
-        </section>
-
-        <!-- ============ SECTION BARU: EKSPLORASI HALAMAN INTERAKTIF (5 PART) ============ -->
-        <section class="sec-showcase">
-          <div class="showcase-header">
-            <div class="pill-badge">EKSPLORASI KHUSUS</div>
-            <h2>Sorotan Utama &amp; Dokumentasi Pilihan</h2>
-            <p class="lede">Menampilkan materi pilihan dan inisiatif terpadu yang dirangkum khusus untuk memberikan pemahaman mendalam mengenai arah pengembangan serta dokumentasi berharga di dalam <span translate="no">INFOTRINK</span>.</p>
-          </div>
-
-          <div class="showcase-slides-wrap" id="showcaseWrap">
-            <div class="showcase-slide active" data-showcase-slide="1">
-              <div class="showcase-text-col">
-                <p>Bagian pertama ini menghadirkan tinjauan mendalam atas proses dokumentasi riset dan kajian strategis yang dikumpulkan secara berkala dari berbagai sumber tepercaya. Arah penyusunannya difokuskan untuk memastikan bahwa setiap catatan tidak hanya merekam hasil akhir, melainkan juga menelusuri jejak perintisan, latar belakang pemikiran, serta metodologi yang digunakan sejak tahap konseptual hingga realisasinya di lapangan. Seluruh data dan temuan disajikan dengan format penulisan yang terstruktur rapi, mendalam, dan menggunakan tata letak rata kanan-kiri agar pembaca dapat menelusuri alur logika, konteks, serta arah pengembangan di balik setiap inisiatif secara transparan, utuh, dan mudah dipahami lintas waktu.</p>
-              </div>
-              <div class="showcase-visual-col">
-                <div class="showcase-img-frame">
-                  <img src="slide/hero_4_narasumber.jpg" alt="Dokumentasi Riset Pilihan" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
-                </div>
-                <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Arsip Riset &amp; Kajian Strategis</h3>
-                  <a class="showcase-btn" href="hasil-riset.html">Masuk ke Halaman →</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-slide" data-showcase-slide="2">
-              <div class="showcase-text-col">
-                <p>Bagian kedua menyoroti rangkaian catatan pembangunan dan langkah perintisan yang dikelola secara berkelanjutan dan terarah. Fokus utama diletakkan pada transparansi tahapan pelaksanaan, mulai dari rancangan konseptual awal, persiapan infrastruktur, hingga evaluasi berkala di lapangan. Seluruh dokumentasi disajikan dengan standar kerapian tinggi, estetika visual yang berwibawa, serta kelengkapan informasi yang mendalam untuk menjadi rujukan yang andal bagi siapa saja yang ingin mempelajari perkembangannya secara utuh dari masa ke masa. Melalui penyajian yang sistematis ini, setiap detail perencanaan dan pelaksanaan dapat ditelusuri kembali sebagai bahan evaluasi berkelanjutan, sehingga arah pembangunan selalu terukur dan terarah pada tujuan yang telah ditetapkan sejak awal perintisan.</p>
-              </div>
-              <div class="showcase-visual-col">
-                <div class="showcase-img-frame">
-                  <img src="slide/hero_pembangunan.jpg" alt="Dokumentasi Pembangunan &amp; Perencanaan" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
-                </div>
-                <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Catatan Pembangunan &amp; Perencanaan</h3>
-                  <a class="showcase-btn" href="pembangunan.html">Masuk ke Halaman →</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-slide" data-showcase-slide="3">
-              <div class="showcase-text-col">
-                <p>Bagian ketiga mengulas secara komprehensif dinamika ruang digital serta berbagai kanal aktif yang dikelola untuk memastikan arus informasi tetap terhubung secara langsung. Melalui pemantauan tren teknologi dan interaksi publik yang transparan, dokumentasi ini merekam bagaimana sebuah gagasan virtual dapat tumbuh, beradaptasi, dan memberikan dampak positif yang berkelanjutan bagi komunitas luas. Seluruh catatan disusun secara sistematis untuk memetakan jejak langkah serta adaptasi strategi agar tetap relevan di tengah derasnya arus informasi masa kini. Pendekatan dokumentasi ini memastikan setiap dinamika kanal digital terekam sebagai bagian dari perjalanan platform yang terus berbenah, sembari tetap menjaga keterbukaan terhadap masukan dan perkembangan zaman yang kian dinamis.</p>
-              </div>
-              <div class="showcase-visual-col">
-                <div class="showcase-img-frame">
-                  <img src="1000007538.png" alt="Dokumentasi Ruang Digital" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
-                </div>
-                <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Dinamika Ruang Digital &amp; Kanal</h3>
-                  <a class="showcase-btn" href="media-digital.html">Masuk ke Halaman →</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-slide" data-showcase-slide="4">
-              <div class="showcase-text-col">
-                <p>Bagian keempat berfokus pada eksplorasi karya visual, infografis, dan dokumentasi artistik yang merefleksikan estetika serta identitas platform. Setiap elemen visual dirancang dengan perhitungan spasial yang presisi, warna berkelas, dan filosofi mendalam agar mampu menyampaikan pesan secara visual tanpa meninggalkan esensi informasi yang ingin ditargetkan. Pendekatan ini memastikan bahwa setiap karya tidak hanya memikat secara kasat mata, tetapi juga berfungsi sebagai media penyampai pesan yang efektif dan bermakna bagi audiensnya. Melalui kumpulan karya ini, arah estetika platform terdokumentasi dengan rapi sebagai rujukan pengembangan visual di masa mendatang, memastikan konsistensi identitas dalam setiap medium penyampaian yang dipilih.</p>
-              </div>
-              <div class="showcase-visual-col">
-                <div class="showcase-img-frame">
-                  <img src="slide/hero_berbagi_sesama.jpg" alt="Dokumentasi Karya Visual" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
-                </div>
-                <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Koleksi Karya Visual &amp; Infografis</h3>
-                  <a class="showcase-btn" href="visual-infografis.html">Masuk ke Halaman →</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-slide" data-showcase-slide="5">
-              <div class="showcase-text-col">
-                <p>Bagian kelima menyajikan rangkuman langkah perluasan, inisiatif sinergi bersama pihak ketiga, serta visi masa depan yang terus dirintis. Ruang terbuka ini mencerminkan komitmen platform untuk senantiasa berkembang, terbuka terhadap inovasi lintas sektor, dan siap menghadapi tantangan zaman dengan fondasi tata kelola yang matang dan terstruktur. Melalui kolaborasi ini, arah pengembangan senantiasa diselaraskan dengan kebutuhan nyata di lapangan guna memastikan keberlanjutan program serta memberikan manfaat yang nyata bagi masyarakat luas. Seluruh inisiatif dan arah perluasan dicatat secara transparan sebagai wujud tanggung jawab dan pembelajaran bersama ke depan, sehingga setiap langkah yang diambil dapat dipertanggungjawabkan dan menjadi pijakan yang kokoh untuk fase pertumbuhan selanjutnya.</p>
-              </div>
-              <div class="showcase-visual-col">
-                <div class="showcase-img-frame">
-                  <img src="1000007373.png" alt="Langkah Perluasan dan Visi" width="480" height="310" loading="eager" decoding="sync" onerror="this.style.visibility='hidden'">
-                </div>
-                <div class="showcase-content-box">
-                  <h3 class="showcase-item-title">Langkah Perluasan &amp; Visi Masa Depan</h3>
-                  <a class="showcase-btn" href="mengenal-infotrink.html">Masuk ke Halaman →</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="showcase-nav-dots">
-            <button type="button" class="showcase-dot active" data-showcase-target="1">1</button>
-            <button type="button" class="showcase-dot" data-showcase-target="2">2</button>
-            <button type="button" class="showcase-dot" data-showcase-target="3">3</button>
-            <button type="button" class="showcase-dot" data-showcase-target="4">4</button>
-            <button type="button" class="showcase-dot" data-showcase-target="5">5</button>
           </div>
         </section>
 
@@ -1652,85 +1471,6 @@ function updateNavHighlight(){
   });
 }
 
-function initShowcaseSlider(){
-  var dots = $$("[data-showcase-target]");
-  var slides = $$("[data-showcase-slide]");
-  var wrap = $("#showcaseWrap");
-  if(!dots.length || !slides.length) return;
-
-  var currentSlide = 1;
-  var totalSlides = slides.length;
-
-  function goToSlide(targetNum){
-    if(targetNum < 1) targetNum = totalSlides;
-    if(targetNum > totalSlides) targetNum = 1;
-    currentSlide = targetNum;
-
-    dots.forEach(function(d){ d.classList.remove("active"); });
-    var activeDot = document.querySelector('[data-showcase-target="'+currentSlide+'"]');
-    if(activeDot) activeDot.classList.add("active");
-
-    slides.forEach(function(slide){
-      if(slide.getAttribute("data-showcase-slide") === String(currentSlide)){
-        slide.classList.add("active");
-      } else {
-        slide.classList.remove("active");
-      }
-    });
-
-    setTimeout(function(){ if(window.innerWidth > 768){ measureContentHeight(); } }, 100);
-  }
-
-  dots.forEach(function(dot){
-    dot.addEventListener("click", function(){
-      var target = parseInt(this.getAttribute("data-showcase-target"), 10);
-      goToSlide(target);
-    });
-  });
-
-  document.addEventListener("keydown", function(e){
-    if(state.activeMenu) return;
-    if(e.key === "ArrowLeft"){ goToSlide(currentSlide - 1); }
-    else if(e.key === "ArrowRight"){ goToSlide(currentSlide + 1); }
-  });
-
-  if(wrap){
-    var startX = 0;
-    var isDragging = false;
-
-    wrap.addEventListener("touchstart", function(e){
-      startX = e.touches[0].clientX;
-    }, {passive: true});
-
-    wrap.addEventListener("touchend", function(e){
-      var endX = e.changedTouches[0].clientX;
-      var diff = startX - endX;
-      if(Math.abs(diff) > 50){
-        if(diff > 0){ goToSlide(currentSlide + 1); }
-        else { goToSlide(currentSlide - 1); }
-      }
-    }, {passive: true});
-
-    wrap.addEventListener("mousedown", function(e){
-      startX = e.clientX;
-      isDragging = true;
-    });
-
-    wrap.addEventListener("mouseup", function(e){
-      if(!isDragging) return;
-      var endX = e.clientX;
-      var diff = startX - endX;
-      isDragging = false;
-      if(Math.abs(diff) > 50){
-        if(diff > 0){ goToSlide(currentSlide + 1); }
-        else { goToSlide(currentSlide - 1); }
-      }
-    });
-
-    wrap.addEventListener("mouseleave", function(){ isDragging = false; });
-  }
-}
-
 function onClick(e){
   if(e.target.closest("#mobMenuOpen")){
     e.preventDefault();
@@ -1794,7 +1534,6 @@ function init(){
   renderOverlays();
   renderMobileMenuGrid();
   renderFlowStages();
-  initShowcaseSlider();
   if(window.innerWidth > 768){
     updateScale(); applyZoom();
     requestAnimationFrame(function(){ measureContentHeight(); measureNavPositions(); });
