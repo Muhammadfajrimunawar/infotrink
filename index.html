@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests;">
 <title>Infotrink</title>
 <meta name="description" content="INFOTRINK — satu wadah untuk perjalanan gagasan dan berbagai karya. Menghimpun informasi dan dokumentasi di beragam bidang, dirangkum dari awal mula hingga pengembangannya.">
 <meta name="theme-color" content="#81F6EF">
@@ -17,7 +20,6 @@
 <link rel="preload" as="image" href="slide/hero_4_narasumber.jpg">
 <link rel="preload" as="image" href="slide/hero_berbagi_sesama.jpg">
 <link rel="preload" as="image" href="slide/hero_pembangunan.jpg">
-<link rel="preload" as="image" href="suasana-kerja-kolaboratif.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -565,6 +567,7 @@ function renderOverlays(){
   var host = $("[data-overlays]"); if(!host) return;
   var html = "";
   for(var menu in SUB_MENUS){
+    if(!Object.prototype.hasOwnProperty.call(SUB_MENUS, menu)) continue;
     var data = SUB_MENUS[menu];
     var x = NAV_X[menu] || 910;
     var path = "M "+x+" 78 L "+x+" "+OV_TOP+" L "+OV_LEFT+" "+OV_TOP;
@@ -634,7 +637,7 @@ function showMobMainView(){
 }
 
 function showMobSubView(menuKey){
-  var data = SUB_MENUS[menuKey];
+  var data = Object.prototype.hasOwnProperty.call(SUB_MENUS, menuKey) ? SUB_MENUS[menuKey] : null;
   if(!data){ closeMobDrawer(); goBeranda(); return; }
   var mainView = $("#mobMainView");
   var subView = $("#mobSubView");
@@ -677,7 +680,7 @@ function openMobDrawer(targetMenu){
   var drawer = $("#mobDrawer");
   var toggle = $("#mobMenuOpen");
   if(!drawer) return;
-  if(targetMenu && SUB_MENUS[targetMenu]){
+  if(targetMenu && Object.prototype.hasOwnProperty.call(SUB_MENUS, targetMenu)){
     showMobSubView(targetMenu);
   } else {
     showMobMainView();
@@ -804,6 +807,16 @@ function updateNavHighlight(){
   });
 }
 
+function hardenExternalLinks(){
+  $$('a[target="_blank"]').forEach(function(link){
+    var rel = (link.getAttribute("rel") || "").split(/\s+/).filter(Boolean);
+    ["noopener","noreferrer"].forEach(function(token){
+      if(rel.indexOf(token) === -1) rel.push(token);
+    });
+    link.setAttribute("rel", rel.join(" "));
+  });
+}
+
 function onClick(e){
   if(e.target.closest("#mobMenuOpen")){ e.preventDefault(); openMobDrawer(); return; }
   if(e.target.closest("#mobMenuClose")){ e.preventDefault(); closeMobDrawer(); return; }
@@ -846,6 +859,7 @@ function onResize(){
 }
 
 function init(){
+  hardenExternalLinks();
   renderOverlays();
   renderMobileMenuGrid();
   if(window.innerWidth > 768){
